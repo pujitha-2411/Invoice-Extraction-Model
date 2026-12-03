@@ -1,0 +1,377 @@
+{
+  "file_name": "ilovepdf_merged (57).pdf",
+  "processing_time_ms": 1236.77,
+  "total_invoices_found": 2,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501605320",
+        "invoice_date": "09/09/2026",
+        "invoice_value": 36919.27,
+        "currency": "EUR",
+        "consignor_name": "Thermo Fisher Scientific (Bremen) GmbH",
+        "consignee_name": "TOLL (INDIA) LOGISTICS PVT. LTD",
+        "po_number": "Bremen 28199",
+        "hs_code": "90273000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "BRE731411",
+            "description": "1 BRE731411 iCAP PRO X Duo ICP-OES (made in EU) 1 EA 33.279,93 EUR 33.279,93 EUR",
+            "quantity": 1.0,
+            "unit_price": 33279.93,
+            "amount": 33279.93,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "BRE0066602",
+            "description": "2 BRE0066602 LabTech H150-1000N 230 V 50/60Hz 1 EA 3.469,50 EUR 3.469,50 EUR",
+            "quantity": 1.0,
+            "unit_price": 3469.5,
+            "amount": 3469.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "BRE0066858",
+            "description": "3 BRE0066858 LabTech 1kW 230V Chiller CountKit IN/ZA 1 EA 46,26 EUR 46,26 EUR",
+            "quantity": 1.0,
+            "unit_price": 46.26,
+            "amount": 46.26,
+            "hs_code": null,
+            "country_of_origin": "IN"
+          },
+          {
+            "item_no": "4",
+            "material_no": "842313050711",
+            "description": "4 842313050711 Test Solutions for iCAP Series ICP-OES 1 EA 123,58 EUR 123,58 EUR",
+            "quantity": 1.0,
+            "unit_price": 123.58,
+            "amount": 123.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "BRE731411",
+            "description": "1 BRE731411 iCAP PRO X Duo ICP-OES (made in EU) 1 EA 33.279,93 EUR 33.279,93 EUR",
+            "quantity": 1.0,
+            "unit_price": 33279.93,
+            "amount": 33279.93,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "BRE0066602",
+            "description": "2 BRE0066602 LabTech H150-1000N 230 V 50/60Hz 1 EA 3.469,50 EUR 3.469,50 EUR",
+            "quantity": 1.0,
+            "unit_price": 3469.5,
+            "amount": 3469.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "BRE0066858",
+            "description": "3 BRE0066858 LabTech 1kW 230V Chiller CountKit IN/ZA 1 EA 46,26 EUR 46,26 EUR",
+            "quantity": 1.0,
+            "unit_price": 46.26,
+            "amount": 46.26,
+            "hs_code": null,
+            "country_of_origin": "IN"
+          },
+          {
+            "item_no": "4",
+            "material_no": "842313050711",
+            "description": "4 842313050711 Test Solutions for iCAP Series ICP-OES 1 EA 123,58 EUR 123,58 EUR",
+            "quantity": 1.0,
+            "unit_price": 123.58,
+            "amount": 123.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "BRE731411",
+            "description": "1 BRE731411 iCAP PRO X Duo ICP-OES (made in EU) 1 EA 33.279,93 EUR 33.279,93 EUR",
+            "quantity": 1.0,
+            "unit_price": 33279.93,
+            "amount": 33279.93,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "BRE0066602",
+            "description": "2 BRE0066602 LabTech H150-1000N 230 V 50/60Hz 1 EA 3.469,50 EUR 3.469,50 EUR",
+            "quantity": 1.0,
+            "unit_price": 3469.5,
+            "amount": 3469.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "BRE0066858",
+            "description": "3 BRE0066858 LabTech 1kW 230V Chiller CountKit IN/ZA 1 EA 46,26 EUR 46,26 EUR",
+            "quantity": 1.0,
+            "unit_price": 46.26,
+            "amount": 46.26,
+            "hs_code": null,
+            "country_of_origin": "IN"
+          },
+          {
+            "item_no": "4",
+            "material_no": "842313050711",
+            "description": "4 842313050711 Test Solutions for iCAP Series ICP-OES 1 EA 123,58 EUR 123,58 EUR",
+            "quantity": 1.0,
+            "unit_price": 123.58,
+            "amount": 123.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5",
+            "material_no": "1317090",
+            "description": "5 1317090 PFA-ST nebulizer 2 EA 1.075,16 EUR 2.150,31 EUR",
+            "quantity": 2.0,
+            "unit_price": 1075.16,
+            "amount": 2150.31,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    },
+    {
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "2 / 2",
+        "invoice_date": "09/09/2026",
+        "invoice_value": 39069.58,
+        "currency": "EUR",
+        "consignor_name": "Thermo Fisher Scientific (Bremen) GmbH",
+        "consignee_name": "Thermo Fisher Scientific (Bremen) GmbH",
+        "po_number": "Bremen 28199",
+        "hs_code": "90273000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 80000.0,
+        "packages_count": 2,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "BRE731411",
+            "description": "1 BRE731411 iCAP PRO X Duo ICP-OES (made in EU) 1 EA 33.279,93 EUR 33.279,93 EUR",
+            "quantity": 1.0,
+            "unit_price": 33279.93,
+            "amount": 33279.93,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "BRE0066602",
+            "description": "2 BRE0066602 LabTech H150-1000N 230 V 50/60Hz 1 EA 3.469,50 EUR 3.469,50 EUR",
+            "quantity": 1.0,
+            "unit_price": 3469.5,
+            "amount": 3469.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "BRE0066858",
+            "description": "3 BRE0066858 LabTech 1kW 230V Chiller CountKit IN/ZA 1 EA 46,26 EUR 46,26 EUR",
+            "quantity": 1.0,
+            "unit_price": 46.26,
+            "amount": 46.26,
+            "hs_code": null,
+            "country_of_origin": "IN"
+          },
+          {
+            "item_no": "4",
+            "material_no": "842313050711",
+            "description": "4 842313050711 Test Solutions for iCAP Series ICP-OES 1 EA 123,58 EUR 123,58 EUR",
+            "quantity": 1.0,
+            "unit_price": 123.58,
+            "amount": 123.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583564 ",
+            "material_no": null,
+            "description": "812583564 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583564",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583541 ",
+            "material_no": null,
+            "description": "812583541 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583541",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583541 ",
+            "material_no": null,
+            "description": "812583541 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583541",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583541 ",
+            "material_no": null,
+            "description": "812583541 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583541",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583541 ",
+            "material_no": null,
+            "description": "812583541 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583541",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583543 ",
+            "material_no": null,
+            "description": "812583543 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583543",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583543 ",
+            "material_no": null,
+            "description": "812583543 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583543",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583543 ",
+            "material_no": null,
+            "description": "812583543 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583543",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583543 ",
+            "material_no": null,
+            "description": "812583543 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583543",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583545 ",
+            "material_no": null,
+            "description": "812583545 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583545",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583545 ",
+            "material_no": null,
+            "description": "812583545 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583545",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583545 ",
+            "material_no": null,
+            "description": "812583545 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583545",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "812583545 ",
+            "material_no": null,
+            "description": "812583545 / 08.09.2026",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.09,
+            "hs_code": "812583545",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

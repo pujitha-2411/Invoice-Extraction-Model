@@ -1,0 +1,31 @@
+{
+  "file_name": "22C0870258_4030526766_Commercial_Invoice_f053af92_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "94930672",
+  "invoice_date": "11/16/26",
+  "invoice_value": 2639.87,
+  "purchase_order_number": "Net30Days",
+  "currency": "USD",
+  "consignor_name": "INDIA Ultrasound LLC INDIA",
+  "consignor_address": null,
+  "consignee_name": "INDIA LIMITED",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": "Description",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "263987"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [],
+  "doc_type": "scanned"
+}

@@ -1,0 +1,37 @@
+{
+  "file_name": "inv (7) 1.pdf",
+  "processing_time_ms": 30046.3,
+  "total_invoices_found": 2,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALIDATION_ERROR",
+      "validation_errors": "3 validation errors for CommercialInvoiceSchema\ninvoice_value\n  Field required [type=missing, input_value={'invoice_number': '2607V...or_name': 'MACLA, S.A.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ncurrency\n  Field required [type=missing, input_value={'invoice_number': '2607V...or_name': 'MACLA, S.A.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nconsignee_name\n  Field required [type=missing, input_value={'invoice_number': '2607V...or_name': 'MACLA, S.A.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+      "raw_merged_fields": {
+        "invoice_number": "2607VF0065",
+        "invoice_date": "03/07/26",
+        "incoterms": "CIF",
+        "consignor_name": "MACLA, S.A."
+      }
+    },
+    {
+      "pages": [
+        3
+      ],
+      "source": "rapidocr",
+      "status": "VALIDATION_ERROR",
+      "validation_errors": "1 validation error for CommercialInvoiceSchema\nconsignee_name\n  Field required [type=missing, input_value={'invoice_number': '2605V....A.', 'currency': 'USD'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+      "raw_merged_fields": {
+        "invoice_number": "2605VF0370",
+        "invoice_date": "29/05/26",
+        "invoice_value": "195.75",
+        "incoterms": "CIF",
+        "consignor_name": "MACLA, S.A.",
+        "currency": "USD"
+      }
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "file_name": "INV (4).pdf",
+  "processing_time_ms": 344.04,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4000535443",
+        "invoice_date": "22.09.2026",
+        "invoice_value": 163620.0,
+        "currency": "EUR",
+        "consignor_name": "Invoice La-Pha-Pack GmbH",
+        "consignee_name": "La-Pha-Pack GmbH",
+        "po_number": "6PMSCK601W",
+        "hs_code": "70172000",
+        "container_number": null,
+        "gross_weight": 974.0,
+        "net_weight": null,
+        "packages_count": 974,
+        "country_of_origin": "CN",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "4000535443",
+            "material_no": null,
+            "description": "4000535443 22.09.2026 1",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 22.09,
+            "hs_code": "4000535443",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 13.03.2026 / 6003450786 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 13.03,
+            "amount": 22.09,
+            "hs_code": "6003450786",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "6PMSCK601W",
+            "description": "1 6PMSCK601W 2500 2000 pack(s) 100 81,81 163.620,00",
+            "quantity": null,
+            "unit_price": 81.81,
+            "amount": 163620.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 07.08.2026 / 6003534499 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 7.08,
+            "amount": 22.09,
+            "hs_code": "6003534499",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "19",
+            "material_no": "72605-254630",
+            "description": "19 72605-254630 1 1 pack(s) 1 208,50 208,50",
+            "quantity": null,
+            "unit_price": 208.5,
+            "amount": 208.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 31.08.2026 / 6003546523 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 31.08,
+            "amount": 22.09,
+            "hs_code": "6003546523",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "40005-259070A",
+            "description": "1 40005-259070A 1 1 pack(s) 1 1.203,81",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1203.81,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1.203,81",
+            "material_no": null,
+            "description": "1.203,81",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1203.81,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 01.09.2026 / 6003547135 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 1.09,
+            "amount": 22.09,
+            "hs_code": "6003547135",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "35003-053030",
+            "description": "3 35003-053030 20 10 pack(s) 1 145,50 1.455,00",
+            "quantity": null,
+            "unit_price": 145.5,
+            "amount": 1455.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 07.09.2026 / 6003550277 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 7.09,
+            "amount": 22.09,
+            "hs_code": "6003550277",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "7",
+            "material_no": "25205-254630",
+            "description": "7 25205-254630 5 5 pack(s) 1 131,70 658,50",
+            "quantity": null,
+            "unit_price": 131.7,
+            "amount": 658.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "13",
+            "material_no": "28805-254630",
+            "description": "13 28805-254630 1 1 pack(s) 1 137,70 137,70",
+            "quantity": null,
+            "unit_price": 137.7,
+            "amount": 137.7,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "14",
+            "material_no": "25805-014001",
+            "description": "14 25805-014001 3 3 pack(s) 4 88,80 266,40",
+            "quantity": null,
+            "unit_price": 88.8,
+            "amount": 266.4,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "16",
+            "material_no": "70605-254630",
+            "description": "16 70605-254630 3 3 pack(s) 1 555,30",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 555.3,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "185,10",
+            "material_no": null,
+            "description": "185,10",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 185.1,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 08.09.2026 / 6003550937 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 8.09,
+            "amount": 22.09,
+            "hs_code": "6003550937",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "35005-104630",
+            "description": "3 35005-104630 3 3 pack(s) 1 144,80 434,40",
+            "quantity": null,
+            "unit_price": 144.8,
+            "amount": 434.4,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 16.09.2026 / 6003555712 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 16.09,
+            "amount": 22.09,
+            "hs_code": "6003555712",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "CHSC9-40",
+            "description": "1 CHSC9-40 1000 1000 pack(s) 100 2,50 2.500,00",
+            "quantity": null,
+            "unit_price": 2.5,
+            "amount": 2500.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "28105-254630",
+            "description": "2 28105-254630 77 77 pack(s) 1 129,80 9.994,60",
+            "quantity": null,
+            "unit_price": 129.8,
+            "amount": 9994.6,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "28105-154630",
+            "description": "3 28105-154630 50 50 pack(s) 1 102,80 5.140,00",
+            "quantity": null,
+            "unit_price": 102.8,
+            "amount": 5140.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4",
+            "material_no": "30105-254630",
+            "description": "4 30105-254630 35 35 pack(s) 1 135,60 4.746,00",
+            "quantity": null,
+            "unit_price": 135.6,
+            "amount": 4746.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "6",
+            "material_no": "28105-104630",
+            "description": "6 28105-104630 24 10 pack(s) 1 95,20 952,00",
+            "quantity": null,
+            "unit_price": 95.2,
+            "amount": 952.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "7",
+            "material_no": "6PCV20-1R",
+            "description": "7 6PCV20-1R 20 20 pack(s) 100 30,10 602,00",
+            "quantity": null,
+            "unit_price": 30.1,
+            "amount": 602.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "8",
+            "material_no": "71805-254630",
+            "description": "8 71805-254630 10 3 pack(s) 1 184,30 552,90",
+            "quantity": null,
+            "unit_price": 184.3,
+            "amount": 552.9,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9",
+            "material_no": "25005-254630",
+            "description": "9 25005-254630 9 9 pack(s) 1 110,60 995,40",
+            "quantity": null,
+            "unit_price": 110.6,
+            "amount": 995.4,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "11",
+            "material_no": "6PRC11STS1R",
+            "description": "11 6PRC11STS1R 5 5 pack(s) 100 4,20 21,00",
+            "quantity": null,
+            "unit_price": 4.2,
+            "amount": 21.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "13",
+            "material_no": "28103-154630",
+            "description": "13 28103-154630 3 3 pack(s) 1 111,90 335,70",
+            "quantity": null,
+            "unit_price": 111.9,
+            "amount": 335.7,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "205,80",
+            "material_no": null,
+            "description": "205,80 617,40",
+            "quantity": null,
+            "unit_price": 205.8,
+            "amount": 617.4,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "15",
+            "material_no": "30103-064630",
+            "description": "15 30103-064630 2 2 pack(s) 1 103,10 206,20",
+            "quantity": null,
+            "unit_price": 103.1,
+            "amount": 206.2,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": "ES903",
+            "description": "20 ES903 2 2 pack(s) 1 562,10 1.124,20",
+            "quantity": null,
+            "unit_price": 562.1,
+            "amount": 1124.2,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "22",
+            "material_no": "25303-154630",
+            "description": "22 25303-154630 1 1 pack(s) 1 137,50 137,50",
+            "quantity": null,
+            "unit_price": 137.5,
+            "amount": 137.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Your Order",
+            "material_no": null,
+            "description": "Your Order (Date / Order No.(s.)): 17.09.2026 / 6003556334 Delivery Date: 22.09.2026",
+            "quantity": null,
+            "unit_price": 17.09,
+            "amount": 22.09,
+            "hs_code": "6003556334",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "ES903",
+            "description": "1 ES903 1 1 pack(s) 1 562,10 562,10",
+            "quantity": null,
+            "unit_price": 562.1,
+            "amount": 562.1,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "197.026,61",
+            "material_no": null,
+            "description": "197.026,61 0,00 0,00 197.026,61 0,00 197.026,61",
+            "quantity": null,
+            "unit_price": 0.0,
+            "amount": 197026.61,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "file_name": "INV (17).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "rapidocr (empty)"
+  },
+  "invoice_number": "11206977",
+  "invoice_date": "31-Aug-2026",
+  "invoice_value": 30970.0,
+  "purchase_order_number": null,
+  "currency": "RMB",
+  "consignor_name": "Development",
+  "consignor_address": null,
+  "consignee_name": "Otis Elevator",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "309700"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "DAA261M2",
+      "item_description": "Elevator Parts DAA261M2 SHEAVE",
+      "hs_code": null,
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 3097.0,
+      "item_disc": null,
+      "item_value": 15485.0
+    },
+    {
+      "item_no": "2",
+      "item_code": "DAA261M5",
+      "item_description": "Elevator Parts DAA261M5 SHEAVE",
+      "hs_code": null,
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 3097.0,
+      "item_disc": null,
+      "item_value": 15485.0
+    }
+  ],
+  "doc_type": "mixed"
+}

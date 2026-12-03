@@ -1,0 +1,62 @@
+{
+  "file_name": "INV_e053af4c_signed.pdf",
+  "processing_time_ms": 7988.85,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "11/25/2026",
+        "invoice_value": 20333.98,
+        "currency": "USD",
+        "consignor_name": "Hongywell International Inc",
+        "consignee_name": "Honeywell Automation I Ltd",
+        "po_number": null,
+        "hs_code": "8536509055",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "US",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "001",
+            "material_no": null,
+            "description": "001 HM1 8536.50.9055 EAR99 US 495.65 20,321.65",
+            "quantity": null,
+            "unit_price": 495.65,
+            "amount": 20321.65,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "20,321.65",
+            "material_no": null,
+            "description": "20,321.65",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 20321.65,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20,333.98",
+            "material_no": null,
+            "description": "20,333.98",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 20333.98,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file_name": "22C0870261_4030526903_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "94931116",
+  "invoice_date": "11/20/26",
+  "invoice_value": null,
+  "purchase_order_number": "Net",
+  "currency": "USD",
+  "consignor_name": "INDIA PHILIPS Ultrasound LLC",
+  "consignor_address": null,
+  "consignee_name": "Invoice Date: 11/20/26",
+  "consignee_address": "Terms: Net30Days Invoice amount: $ 5,101.40",
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "CN",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "510140"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [],
+  "doc_type": "scanned"
+}

@@ -1,0 +1,180 @@
+{
+  "file_name": "INV & PL 2.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "INV & PL 2.pdf",
+        "page_sources": {
+          "page_1": "rapidocr",
+          "page_2": "rapidocr",
+          "page_3": "rapidocr",
+          "page_4": "rapidocr",
+          "page_5": "rapidocr",
+          "page_6": "rapidocr",
+          "page_7": "rapidocr",
+          "page_8": "rapidocr",
+          "page_9": "rapidocr"
+        },
+        "invoice_number": "EELIPSE",
+        "invoice_date": "01/08/2025",
+        "invoice_value": 251.12,
+        "purchase_order_number": "47302",
+        "currency": "USD",
+        "consignor_name": "PVT information Shipment",
+        "consignor_address": null,
+        "consignee_name": null,
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 1.0,
+        "net_weight": 1.0,
+        "incoterms": "FCA",
+        "country_of_origin": null,
+        "eccn": "EAR99",
+        "container_number": null,
+        "hs_code": [
+          "1052057",
+          "501201",
+          "328309"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 1052057 EAR99 NLR",
+            "hs_code": "1052057",
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 125.56,
+            "item_disc": null,
+            "item_value": 251.12
+          },
+          {
+            "item_no": "2",
+            "item_code": "MX53771",
+            "item_description": "001 MX53771 MXGCONEASY EAR99 NLR",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 866.38,
+            "item_disc": null,
+            "item_value": 866.38
+          },
+          {
+            "item_no": "3",
+            "item_code": null,
+            "item_description": "002 501201 EAR99 NLR",
+            "hs_code": "501201",
+            "quantity": 9.0,
+            "UOM": "PCS",
+            "unit_price": 51.66,
+            "item_disc": null,
+            "item_value": 464.94
+          },
+          {
+            "item_no": "4",
+            "item_code": null,
+            "item_description": "003 1052057 PLN ANSI END PLTASY EAR99 NLR",
+            "hs_code": "1052057",
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 125.56,
+            "item_disc": null,
+            "item_value": 251.12
+          },
+          {
+            "item_no": "5",
+            "item_code": "MX27731",
+            "item_description": "004 MX27731 ASY EAR99 NLR",
+            "hs_code": null,
+            "quantity": 5.0,
+            "UOM": "PCS",
+            "unit_price": 74.85,
+            "item_disc": null,
+            "item_value": 374.25
+          },
+          {
+            "item_no": "6",
+            "item_code": "MX47238",
+            "item_description": "005 MX47238 FR56 EAR99 NLR",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 284.17,
+            "item_disc": null,
+            "item_value": 284.17
+          },
+          {
+            "item_no": "7",
+            "item_code": null,
+            "item_description": "006 27540 BLWR EAR99 NLR",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 106.71,
+            "item_disc": null,
+            "item_value": 106.71
+          },
+          {
+            "item_no": "8",
+            "item_code": "MX24649",
+            "item_description": "007 MX24649 ANSI IMPLR EAR99 NLR IUS",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 118.03,
+            "item_disc": null,
+            "item_value": 118.03
+          },
+          {
+            "item_no": "9",
+            "item_code": null,
+            "item_description": "008 27536 BLWR HSG EAR99 NLR",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 56.92,
+            "item_disc": null,
+            "item_value": 56.92
+          },
+          {
+            "item_no": "10",
+            "item_code": "MX47238",
+            "item_description": "009 MX47238 EAR99 NLR",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 284.17,
+            "item_disc": null,
+            "item_value": 284.17
+          },
+          {
+            "item_no": "11",
+            "item_code": "EC100077",
+            "item_description": "010 EC100077 EAR99 NLR",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 168.71,
+            "item_disc": null,
+            "item_value": 337.42
+          },
+          {
+            "item_no": "12",
+            "item_code": "MX35553",
+            "item_description": "011 MX35553 SHRD EAR99 NLR",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 138.98,
+            "item_disc": null,
+            "item_value": 138.98
+          }
+        ]
+      }
+    }
+  ]
+}

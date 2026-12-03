@@ -1,0 +1,64 @@
+{
+  "file_name": "INV 12.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "INV 12.pdf",
+        "page_sources": {
+          "page_1": "rapidocr",
+          "page_2": "rapidocr",
+          "page_3": "rapidocr"
+        },
+        "invoice_number": null,
+        "invoice_date": "01/13/2025",
+        "invoice_value": 3624.54,
+        "purchase_order_number": "4420793200",
+        "currency": "USD",
+        "consignor_name": "Juarez International INSTRUCTION",
+        "consignor_address": null,
+        "consignee_name": "Honeywell Inc. Honeywell Sensing Control INDIA",
+        "consignee_address": null,
+        "number_of_packages": 1.0,
+        "gross_weight": 1.0,
+        "net_weight": 1.0,
+        "incoterms": "EXW",
+        "country_of_origin": "TW",
+        "eccn": "EAR99",
+        "container_number": null,
+        "hs_code": [
+          "362000",
+          "799367713",
+          "0799367713"
+        ],
+        "cbm": null,
+        "freight_charges": 3620.0,
+        "tracking_id": "5867509222",
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": null,
+            "quantity": 1.82,
+            "UOM": "PCS",
+            "unit_price": 2.5,
+            "item_disc": null,
+            "item_value": 4.54
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "001 Vertical Assy EAR99 NLR 500",
+            "hs_code": null,
+            "quantity": 500.0,
+            "UOM": "PCS",
+            "unit_price": 7.24,
+            "item_disc": null,
+            "item_value": 3620.0
+          }
+        ]
+      }
+    }
+  ]
+}

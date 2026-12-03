@@ -1,0 +1,63 @@
+{
+  "file_name": "533287826112026INBOM4BE1281120261136.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf"
+  },
+  "invoice_number": "PUNE211153",
+  "invoice_date": "26/11/2026",
+  "invoice_value": 8807.69,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": "have not received and not any information",
+  "consignor_address": null,
+  "consignee_name": "COPY BOTHELL EVERETT correct the",
+  "consignee_address": null,
+  "number_of_packages": 0.0,
+  "gross_weight": null,
+  "net_weight": 1.0,
+  "incoterms": "CIF",
+  "country_of_origin": "PUNE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "90181290",
+    "564021",
+    "154614",
+    "20261128",
+    "119877",
+    "846032"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "90181290 85044090 300014064531 453562134681 Ebox Power Assembly Supply VPPM NOS NOS",
+      "hs_code": "90181290",
+      "quantity": 0.29,
+      "UOM": "PCS",
+      "unit_price": 1198.77,
+      "item_disc": null,
+      "item_value": 347.37
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Amount Duty",
+      "hs_code": "564021",
+      "quantity": 1.5,
+      "UOM": "PCS",
+      "unit_price": 5640.21,
+      "item_disc": null,
+      "item_value": 8460.32
+    }
+  ],
+  "doc_type": "digital"
+}

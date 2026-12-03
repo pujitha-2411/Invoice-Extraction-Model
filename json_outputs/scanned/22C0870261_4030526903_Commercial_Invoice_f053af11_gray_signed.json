@@ -1,0 +1,31 @@
+{
+  "file_name": "22C0870261_4030526903_Commercial_Invoice_f053af11_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "94931116",
+  "invoice_date": "11/20/26",
+  "invoice_value": 5101.4,
+  "purchase_order_number": "Net30Days",
+  "currency": "USD",
+  "consignor_name": "LIMITED PHILIPS LLC Hwy",
+  "consignor_address": null,
+  "consignee_name": "PHILIPS LIMITED PHILIPS",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": "Description",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "510140"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [],
+  "doc_type": "scanned"
+}

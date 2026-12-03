@@ -1,0 +1,77 @@
+{
+  "file_name": "REVISED INV.pdf",
+  "page_sources": {
+    "page_1": "pymupdf"
+  },
+  "invoice_number": null,
+  "invoice_date": "01-Sep-26",
+  "invoice_value": 102476.81,
+  "purchase_order_number": "70760013",
+  "currency": "RMB",
+  "consignor_name": "INDUSTRIAL ZONE, Elevator",
+  "consignor_address": null,
+  "consignee_name": "address Company ( INDIA ) LTD BRANCH Notify Delivery address",
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": 20.0,
+  "incoterms": "FOB",
+  "country_of_origin": "CN",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "70760013",
+    "70774515",
+    "293625"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "NAA25090AB11",
+      "item_description": "NAA25090AB11 NAA25090AB4 70760013 70760013 2645 145",
+      "hs_code": "70760013",
+      "quantity": 1.12,
+      "UOM": "PCS",
+      "unit_price": 18.02,
+      "item_disc": null,
+      "item_value": 20.25
+    },
+    {
+      "item_no": "2",
+      "item_code": "NAA25090AB5",
+      "item_description": "NAA25090AB5 NAA25090AB7 70760013 70760013 1859",
+      "hs_code": "70760013",
+      "quantity": 1.36,
+      "UOM": "PCS",
+      "unit_price": 14.94,
+      "item_disc": null,
+      "item_value": 20.25
+    },
+    {
+      "item_no": "3",
+      "item_code": "NAA25090Y6",
+      "item_description": "NAA25090Y6 NAA323N101 BST BST Button FLR BTN Module MKG MIRROR GOLD 70760013 70760013",
+      "hs_code": "70760013",
+      "quantity": 0.95,
+      "UOM": "PCS",
+      "unit_price": 24.36,
+      "item_disc": null,
+      "item_value": 23.14
+    },
+    {
+      "item_no": "4",
+      "item_code": "DAA23500D48",
+      "item_description": "DAA23500D48 DAA10204G352 INTMDT Sing ilum PAN Blue ARROWMONOCHROME SIMPLEX 70774515 70775356 4729",
+      "hs_code": "70774515",
+      "quantity": 0.13,
+      "UOM": "PCS",
+      "unit_price": 94.58,
+      "item_disc": null,
+      "item_value": 12.12
+    }
+  ],
+  "doc_type": "digital"
+}

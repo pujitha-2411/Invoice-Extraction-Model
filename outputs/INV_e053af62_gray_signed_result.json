@@ -1,0 +1,93 @@
+{
+  "file_name": "INV_e053af62_gray_signed.pdf",
+  "processing_time_ms": 18851.21,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "14.11.26",
+        "invoice_value": 10802.0,
+        "currency": "EUR",
+        "consignor_name": "Honeywell Measurex (lreland) Limited",
+        "consignee_name": "Eclipse Combustion Pvt. Ltd",
+        "po_number": "4423679259",
+        "hs_code": "84162080",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 100.0,
+        "packages_count": 2,
+        "country_of_origin": "DE",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31245356 dd.14.11.26 Your order date: 02.08.2026",
+            "quantity": null,
+            "unit_price": 14.11,
+            "amount": 2.08,
+            "hs_code": "31245356",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21774058 dd.12.11.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 12.11,
+            "hs_code": "21774058",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm.no",
+            "material_no": null,
+            "description": "Confirm.no.: 41109151 dd.02.08.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 2.08,
+            "hs_code": "41109151",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0230",
+            "material_no": null,
+            "description": "0230 22,00 84033020 10.802,00",
+            "quantity": null,
+            "unit_price": 22.0,
+            "amount": 10802.0,
+            "hs_code": "84033020",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0231",
+            "material_no": null,
+            "description": "0231 22,00 35445302 76,56",
+            "quantity": null,
+            "unit_price": 22.0,
+            "amount": 76.56,
+            "hs_code": "35445302",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "31245356 d",
+            "material_no": null,
+            "description": "31245356 dd.14.11.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 14.11,
+            "hs_code": "31245356",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

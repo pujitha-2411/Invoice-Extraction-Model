@@ -1,0 +1,172 @@
+{
+  "file_name": "22C0855387_4397570390_Commercial Invoice (1).pdf",
+  "processing_time_ms": 15951.82,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "01-Sep-26",
+        "invoice_value": 102476.81,
+        "currency": "CNY",
+        "consignor_name": "SHANGHAI BST ELECTRONIC CO., LTD",
+        "consignee_name": "SHANGHAI BST ELECTRONIC CO.,LTD",
+        "po_number": "70760013",
+        "hs_code": "70774515",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "CHINA",
+        "incoterms": "FOB",
+        "line_items": [
+          {
+            "item_no": "1 NAA25090",
+            "material_no": "NAA25090AB10",
+            "description": "1 NAA25090AB10 BST-GREEN-SS4 70760013 220 20.25 4455",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 20.25,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2 NAA25090",
+            "material_no": "NAA25090AB105",
+            "description": "2 NAA25090AB105 BST BUTTON-RED 70760013 10 18.02 16.4 164",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 18.02,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": null,
+            "description": "3 4 NAA25090AB4 NAA25090AB11 SSMR[NE300] BST-RED-SS4 BST-GREEN- 70760013 70760013 2645 145 20.25 47662.9 2936.25",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 20.25,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5 NAA25090",
+            "material_no": "NAA25090AB5",
+            "description": "5 NAA25090AB5 BST-RED-SSMR 70760013 1859 14.94 27773.46",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 14.94,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "6 NAA25090",
+            "material_no": "NAA25090AB7",
+            "description": "6 NAA25090AB7 BST-BLUE-SS4 70760013 70760013 06 10 20.25 18.02 1822.5 180.2",
+            "quantity": null,
+            "unit_price": 20.25,
+            "amount": 18.02,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9 NAA25090",
+            "material_no": "NAA25090Y6",
+            "description": "9 NAA25090Y6 BST Button Module SSMG\"DO\" 70760013 5 24.36 121.8",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 24.36,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10 NAA323N",
+            "material_no": "NAA323N101",
+            "description": "10 NAA323N101 BST FLR BTN MKG 1 MIRROR GOLD 70760013 5 23.14 115.7",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 23.14,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "11 NAA323N",
+            "material_no": "NAA323N105",
+            "description": "11 NAA323N105 12 WAA323A10 BST FLR BTN MKG 5 MIRROR GOLD CAR Call Button with (O) Mark 70760013 70760013 35 15 23.14 50 ",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 23.14,
+            "hs_code": "70760013",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "14 DCA2680",
+            "material_no": "DCA26800CR4",
+            "description": "14 DCA26800CR4 15 DAA23500D48 INTMDT PAN HB/HPIUP-DN ARROWMONOCHROME SS#4 SIMPLEX POSITIONINDICATOR STN LCD 70774515 707",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 94.58,
+            "hs_code": "70774515",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "16 DAA1020",
+            "material_no": "DAA10204G352",
+            "description": "16 DAA10204G352 Sing ilum Blue w/brailI-DC 70775356 40 12.12 484.8",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 12.12,
+            "hs_code": "70775356",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "18",
+            "material_no": "NAA25090AA2",
+            "description": "18 NAA25090AA2 BST-ALM-SSMR 70775356 20 30.19 603.8 492",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 30.19,
+            "hs_code": "70775356",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "19",
+            "material_no": null,
+            "description": "19 20 NAA25090AB111 NAA25090AB105 BST BUTTON-RED-SSMR[NE300] BST BUTTON-YELLOW-SSMR[NE300] 70775356 70775356 30 20 18.02",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 18.02,
+            "hs_code": "70775356",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "22",
+            "material_no": null,
+            "description": "22 23 NAA25090AB8 NAA25090AB7 BST-BLUE-SS4 BST-BLUE-SSMR 70775356 70775356 20 20 20.25 18.02 360.4 405",
+            "quantity": null,
+            "unit_price": 20.25,
+            "amount": 18.02,
+            "hs_code": "70775356",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "26",
+            "material_no": "NAA323N116",
+            "description": "26 NAA323N116 BST FS BUTTON,SSMGOLD 16PL 2018-2022 70776467 5 23.14 115.7",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 23.14,
+            "hs_code": "70776467",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

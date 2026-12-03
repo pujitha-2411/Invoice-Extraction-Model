@@ -1,0 +1,19 @@
+[
+  {
+    "inv no": "95574897",
+    "inv date": "02.09.2025",
+    "inv value": 3420.0,
+    "consignee name and address": "PHILIPS INDIA LTD",
+    "consigner name and address": "ADVANTECH EUROPE B.V",
+    "country of origin": null,
+    "unit price": 342.0,
+    "item description": "1 NRE-DMSU - 10 342,00 3.420,00",
+    "quantity": null,
+    "item value": 3420.0,
+    "item code": "NRE-DMSU",
+    "UOM units": null,
+    "hs/tariff no": null,
+    "currency": "EUR",
+    "inco terms": "EXW"
+  }
+]

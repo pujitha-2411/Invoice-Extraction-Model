@@ -1,0 +1,67 @@
+{
+  "file_name": "INV (24).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "22.11.2026",
+  "invoice_value": 3.096,
+  "purchase_order_number": "265395715",
+  "currency": "EUR",
+  "consignor_name": "Elster-lnstromet INDIA PVT",
+  "consignor_address": null,
+  "consignee_name": "Order",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1194.0,
+  "net_weight": 894.0,
+  "incoterms": "FCA",
+  "country_of_origin": "Germany",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "73025763",
+    "90289090",
+    "90269000"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "7903039432",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "C-903-302-101-005",
+      "item_description": "000050 Display board",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 119.0,
+      "item_disc": null,
+      "item_value": 119.0
+    },
+    {
+      "item_no": "2",
+      "item_code": "C-903-302-101-101",
+      "item_description": "000060 SpareUSM Mainboardassembly",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 1.889,
+      "item_disc": null,
+      "item_value": 1.889
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "000070 73025763",
+      "hs_code": "73025763",
+      "quantity": 0.0,
+      "UOM": "PCS",
+      "unit_price": 544.25,
+      "item_disc": null,
+      "item_value": 1.088
+    }
+  ],
+  "doc_type": "scanned"
+}

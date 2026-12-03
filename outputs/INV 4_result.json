@@ -1,0 +1,31 @@
+{
+  "file_name": "INV 4.pdf",
+  "processing_time_ms": 21735.94,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "13.01.2025",
+        "invoice_value": 1949.0,
+        "currency": "EUR",
+        "consignor_name": "Honeywell International (India) Pvt Ltd",
+        "consignee_name": "Honeyweil Intemational (India) Private Limited",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": 45357.0,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "FCA"
+      }
+    }
+  ]
+}

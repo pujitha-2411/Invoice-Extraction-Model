@@ -1,0 +1,231 @@
+{
+  "file_name": "INV AND PL.pdf",
+  "processing_time_ms": 501.57,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501608759",
+        "invoice_date": "20-Sep-2026",
+        "invoice_value": 70555.09,
+        "currency": "EUR",
+        "consignor_name": "Dionex China Limited",
+        "consignee_name": "Dionex China Limited",
+        "po_number": "Units 10-13 & 15-16, Level 13, Tower1,",
+        "hs_code": "90272000",
+        "container_number": null,
+        "gross_weight": 269.0,
+        "net_weight": 249.0,
+        "packages_count": 2,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "4501608759",
+            "material_no": null,
+            "description": "4501608759 2 VANQUISH DUO HPLC System with VWD, DAD Detector and accessories 90272000 DE $ 35,277.55 $ 70,555.09",
+            "quantity": null,
+            "unit_price": 35277.55,
+            "amount": 70555.09,
+            "hs_code": "4501608759",
+            "country_of_origin": "DE"
+          },
+          {
+            "item_no": "Pallet2",
+            "material_no": null,
+            "description": "Pallet2 812608327 VF-S02-A-03 SYSTEM BASE VANQUISH DUO 1 122 112 120x80x147 120 80 147 1.41 20260918-33S FTN-INDIA 45016",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1.41,
+            "hs_code": "812608327",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 VF-S02-A-03 SYSTEM BASE VANQUISH DUO 2 EA 2,256.65 EUR 4,513.30 EUR",
+            "quantity": null,
+            "unit_price": 2256.65,
+            "amount": 4513.3,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": null,
+            "description": "30 6000.1090 POWER CORD INDIA-VERSION /SA SW, 1.8M 16 EA 0.03 EUR 0.48 EUR",
+            "quantity": null,
+            "unit_price": 0.03,
+            "amount": 0.48,
+            "hs_code": "60001090",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": null,
+            "description": "40 VF-A40-A-03 DUAL SPLIT SAMPLER FT 2 EA 18,678.78 EUR 37,357.56 EUR",
+            "quantity": null,
+            "unit_price": 18678.78,
+            "amount": 37357.56,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "50",
+            "material_no": null,
+            "description": "50 VC-C10-A-03 COLUMN COMPARTMENT C 4 EA 2,204.16 EUR 8,816.64 EUR",
+            "quantity": null,
+            "unit_price": 2204.16,
+            "amount": 8816.64,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "60",
+            "material_no": null,
+            "description": "60 6732.0007 CONVERSION KIT, VTCC VC/VH 2 EA 153.74 EUR 307.48 EUR",
+            "quantity": null,
+            "unit_price": 153.74,
+            "amount": 307.48,
+            "hs_code": "67320007",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "70",
+            "material_no": null,
+            "description": "70 6261.5065A VIPER TQ ADAPTER, SST (2 PCS.) 4 EA 72.00 EUR 288.00 EUR",
+            "quantity": null,
+            "unit_price": 72.0,
+            "amount": 288.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "80",
+            "material_no": null,
+            "description": "80 6036.2200 STRONG SOLVENT LOOP 4 EA 137.70 EUR 550.80 EUR",
+            "quantity": null,
+            "unit_price": 137.7,
+            "amount": 550.8,
+            "hs_code": "60362200",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "90",
+            "material_no": null,
+            "description": "90 6261.5060 VIPER TQ UNION, TITANIUM 4 EA 39.00 EUR 156.00 EUR",
+            "quantity": null,
+            "unit_price": 39.0,
+            "amount": 156.0,
+            "hs_code": "62615060",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "110",
+            "material_no": null,
+            "description": "110 6083.2000 Tungsten lamp, VF/C-D1x/D4 U3DAD/MWD/VWD 1 EA 151.55 EUR 151.55 EUR",
+            "quantity": null,
+            "unit_price": 151.55,
+            "amount": 151.55,
+            "hs_code": "60832000",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "120",
+            "material_no": null,
+            "description": "120 VC-D40-A-01 VARIABLE WAVELENGTH DETECTOR C 3 EA 4,421.31 EUR 13,263.93 EUR",
+            "quantity": null,
+            "unit_price": 4421.31,
+            "amount": 13263.93,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "130",
+            "material_no": null,
+            "description": "130 6077.0250 FLOW CELL STD, 11UL, VF/C-D4 3 EA 691.72 EUR 2,075.16 EUR",
+            "quantity": null,
+            "unit_price": 691.72,
+            "amount": 2075.16,
+            "hs_code": "60770250",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "140",
+            "material_no": null,
+            "description": "140 6083.2425 WASTE LINE, VH-D1 4 EA 153.02 EUR 612.08 EUR",
+            "quantity": null,
+            "unit_price": 153.02,
+            "amount": 612.08,
+            "hs_code": "60832425",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 6083.0510 FLOW CELL STD, 13UL, VF/C-D1X 1 EA 752.85 EUR 752.85 EUR",
+            "quantity": null,
+            "unit_price": 752.85,
+            "amount": 752.85,
+            "hs_code": "60830510",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 4801.0000 Installation/Qualific. HARDWARE folder 4 EA 21.33 EUR 85.32 EUR",
+            "quantity": null,
+            "unit_price": 21.33,
+            "amount": 85.32,
+            "hs_code": "48010000",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": null,
+            "description": "30 3323.0010 OQ/PQ standards (caffeine, pyrene) 2 EA 236.72 EUR 473.44 EUR",
+            "quantity": null,
+            "unit_price": 236.72,
+            "amount": 473.44,
+            "hs_code": "33230010",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 6751.1855 VIPER TQ SST 0.18X550 MM 4 EA 93.75 EUR 375.00 EUR",
+            "quantity": null,
+            "unit_price": 93.75,
+            "amount": 375.0,
+            "hs_code": "67511855",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 6850.1913A SampleLoop left 100uL MP35N VH/VF-A10/40 2 EA 387.75 EUR 775.50 EUR",
+            "quantity": null,
+            "unit_price": 387.75,
+            "amount": 775.5,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

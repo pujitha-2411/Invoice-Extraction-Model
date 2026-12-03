@@ -1,0 +1,19 @@
+[
+  {
+    "invoice no": null,
+    "invoice date": "10.01.2025",
+    "invoice value": 1485.0,
+    "consignee name and address": "Honeywell Automation India Limited",
+    "consigner name and address": "HONEYWELL TAIWAN LTD",
+    "country of origin": "EA",
+    "unit price": null,
+    "item description": null,
+    "quantity": null,
+    "item value": null,
+    "item code": null,
+    "UOM units": null,
+    "hs/tariff no": "90328990",
+    "currency": "USD",
+    "inco terms": "EXW"
+  }
+]

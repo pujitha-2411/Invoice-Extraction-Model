@@ -1,0 +1,27 @@
+{
+  "file_name": "INV.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "23.11.2026",
+  "invoice_value": 1.695,
+  "purchase_order_number": "411013PUNE-PUNE",
+  "currency": "USD",
+  "consignor_name": "Honeywell Measurex(lreland) LTD",
+  "consignor_address": null,
+  "consignee_name": "Honeywell Automation INDIA LIMITED Honeywell Automation LIMITED",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 47.0,
+  "net_weight": 47.0,
+  "incoterms": "EXW",
+  "country_of_origin": "China",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

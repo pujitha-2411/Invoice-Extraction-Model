@@ -1,0 +1,52 @@
+{
+  "file_name": "60411.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60411.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf",
+          "page_3": "pymupdf",
+          "page_4": "pymupdf"
+        },
+        "invoice_number": "of",
+        "invoice_date": "2023-04-14",
+        "invoice_value": 4034.12,
+        "purchase_order_number": "+12083634829",
+        "currency": "USD",
+        "consignor_name": "America MICRON INC BOISE attached package Courier Exchange",
+        "consignor_address": null,
+        "consignee_name": "INDIA Micron America States America Micron Technology",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 4.0,
+        "net_weight": 4.0,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "403412"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "PCB UNITED STATES PCS",
+            "hs_code": null,
+            "quantity": 4034.12,
+            "UOM": "PCS",
+            "unit_price": 1.0,
+            "item_disc": null,
+            "item_value": 4034.12
+          }
+        ]
+      }
+    }
+  ]
+}

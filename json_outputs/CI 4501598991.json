@@ -1,0 +1,62 @@
+{
+  "file_name": "CI 4501598991.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf",
+    "page_7": "pymupdf",
+    "page_8": "pymupdf",
+    "page_9": "pymupdf",
+    "page_10": "pymupdf",
+    "page_11": "pymupdf",
+    "page_12": "pymupdf",
+    "page_13": "pymupdf",
+    "page_14": "pymupdf",
+    "page_15": "pymupdf",
+    "page_16": "pymupdf",
+    "page_17": "pymupdf",
+    "page_18": "pymupdf",
+    "page_19": "pymupdf",
+    "page_20": "pymupdf",
+    "page_21": "pymupdf",
+    "page_22": "pymupdf"
+  },
+  "invoice_number": "4501598991",
+  "invoice_date": "17-Sep-2026",
+  "invoice_value": 12163.74,
+  "purchase_order_number": "4501598991",
+  "currency": "EUR",
+  "consignor_name": "DIONEX CHINA LIMITED , DIONEX CHINA LIMITED DIONEX CHINA LIMITED HONG KONG",
+  "consignor_address": null,
+  "consignee_name": "DIONEX KONG DIONEX Commerce Centre, Kwai Cheong Kwai Chung, HONG KONG THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Dussa THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Dussa THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Dussa THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Dussa THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD",
+  "consignee_address": null,
+  "number_of_packages": 4,
+  "gross_weight": 224.0,
+  "net_weight": 298.0,
+  "incoterms": null,
+  "country_of_origin": "CN MX US CN US PT US",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501598991"
+  ],
+  "cbm": 3.189616,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "4501598991 Thermo Dionex Ion Chromatography ICS6 90272000",
+      "hs_code": "4501598991",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 152461.78,
+      "item_disc": null,
+      "item_value": 152461.78
+    }
+  ]
+}

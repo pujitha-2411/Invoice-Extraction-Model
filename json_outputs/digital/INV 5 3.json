@@ -1,0 +1,55 @@
+{
+  "file_name": "INV 5 3.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf"
+  },
+  "invoice_number": "www,comprion,com",
+  "invoice_date": null,
+  "invoice_value": 1267.45,
+  "purchase_order_number": "33104",
+  "currency": "USD",
+  "consignor_name": "Until general If date Please",
+  "consignor_address": null,
+  "consignee_name": "will",
+  "consignee_address": null,
+  "number_of_packages": 0,
+  "gross_weight": 8523.0,
+  "net_weight": 8523.0,
+  "incoterms": null,
+  "country_of_origin": "TW",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "126745"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "Price Order order Paderborn 5251 5251 Korth 6859 6859",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 253.49,
+      "item_disc": null,
+      "item_value": 253.49
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Price",
+      "hs_code": null,
+      "quantity": 0.0,
+      "UOM": "PCS",
+      "unit_price": 1267.45,
+      "item_disc": null,
+      "item_value": 0.0
+    }
+  ],
+  "doc_type": "digital"
+}

@@ -1,0 +1,42 @@
+{
+  "file_name": "INVOICE_f053af5a_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/20/2026",
+  "invoice_value": 1081.5,
+  "purchase_order_number": "4501359257",
+  "currency": null,
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "108150"
+  ],
+  "cbm": null,
+  "freight_charges": 0.0,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "004 FASTENING PLATE EACH",
+      "hs_code": null,
+      "quantity": 30.9,
+      "UOM": "PCS",
+      "unit_price": 35.0,
+      "item_disc": null,
+      "item_value": 1081.5
+    }
+  ],
+  "doc_type": "scanned"
+}

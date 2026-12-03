@@ -1,0 +1,39 @@
+{
+  "file_name": "INV & PL 8.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "INV & PL 8.pdf",
+        "page_sources": {
+          "page_1": "rapidocr",
+          "page_2": "rapidocr",
+          "page_3": "rapidocr"
+        },
+        "invoice_number": "200007600",
+        "invoice_date": "06/Jan/25",
+        "invoice_value": 3149.0,
+        "purchase_order_number": "4421361362",
+        "currency": "USD",
+        "consignor_name": "Air Conditioning",
+        "consignor_address": null,
+        "consignee_name": "PACKING",
+        "consignee_address": null,
+        "number_of_packages": 3.0,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": "CN",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "314900"
+        ],
+        "cbm": 0.0,
+        "freight_charges": null,
+        "tracking_id": "9803611053",
+        "line_items": []
+      }
+    }
+  ]
+}

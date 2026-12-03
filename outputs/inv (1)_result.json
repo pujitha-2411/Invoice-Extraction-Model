@@ -1,0 +1,122 @@
+{
+  "file_name": "inv (1).pdf",
+  "processing_time_ms": 13598.44,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "2026-11-26",
+        "invoice_value": 2964.15,
+        "currency": "USD",
+        "consignor_name": "Honeywell Sensing and Control(China) Co.,Ltd",
+        "consignee_name": "Honeywell Automation(I) Ltd",
+        "po_number": "4422359207",
+        "hs_code": "4016931000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "China",
+        "incoterms": "FOB",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": null,
+            "description": "1 Limit switch part-Seal GL-41003 4422359207 500 0.10914 Mexico 4016931000 54.57",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 54.57,
+            "hs_code": "4422359207",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": null,
+            "description": "2 Limit switch part-Seal GL-41003 4423811038 350 0.07000 Mexico 4016931000 24.50",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 24.5,
+            "hs_code": "4423811038",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": null,
+            "description": "3 Limit switch part-Seal GL-41010 4421447067 620 0.81960 United States 4016931000 508.15",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 508.15,
+            "hs_code": "4421447067",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4",
+            "material_no": null,
+            "description": "4 Limit switch part-Seal GL-41010 4422359241 250 0.81960 United States 4016931000 204.90",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 204.9,
+            "hs_code": "4422359241",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5",
+            "material_no": null,
+            "description": "5 Shaft GL42013 4423811219 1.00800 China 8483109090 302.40",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 302.4,
+            "hs_code": "4423811219",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "6",
+            "material_no": null,
+            "description": "6 Levery assembly GL42204 4423904212 855 1.94117 China 8538900000 1,659.70",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1659.7,
+            "hs_code": "4423904212",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "7",
+            "material_no": null,
+            "description": "7 Plunger GL43002 4423811219 1,100 0.16649 China 3923500000 183.14",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 183.14,
+            "hs_code": "4423811219",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "8",
+            "material_no": null,
+            "description": "8 Plunger GL43002 4423811219 100 0.16650 China 3923500000 16.65",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 16.65,
+            "hs_code": "4423811219",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Screw",
+            "material_no": null,
+            "description": "Screw GL46005 4423814943 2,100 0.00483 China 7318159090 10.14",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 10.14,
+            "hs_code": "4423814943",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "file_name": "60214.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60214.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": "10/Apr/23",
+        "invoice_value": 9866.0,
+        "purchase_order_number": null,
+        "currency": "USD",
+        "consignor_name": "#",
+        "consignor_address": null,
+        "consignee_name": "Block B, Ground Floor, 1st to 8th &11th",
+        "consignee_address": "Phoenix Tech Zone Private Limited -SEZ Survey No. 115/35,Nanakramguda village, Ranga Reddy District Hyderabad-500032",
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "986600"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "HERCULES HERCULES DUT CARD ADAPTER 100",
+            "hs_code": "986600",
+            "quantity": 100.0,
+            "UOM": "PCS",
+            "unit_price": 98.66,
+            "item_disc": null,
+            "item_value": 9866.0
+          }
+        ]
+      }
+    }
+  ]
+}

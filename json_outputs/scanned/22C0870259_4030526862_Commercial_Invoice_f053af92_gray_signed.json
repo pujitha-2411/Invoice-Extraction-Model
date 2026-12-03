@@ -1,0 +1,30 @@
+{
+  "file_name": "22C0870259_4030526862_Commercial_Invoice_f053af92_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr"
+  },
+  "invoice_number": "94930788",
+  "invoice_date": "11/17/26",
+  "invoice_value": 400.5,
+  "purchase_order_number": "23737625",
+  "currency": "USD",
+  "consignor_name": "PHILIPS INDIA LIMITED",
+  "consignor_address": null,
+  "consignee_name": "INDIA LIMITED ATLInternational,LLC",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": "Description",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [],
+  "doc_type": "scanned"
+}

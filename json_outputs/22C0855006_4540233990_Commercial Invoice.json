@@ -1,0 +1,33 @@
+{
+  "file_name": "22C0855006_4540233990_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf",
+    "page_7": "pymupdf"
+  },
+  "invoice_number": "4000533288",
+  "invoice_date": "01.09.2026",
+  "invoice_value": 7171.0,
+  "purchase_order_number": "6PMSCK535W",
+  "currency": "EUR",
+  "consignor_name": "Parir Description",
+  "consignor_address": null,
+  "consignee_name": "La-Pha-Pack Gmb H, BHIWANDI together with Order Hyper Sep Hypersil Kauser Omeirate",
+  "consignee_address": null,
+  "number_of_packages": 4.0,
+  "gross_weight": 311.0,
+  "net_weight": 10.0,
+  "incoterms": null,
+  "country_of_origin": "LT CN US SG CN DE US DE LT DE LT",
+  "eccn": null,
+  "container_number": "C4013-102SS",
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

@@ -1,0 +1,44 @@
+{
+  "file_name": "007516861575_INV_STR_HPS_CST_20250519_195431_20250519_140831_81244.PDF",
+  "processing_time_ms": 36716.91,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "19-May-2025",
+        "invoice_value": null,
+        "currency": "USD",
+        "consignor_name": "Qualcomm Technologies,Inc",
+        "consignee_name": "Qualcomm Technologies,Inc",
+        "po_number": null,
+        "hs_code": "996266900",
+        "container_number": "RITM4748270",
+        "gross_weight": 3.0,
+        "net_weight": 996.2669,
+        "packages_count": null,
+        "country_of_origin": "TW",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "1.0",
+            "material_no": null,
+            "description": "1.0 RITM4748270 0.476 0.476 996.266900 996.27",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 996.27,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "file_name": "61378.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61378.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "rapidocr"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 4020.0,
+        "purchase_order_number": null,
+        "currency": "USD",
+        "consignor_name": "LTD MICRON",
+        "consignor_address": null,
+        "consignee_name": "Commercial PROPERTIES PRIVATE Ship",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 5.51,
+        "net_weight": null,
+        "incoterms": "FCA",
+        "country_of_origin": null,
+        "eccn": "EAR99",
+        "container_number": null,
+        "hs_code": [
+          "394000"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 Power Adapter",
+            "hs_code": null,
+            "quantity": 4.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 80.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "002 Lenovo Power Board Power Cables",
+            "hs_code": null,
+            "quantity": 4.0,
+            "UOM": "PCS",
+            "unit_price": 985.0,
+            "item_disc": null,
+            "item_value": 3940.0
+          }
+        ]
+      }
+    }
+  ]
+}

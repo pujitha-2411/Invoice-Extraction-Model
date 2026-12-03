@@ -1,0 +1,145 @@
+{
+  "file_name": "61090.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61090.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf",
+          "page_3": "pymupdf",
+          "page_4": "pymupdf",
+          "page_5": "pymupdf",
+          "page_6": "pymupdf",
+          "page_7": "pymupdf",
+          "page_8": "pymupdf",
+          "page_9": "pymupdf"
+        },
+        "invoice_number": "208-368-3796",
+        "invoice_date": "Date:",
+        "invoice_value": 900.0,
+        "purchase_order_number": null,
+        "currency": "USD",
+        "consignor_name": "LLP MICRON the U.S. destination Shipment MICRON INC Micron EXPORTS BOISE Idaho BOISE Idaho BOISE Idaho attached package Courier EXPORTS",
+        "consignor_address": null,
+        "consignee_name": "Commercial PROPERTIES PRIVATE Ship items are controlled by Government and herein BOISE Idaho America States America Micron Technology Shaik States America Micron Technology Shaik States America Micron Technology Shaik",
+        "consignee_address": null,
+        "number_of_packages": 9.0,
+        "gross_weight": 80.01,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": "CN",
+        "eccn": "EAR99",
+        "container_number": null,
+        "hs_code": [
+          "2667894316"
+        ],
+        "cbm": null,
+        "freight_charges": 964817502.0,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 AMD StormPeak RVP boards",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 300.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "002 AMD Ryzen Threadripper fan",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 300.0
+          },
+          {
+            "item_no": "3",
+            "item_code": "GX-1300",
+            "item_description": "003 easonic Prime Power",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 300.0
+          },
+          {
+            "item_no": "4",
+            "item_code": null,
+            "item_description": "001 AMD StormPeak RVP boards Each",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 300.0
+          },
+          {
+            "item_no": "5",
+            "item_code": null,
+            "item_description": "002 AMD Ryzen Threadripper fan Each",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 300.0
+          },
+          {
+            "item_no": "6",
+            "item_code": "GX-1300",
+            "item_description": "003 easonic Prime Power Each",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 300.0
+          },
+          {
+            "item_no": "7",
+            "item_code": null,
+            "item_description": "BOX 2667894316",
+            "hs_code": "2667894316",
+            "quantity": 0.45,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 9.07
+          },
+          {
+            "item_no": "8",
+            "item_code": null,
+            "item_description": "BOX",
+            "hs_code": null,
+            "quantity": 0.45,
+            "UOM": "PCS",
+            "unit_price": 32.0,
+            "item_disc": null,
+            "item_value": 14.51
+          },
+          {
+            "item_no": "9",
+            "item_code": null,
+            "item_description": "BOX",
+            "hs_code": null,
+            "quantity": 0.45,
+            "UOM": "PCS",
+            "unit_price": 28.0,
+            "item_disc": null,
+            "item_value": 12.7
+          }
+        ]
+      }
+    }
+  ]
+}

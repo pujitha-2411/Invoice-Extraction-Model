@@ -1,0 +1,33 @@
+{
+  "file_name": "INV (25).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr"
+  },
+  "invoice_number": "8461282932",
+  "invoice_date": "24.11.2026",
+  "invoice_value": 547.8,
+  "purchase_order_number": "4423968100",
+  "currency": "USD",
+  "consignor_name": "LTD",
+  "consignor_address": null,
+  "consignee_name": "Honeywell Automation INDIA LIMITED Honeywell Automation",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 0.75,
+  "net_weight": 7.0,
+  "incoterms": "EXW",
+  "country_of_origin": "China",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "8544421100",
+    "8544422900"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "619332209",
+  "line_items": [],
+  "doc_type": "scanned"
+}

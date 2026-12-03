@@ -1,0 +1,27 @@
+{
+  "file_name": "INV_f053afd4_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "26.11.2026",
+  "invoice_value": 12.035,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": 2325.0,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

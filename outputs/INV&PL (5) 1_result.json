@@ -1,0 +1,43 @@
+{
+  "file_name": "INV&PL (5) 1.pdf",
+  "processing_time_ms": 18391.25,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "OI-260700053",
+        "invoice_date": "2026-07-03",
+        "invoice_value": 209226.77,
+        "currency": "CNY",
+        "consignor_name": "Otis International Asia Pacific Pte.Ltd",
+        "consignee_name": "Otis International Asia Pacific Pte. Ltd",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 13636.0,
+        "packages_count": null,
+        "country_of_origin": "Consignee",
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "3",
+            "material_no": null,
+            "description": "3 699,391.93",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 699391.93,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

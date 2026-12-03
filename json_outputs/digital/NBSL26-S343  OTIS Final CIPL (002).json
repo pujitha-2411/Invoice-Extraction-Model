@@ -1,0 +1,66 @@
+{
+  "file_name": "NBSL26-S343  OTIS Final CIPL (002).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "NBSL26-S343",
+  "invoice_date": "20-Sep-26",
+  "invoice_value": 256.7,
+  "purchase_order_number": null,
+  "currency": "CNY",
+  "consignor_name": "LTD",
+  "consignor_address": null,
+  "consignee_name": "Otis Elevator Company khodiyar Elevator Company",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": 22700.0,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "70781689",
+    "579630"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "2PACKAGES",
+      "item_description": "set Pit switch 2PACKAGES KGS KGS",
+      "hs_code": null,
+      "quantity": 0.85,
+      "UOM": "PCS",
+      "unit_price": 0.4,
+      "item_disc": null,
+      "item_value": 0.34
+    },
+    {
+      "item_no": "2",
+      "item_code": "CR400-NF",
+      "item_description": "set GOVERNOR TENSION SWITCH KGS KGS",
+      "hs_code": null,
+      "quantity": 0.85,
+      "UOM": "PCS",
+      "unit_price": 1.6,
+      "item_disc": null,
+      "item_value": 1.36
+    },
+    {
+      "item_no": "3",
+      "item_code": "43SETS",
+      "item_description": "43SETS 3PACKAGES KGS KGS",
+      "hs_code": null,
+      "quantity": 0.87,
+      "UOM": "PCS",
+      "unit_price": 294.0,
+      "item_disc": null,
+      "item_value": 255.0
+    }
+  ],
+  "doc_type": "digital"
+}

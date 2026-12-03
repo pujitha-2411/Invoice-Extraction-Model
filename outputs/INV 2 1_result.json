@@ -1,0 +1,32 @@
+{
+  "file_name": "INV 2 1.pdf",
+  "processing_time_ms": 280.65,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "10462714342",
+        "invoice_date": "15-Jan-2025",
+        "invoice_value": 176284.84,
+        "currency": "USD",
+        "consignor_name": "Qualcomm Technologies Inc",
+        "consignee_name": "QUALCOMM INDIA PVT.LTD",
+        "po_number": "28000006037",
+        "hs_code": "8543709860",
+        "container_number": null,
+        "gross_weight": 12.566,
+        "net_weight": 5.53,
+        "packages_count": 28,
+        "country_of_origin": "US",
+        "incoterms": "DAP"
+      }
+    }
+  ]
+}

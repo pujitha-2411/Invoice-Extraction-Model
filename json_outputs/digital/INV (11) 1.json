@@ -1,0 +1,138 @@
+{
+  "file_name": "INV (11) 1.pdf",
+  "page_sources": {
+    "page_1": "pymupdf"
+  },
+  "invoice_number": "CPO202602701",
+  "invoice_date": "2026-07-07",
+  "invoice_value": 14903.76,
+  "purchase_order_number": "IB250564",
+  "currency": "CNY",
+  "consignor_name": "Otis Science and Technology Development (Shanghai) Co., LTD",
+  "consignor_address": null,
+  "consignee_name": "Otis Elevator ( INDIA ) LTD",
+  "consignee_address": null,
+  "number_of_packages": 19,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "7326901990",
+    "8537109001",
+    "8517623990",
+    "7326191000",
+    "8536500090",
+    "8302410000",
+    "341693",
+    "227013",
+    "663200"
+  ],
+  "cbm": null,
+  "freight_charges": 6632.0,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "IB250564",
+      "item_description": "IB250564 MACHINE COVER 7326901990 52NK6133LS",
+      "hs_code": "7326901990",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 323.44,
+      "item_disc": null,
+      "item_value": 323.44
+    },
+    {
+      "item_no": "2",
+      "item_code": "IB250564",
+      "item_description": "IB250564 MACHINE COVER 7326901990 52NK6133LS",
+      "hs_code": "7326901990",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 306.37,
+      "item_disc": null,
+      "item_value": 306.37
+    },
+    {
+      "item_no": "3",
+      "item_code": "IB250564",
+      "item_description": "IB250564 ANSI SPEED CHECK BOARD 8537109001 AAA26800ARG1",
+      "hs_code": "8537109001",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 3416.93,
+      "item_disc": null,
+      "item_value": 3416.93
+    },
+    {
+      "item_no": "4",
+      "item_code": "IB250564",
+      "item_description": "IB250564 Bracket 7326901990 AAA347DEP1",
+      "hs_code": "7326901990",
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 61.58,
+      "item_disc": null,
+      "item_value": 246.32
+    },
+    {
+      "item_no": "5",
+      "item_code": "IB250564",
+      "item_description": "IB250564 RS32 BOARD 8517623990 HAA26800HN897",
+      "hs_code": "8517623990",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 467.81,
+      "item_disc": null,
+      "item_value": 467.81
+    },
+    {
+      "item_no": "6",
+      "item_code": "IB250564",
+      "item_description": "IB250564 ROPE GUARD 7326191000 HAA384C1",
+      "hs_code": "7326191000",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 90.14,
+      "item_disc": null,
+      "item_value": 90.14
+    },
+    {
+      "item_no": "7",
+      "item_code": "IB250564",
+      "item_description": "IB250564 ROPE GUARD 7326191000 HAA384C2",
+      "hs_code": "7326191000",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 108.16,
+      "item_disc": null,
+      "item_value": 108.16
+    },
+    {
+      "item_no": "8",
+      "item_code": "IB250564",
+      "item_description": "IB250564 Switch assy 8536500090 HAA661F1",
+      "hs_code": "8536500090",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 512.36,
+      "item_disc": null,
+      "item_value": 512.36
+    },
+    {
+      "item_no": "9",
+      "item_code": "IB250564",
+      "item_description": "IB250564 Header assembly 8302410000 HAA409M4",
+      "hs_code": "8302410000",
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 756.71,
+      "item_disc": null,
+      "item_value": 2270.13
+    }
+  ],
+  "doc_type": "digital"
+}

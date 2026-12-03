@@ -1,0 +1,42 @@
+{
+  "file_name": "INV_f053afe8_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": null,
+  "invoice_value": 480.0,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 42.0,
+  "net_weight": 42.0,
+  "incoterms": "FCA",
+  "country_of_origin": "CN",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "34330752"
+  ],
+  "cbm": 10.0,
+  "freight_charges": null,
+  "tracking_id": "3756612786",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "ZD-3680",
+      "item_description": "TUBEBIC 34330752 PCS",
+      "hs_code": "34330752",
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 48.0,
+      "item_disc": null,
+      "item_value": 480.0
+    }
+  ],
+  "doc_type": "scanned"
+}

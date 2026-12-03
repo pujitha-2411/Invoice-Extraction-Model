@@ -1,0 +1,37 @@
+[
+  {
+    "invoice no": "6035827",
+    "invoice date": "13.01.2025 /",
+    "invoice value": 1949.0,
+    "consignee": "Optiprint AG",
+    "consignee address": "Auerstrasse 37 CH-9442 Berneck Switzerland",
+    "consignor": "Honeywell International ( INDIA ) PVT LTD",
+    "consignor address": "56 and 57 Hadapsar industrlal Estate, Hadapsar, IN - 411013 PUNE , Maharatshtra",
+    "country of origin": null,
+    "hs/tariff no": null,
+    "currency": "EUR",
+    "incoterms": "FCA",
+    "line items": [
+      {
+        "item code": "4421112548",
+        "item description": "Berneck, 13.01.2025 1 carton marked: 4421112548",
+        "quantity": null,
+        "UOM": null,
+        "unit price": null,
+        "item value": 13.01,
+        "hs/tariff no": "4421112548",
+        "country of origin": null
+      },
+      {
+        "item code": "2558738REV",
+        "item description": "10.0 2558738REV.05 50.00 pcs9026.90.00 38.980 1'949.00",
+        "quantity": null,
+        "UOM": null,
+        "unit price": 90.0,
+        "item value": 949.0,
+        "hs/tariff no": null,
+        "country of origin": null
+      }
+    ]
+  }
+]

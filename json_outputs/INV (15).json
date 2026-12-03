@@ -1,0 +1,120 @@
+{
+  "file_name": "INV (15).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf"
+  },
+  "invoice_number": "CPO202603987",
+  "invoice_date": "2026-09-24",
+  "invoice_value": 103228.1,
+  "purchase_order_number": "52WN26373A",
+  "currency": "CNY",
+  "consignor_name": "Otis Science and Technology Development (Shanghai) Co., LTD Otis Science and Technology Development (Shanghai) Co., LTD door rope",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1605,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "Consignee",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A BUFFER SWITCH ASSEMBLY DAA22550D506",
+      "hs_code": null,
+      "quantity": 50.0,
+      "UOM": "PCS",
+      "unit_price": 42.37,
+      "item_disc": null,
+      "item_value": 2118.5
+    },
+    {
+      "item_no": "2",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A LCD CPI DAA26800AM1",
+      "hs_code": null,
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 264.19,
+      "item_disc": null,
+      "item_value": 1320.95
+    },
+    {
+      "item_no": "3",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A EPB DAA26801F1",
+      "hs_code": null,
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 486.34,
+      "item_disc": null,
+      "item_value": 2431.7
+    },
+    {
+      "item_no": "4",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A EPB DAA26801F9",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 1048.21,
+      "item_disc": null,
+      "item_value": 2096.42
+    },
+    {
+      "item_no": "5",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A Hanger Roller DAA456N2 260",
+      "hs_code": null,
+      "quantity": 260.0,
+      "UOM": "PCS",
+      "unit_price": 26.08,
+      "item_disc": null,
+      "item_value": 6780.8
+    },
+    {
+      "item_no": "6",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A Bracket HAA316CY1",
+      "hs_code": null,
+      "quantity": 20.0,
+      "UOM": "PCS",
+      "unit_price": 11.45,
+      "item_disc": null,
+      "item_value": 229.0
+    },
+    {
+      "item_no": "7",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A EPB board HAA621S2",
+      "hs_code": null,
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 946.06,
+      "item_disc": null,
+      "item_value": 2838.18
+    },
+    {
+      "item_no": "8",
+      "item_code": "52WN26373A",
+      "item_description": "52WN26373A HAA717B4",
+      "hs_code": null,
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 84.99,
+      "item_disc": null,
+      "item_value": 849.9
+    }
+  ]
+}

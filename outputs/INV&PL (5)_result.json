@@ -1,0 +1,54 @@
+{
+  "file_name": "INV&PL (5).pdf",
+  "processing_time_ms": 172.44,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501603726",
+        "invoice_date": "17-Sep-2026",
+        "invoice_value": 31815.0,
+        "currency": "EUR",
+        "consignor_name": "Dionex China Limited",
+        "consignee_name": "Dionex China Limited",
+        "po_number": "Units 10-13 & 15-16, Level 13, Tower1,",
+        "hs_code": "90272000",
+        "container_number": null,
+        "gross_weight": 81.0,
+        "net_weight": 56.0,
+        "packages_count": 2,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 VH-D21-A-01 CHARGED AEROSOL DETECTOR HP 1 EA 31,815.00 EUR 31,815.00 EUR",
+            "quantity": null,
+            "unit_price": 31815.0,
+            "amount": 31815.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 6084.8230A Corona 1010A N2 generator/compress. 230V 1 EA 11,488.62 EUR 11,488.62 EUR",
+            "quantity": null,
+            "unit_price": 11488.62,
+            "amount": 11488.62,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

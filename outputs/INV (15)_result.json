@@ -1,0 +1,69 @@
+{
+  "file_name": "INV (15).pdf",
+  "processing_time_ms": 250.2,
+  "total_invoices_found": 2,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "CPO202603987",
+        "invoice_date": "2026-09-24",
+        "invoice_value": 2118.5,
+        "currency": "CNY",
+        "consignor_name": "Otis Science and Technology Development (Shanghai) Co., Ltd",
+        "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+        "po_number": "52WN26373A",
+        "hs_code": "5640602002",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Consignee",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "52WN26373A",
+            "material_no": null,
+            "description": "52WN26373A brake switch XF5640602002 20 209.92 4198.40",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 209.92,
+            "hs_code": "5640602002",
+            "country_of_origin": null
+          }
+        ]
+      }
+    },
+    {
+      "pages": [
+        4,
+        5
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "CPO202603988",
+        "invoice_date": "2026-09-24",
+        "invoice_value": 13297.9,
+        "currency": "CNY",
+        "consignor_name": "Otis Science and Technology Development (Shanghai) Co., Ltd",
+        "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+        "po_number": "52WN26373A",
+        "hs_code": "5640602002",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Consignee",
+        "incoterms": "EXW",
+        "line_items": []
+      }
+    }
+  ]
+}

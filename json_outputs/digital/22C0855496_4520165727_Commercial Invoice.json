@@ -1,0 +1,114 @@
+{
+  "file_name": "22C0855496_4520165727_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "8910033294",
+  "invoice_date": "07/09/2026",
+  "invoice_value": 55.584,
+  "purchase_order_number": "28199",
+  "currency": "EUR",
+  "consignor_name": "THERMO FISHER SCIENTIFIC (Bremen) Gmb H THERMO",
+  "consignor_address": null,
+  "consignee_name": "THERMO FISHER SCIENTIFIC INDIA PVT . LTD . TOLL ( INDIA ) LOGISTICS PVT . LTD Marcel Hellmuth THERMO",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FCA",
+  "country_of_origin": "DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "90273000",
+    "84186900",
+    "85444290",
+    "85235190",
+    "38229000",
+    "90279000"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "BRE731413",
+      "item_description": "BRE731413 iCAP PRO Duo",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 43.72,
+      "item_disc": null,
+      "item_value": 43.72
+    },
+    {
+      "item_no": "2",
+      "item_code": "BRE0066602",
+      "item_description": "BRE0066602 LabTech 230",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 3.469,
+      "item_disc": null,
+      "item_value": 3.469
+    },
+    {
+      "item_no": "3",
+      "item_code": "BRE0066858",
+      "item_description": "BRE0066858 LabTech 1kW 230V Chiller CountKit",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 46.26,
+      "item_disc": null,
+      "item_value": 46.26
+    },
+    {
+      "item_no": "4",
+      "item_code": "BRE0020564",
+      "item_description": "BRE0020564 Qtegra ISDS for iCAP PRO",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 2.09,
+      "item_disc": null,
+      "item_value": 2.09
+    },
+    {
+      "item_no": "5",
+      "item_code": "BRE0020416",
+      "item_description": "BRE0020416 iCAP PRO and Chiller CountKit",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 92.87,
+      "item_disc": null,
+      "item_value": 185.74
+    },
+    {
+      "item_no": "6",
+      "item_code": null,
+      "item_description": "842313050711 Test Solutions for iCAP Series",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 123.58,
+      "item_disc": null,
+      "item_value": 123.58
+    },
+    {
+      "item_no": "7",
+      "item_code": "BRE0003260",
+      "item_description": "BRE0003260 CETAC Model ASX560 Autosampler",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 5.948,
+      "item_disc": null,
+      "item_value": 5.948
+    }
+  ],
+  "doc_type": "digital"
+}

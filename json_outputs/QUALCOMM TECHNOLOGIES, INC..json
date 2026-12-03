@@ -1,0 +1,28 @@
+{
+  "file_name": "QUALCOMM TECHNOLOGIES, INC..pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "or",
+  "invoice_date": "13-May-2025",
+  "invoice_value": 700.16,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": "ULTIMATE CONSIGNEE",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": 0.8,
+  "net_weight": 0.026805,
+  "incoterms": "FCA",
+  "country_of_origin": "JP",
+  "eccn": "EAR99",
+  "container_number": "RITM4728261",
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

@@ -1,0 +1,82 @@
+{
+  "file_name": "INVOICE_5AW87074289&5AW87074505_CI_f053afd3_gray_signed.pdf",
+  "processing_time_ms": 8305.64,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "CPO202604811",
+        "invoice_date": "2026-11-25",
+        "invoice_value": 5897.64,
+        "currency": "USD",
+        "consignor_name": "Otis Science and Technology Development (Shanghai) Co., Ltd",
+        "consignee_name": "Otis Elevator Company (India) Ltd",
+        "po_number": null,
+        "hs_code": "87074505",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Consignee",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "5AW8707428",
+            "material_no": null,
+            "description": "5AW87074289 HBP12-TFT bottom floor,SIM $XAA23503FC508A- OTIS 2 401.48 802.96",
+            "quantity": null,
+            "unit_price": 401.48,
+            "amount": 802.96,
+            "hs_code": "87074289",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5AW8707428",
+            "material_no": null,
+            "description": "5AW87074289 HBP12-TFT middle floor,SIM OTIS 14 421.26 5897.64",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 421.26,
+            "hs_code": "87074289",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5AW8707428",
+            "material_no": null,
+            "description": "5AW87074289 HBP12-TFT top floor,SIM OTIS 2 401.48",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 401.48,
+            "hs_code": "87074289",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5AW8707450",
+            "material_no": null,
+            "description": "5AW87074505 THREE PHASE LINE KCA225AAV3 1 917.42 917.42",
+            "quantity": null,
+            "unit_price": 917.42,
+            "amount": 917.42,
+            "hs_code": "87074505",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5AW8707450",
+            "material_no": null,
+            "description": "5AW87074505 Auxiliary Contact (imported) XAA156K2 40 112.45 4498.00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 112.45,
+            "hs_code": "87074505",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

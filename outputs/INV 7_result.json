@@ -1,0 +1,84 @@
+{
+  "file_name": "INV 7.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "INV 7.pdf",
+        "page_sources": {
+          "page_1": "rapidocr"
+        },
+        "invoice_number": null,
+        "invoice_date": "01/06/25",
+        "invoice_value": 1500.0,
+        "purchase_order_number": "12/17/24",
+        "currency": null,
+        "consignor_name": "English",
+        "consignor_address": null,
+        "consignee_name": null,
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": "EXW",
+        "country_of_origin": "mA",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "902519",
+          "150000",
+          "102200581"
+        ],
+        "cbm": null,
+        "freight_charges": 0.0,
+        "tracking_id": "4905900591",
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "DEWPOINT DWDTBA VOLT",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 130.0,
+            "item_disc": null,
+            "item_value": 390.0
+          },
+          {
+            "item_no": "2",
+            "item_code": "HTDTB212E002",
+            "item_description": "HTDTB212E002",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 140.0,
+            "item_disc": null,
+            "item_value": 420.0
+          },
+          {
+            "item_no": "3",
+            "item_code": "HTDTB212E002",
+            "item_description": "HTDTB212E002",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 140.0,
+            "item_disc": null,
+            "item_value": 420.0
+          },
+          {
+            "item_no": "4",
+            "item_code": "HTRC2NV",
+            "item_description": "HTRC2NV",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 135.0,
+            "item_disc": null,
+            "item_value": 270.0
+          }
+        ]
+      }
+    }
+  ]
+}

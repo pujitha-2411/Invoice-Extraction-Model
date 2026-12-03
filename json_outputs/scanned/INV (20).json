@@ -1,0 +1,78 @@
+{
+  "file_name": "INV (20).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/23/2026",
+  "invoice_value": 1544.25,
+  "purchase_order_number": "4423928165",
+  "currency": "USD",
+  "consignor_name": "Sensing and Honeywell Sensing and",
+  "consignor_address": null,
+  "consignee_name": "Honeywell INDIA",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.0,
+  "net_weight": 1.0,
+  "incoterms": "EXW",
+  "country_of_origin": "US",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "154425",
+    "124510",
+    "249020"
+  ],
+  "cbm": null,
+  "freight_charges": 1544.25,
+  "tracking_id": "6003994791",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "Yes",
+      "hs_code": null,
+      "quantity": null,
+      "UOM": "PCS",
+      "unit_price": 0.0,
+      "item_disc": null,
+      "item_value": 6.35
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "001 EAR99",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 1544.25,
+      "item_disc": null,
+      "item_value": 1544.25
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": null,
+      "UOM": "PCS",
+      "unit_price": 0.0,
+      "item_disc": null,
+      "item_value": 6.35
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "001 EAR99",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 1245.1,
+      "item_disc": null,
+      "item_value": 2490.2
+    }
+  ],
+  "doc_type": "scanned"
+}

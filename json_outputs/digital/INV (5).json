@@ -1,0 +1,120 @@
+{
+  "file_name": "INV (5).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf"
+  },
+  "invoice_number": "812614406",
+  "invoice_date": "23-Sep-2026",
+  "invoice_value": 37230.6,
+  "purchase_order_number": null,
+  "currency": "EUR",
+  "consignor_name": "DIONEX CHINA LIMITED , CHINA LIMITED",
+  "consignor_address": null,
+  "consignee_name": "THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . inquires Dussa",
+  "consignee_address": null,
+  "number_of_packages": 1,
+  "gross_weight": null,
+  "net_weight": 0.94,
+  "incoterms": null,
+  "country_of_origin": "CN US",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501608308",
+    "84798990",
+    "260540141",
+    "90279000",
+    "84213990",
+    "32074000",
+    "208209",
+    "416418",
+    "187636",
+    "645733"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "4501608308 Thermo Dionex Ion Chromatography ASE 350 84798990",
+      "hs_code": "4501608308",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 26477.46,
+      "item_disc": null,
+      "item_value": 26477.46
+    },
+    {
+      "item_no": "2",
+      "item_code": "B51004329",
+      "item_description": "B51004329 66ML",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 37168.12,
+      "item_disc": null,
+      "item_value": 37168.12
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "049457",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 31.24,
+      "item_disc": null,
+      "item_value": 62.48
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "049458",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 14.57,
+      "item_disc": null,
+      "item_value": 14.57
+    },
+    {
+      "item_no": "5",
+      "item_code": null,
+      "item_description": "068260",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 402.22,
+      "item_disc": null,
+      "item_value": 402.22
+    },
+    {
+      "item_no": "6",
+      "item_code": null,
+      "item_description": "068099",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 2082.09,
+      "item_disc": null,
+      "item_value": 4164.18
+    },
+    {
+      "item_no": "7",
+      "item_code": null,
+      "item_description": "068102",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 938.18,
+      "item_disc": null,
+      "item_value": 1876.36
+    }
+  ],
+  "doc_type": "digital"
+}

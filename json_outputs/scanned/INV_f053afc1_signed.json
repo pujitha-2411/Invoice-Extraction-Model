@@ -1,0 +1,51 @@
+{
+  "file_name": "INV_f053afc1_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/25/2026",
+  "invoice_value": 121.99,
+  "purchase_order_number": "4423635579",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1,
+  "gross_weight": 1.0,
+  "net_weight": 1.0,
+  "incoterms": "FCA",
+  "country_of_origin": "CURRENCYOFSETTLEMENT",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "9975997695",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "NLR EAR99 001",
+      "hs_code": null,
+      "quantity": 0.33,
+      "UOM": "PCS",
+      "unit_price": 361.56,
+      "item_disc": null,
+      "item_value": 120.52
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 0.4,
+      "UOM": "PCS",
+      "unit_price": 3.63,
+      "item_disc": null,
+      "item_value": 1.47
+    }
+  ],
+  "doc_type": "scanned"
+}

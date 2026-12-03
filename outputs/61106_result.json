@@ -1,0 +1,146 @@
+{
+  "file_name": "61106.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61106.pdf",
+        "page_sources": {
+          "page_1": "rapidocr",
+          "page_2": "rapidocr",
+          "page_3": "rapidocr",
+          "page_4": "rapidocr",
+          "page_5": "rapidocr",
+          "page_6": "rapidocr",
+          "page_7": "rapidocr",
+          "page_8": "rapidocr",
+          "page_9": "pymupdf"
+        },
+        "invoice_number": "package-Hand",
+        "invoice_date": "29-Apr-23",
+        "invoice_value": 17182.0,
+        "purchase_order_number": "3501007176",
+        "currency": "USD",
+        "consignor_name": "Phone",
+        "consignor_address": null,
+        "consignee_name": "HONG",
+        "consignee_address": null,
+        "number_of_packages": 5.0,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "212301",
+          "406991",
+          "406989",
+          "353894",
+          "707788",
+          "318406",
+          "424602",
+          "8517121090",
+          "150000",
+          "479800",
+          "459898",
+          "799800",
+          "359798"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": "3637336905",
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "Phone Mi13256GBStorage12GBRAM",
+            "hs_code": null,
+            "quantity": 22.0,
+            "UOM": "PCS",
+            "unit_price": 781.0,
+            "item_disc": null,
+            "item_value": 17182.0
+          },
+          {
+            "item_no": "2",
+            "item_code": "2209129SC",
+            "item_description": "2209129SC",
+            "hs_code": "212301",
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 2123.01,
+            "item_disc": null,
+            "item_value": 4246.02
+          },
+          {
+            "item_no": "3",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": "406991",
+            "quantity": 0.13,
+            "UOM": "PCS",
+            "unit_price": 4069.91,
+            "item_disc": null,
+            "item_value": 529.09
+          },
+          {
+            "item_no": "4",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": "406989",
+            "quantity": 0.13,
+            "UOM": "PCS",
+            "unit_price": 4069.89,
+            "item_disc": null,
+            "item_value": 529.09
+          },
+          {
+            "item_no": "5",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": "353894",
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 3538.94,
+            "item_disc": null,
+            "item_value": 7077.88
+          },
+          {
+            "item_no": "6",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": "707788",
+            "quantity": 0.13,
+            "UOM": "PCS",
+            "unit_price": 7077.88,
+            "item_disc": null,
+            "item_value": 920.12
+          },
+          {
+            "item_no": "7",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": "353894",
+            "quantity": 0.13,
+            "UOM": "PCS",
+            "unit_price": 3538.94,
+            "item_disc": null,
+            "item_value": 460.06
+          },
+          {
+            "item_no": "8",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": "318406",
+            "quantity": 0.13,
+            "UOM": "PCS",
+            "unit_price": 3184.06,
+            "item_disc": null,
+            "item_value": 413.92
+          }
+        ]
+      }
+    }
+  ]
+}

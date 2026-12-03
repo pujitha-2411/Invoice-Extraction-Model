@@ -1,0 +1,179 @@
+{
+  "file_name": "inv&pl (1).pdf",
+  "processing_time_ms": 388.76,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501608861",
+        "invoice_date": "19/09/2026",
+        "invoice_value": 151.55,
+        "currency": "EUR",
+        "consignor_name": "Commercial Invoice Dionex China Limited",
+        "consignee_name": "Thermo Fisher Scientific India Pvt. Ltd",
+        "po_number": "4501608861",
+        "hs_code": "85392100",
+        "container_number": null,
+        "gross_weight": 366.0,
+        "net_weight": 0.04,
+        "packages_count": 4,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "10",
+            "material_no": "6083.2000",
+            "description": "10 6083.2000 Tungsten lamp, VF/C-D1x/D4 U3DAD/MWD/VWD 1 EA 151.55 EUR 151.55 EUR",
+            "quantity": 1.0,
+            "unit_price": 151.55,
+            "amount": 151.55,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "VC-S01-A-03",
+            "description": "10 VC-S01-A-03 SYSTEM BASE VANQUISH CORE 3 EA 703.19 EUR 2,109.57 EUR",
+            "quantity": 3.0,
+            "unit_price": 703.19,
+            "amount": 2109.57,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": "VC-P21-A-01",
+            "description": "20 VC-P21-A-01 QUATERNARY PUMP CN 3 EA 7,982.62 EUR 23,947.86 EUR",
+            "quantity": 3.0,
+            "unit_price": 7982.62,
+            "amount": 23947.86,
+            "hs_code": null,
+            "country_of_origin": "CN"
+          },
+          {
+            "item_no": "30",
+            "material_no": "VC-D11-A-01",
+            "description": "30 VC-D11-A-01 DIODE ARRAY DETECTOR CG 1 EA 9,096.22 EUR 9,096.22 EUR",
+            "quantity": 1.0,
+            "unit_price": 9096.22,
+            "amount": 9096.22,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4501608861",
+            "material_no": null,
+            "description": "4501608861 3 VANQUISH CORE HPLC System with VWD and accessories. 90272000 DE $ 27,757.46 $ 83,272.37",
+            "quantity": null,
+            "unit_price": 27757.46,
+            "amount": 83272.37,
+            "hs_code": "4501608861",
+            "country_of_origin": "DE"
+          },
+          {
+            "item_no": "30",
+            "material_no": "VC-A12-A-02",
+            "description": "30 VC-A12-A-02 SPLIT SAMPLER CT 3 EA 9,876.44 EUR 29,629.32 EUR",
+            "quantity": 3.0,
+            "unit_price": 9876.44,
+            "amount": 29629.32,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": "VC-C10-A-03",
+            "description": "40 VC-C10-A-03 COLUMN COMPARTMENT C 3 EA 2,204.16 EUR 6,612.48 EUR",
+            "quantity": 3.0,
+            "unit_price": 2204.16,
+            "amount": 6612.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "50",
+            "material_no": "VC-D40-A-01",
+            "description": "50 VC-D40-A-01 VARIABLE WAVELENGTH DETECTOR C 2 EA 4,421.31 EUR 8,842.62 EUR",
+            "quantity": 2.0,
+            "unit_price": 4421.31,
+            "amount": 8842.62,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "70",
+            "material_no": "6000.1090",
+            "description": "70 6000.1090 POWER CORD INDIA-VERSION /SA SW, 1.8M 12 EA 0.03 EUR 0.36 EUR",
+            "quantity": 12.0,
+            "unit_price": 0.03,
+            "amount": 0.36,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "80",
+            "material_no": "6077.0250",
+            "description": "80 6077.0250 FLOW CELL STD, 11UL, VF/C-D4 2 EA 691.72 EUR 1,383.44 EUR",
+            "quantity": 2.0,
+            "unit_price": 691.72,
+            "amount": 1383.44,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "90",
+            "material_no": "6261.5060",
+            "description": "90 6261.5060 VIPER TQ UNION, TITANIUM 3 EA 39.00 EUR 117.00 EUR",
+            "quantity": 3.0,
+            "unit_price": 39.0,
+            "amount": 117.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "100",
+            "material_no": "6036.2200",
+            "description": "100 6036.2200 STRONG SOLVENT LOOP 3 EA 137.70 EUR 413.10 EUR",
+            "quantity": 3.0,
+            "unit_price": 137.7,
+            "amount": 413.1,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "110",
+            "material_no": "6261.5065A",
+            "description": "110 6261.5065A VIPER TQ ADAPTER, SST (2 PCS.) 3 EA 72.00 EUR 216.00 EUR",
+            "quantity": 2.0,
+            "unit_price": 72.0,
+            "amount": 216.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6083.0510",
+            "description": "10 6083.0510 FLOW CELL STD, 13UL, VF/C-D1X 1 EA 752.85 EUR 752.85 EUR",
+            "quantity": 1.0,
+            "unit_price": 752.85,
+            "amount": 752.85,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

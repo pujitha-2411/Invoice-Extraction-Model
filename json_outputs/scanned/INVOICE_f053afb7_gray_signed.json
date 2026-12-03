@@ -1,0 +1,43 @@
+{
+  "file_name": "INVOICE_f053afb7_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/23/2026",
+  "invoice_value": 548.6,
+  "purchase_order_number": "4501450984",
+  "currency": null,
+  "consignor_name": "Seaway Plastics Engineering LLC",
+  "consignor_address": null,
+  "consignee_name": "Plot B78&B79",
+  "consignee_address": "MIDC Chakan Ph2 Village Sawardari-Bhamboli",
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501450984",
+    "90181300"
+  ],
+  "cbm": null,
+  "freight_charges": 0.0,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "System 4501450984",
+      "hs_code": "4501450984",
+      "quantity": 54.86,
+      "UOM": "PCS",
+      "unit_price": 10.0,
+      "item_disc": null,
+      "item_value": 548.6
+    }
+  ],
+  "doc_type": "scanned"
+}

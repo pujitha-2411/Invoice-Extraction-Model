@@ -1,0 +1,885 @@
+{
+  "file_name": "INV_11zon 1.pdf",
+  "processing_time_ms": 134511.27,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "01.49.90",
+        "invoice_value": null,
+        "currency": "EUR",
+        "consignor_name": null,
+        "consignee_name": null,
+        "po_number": null,
+        "hs_code": "8523809000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "GERMANY",
+        "incoterms": "CPT",
+        "line_items": [
+          {
+            "item_no": "176KA25",
+            "material_no": null,
+            "description": "176KA25 37659864 1 EA 10 5.5400 55.40",
+            "quantity": 1.0,
+            "unit_price": null,
+            "amount": 55.4,
+            "hs_code": "37659864",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RT2035-1A",
+            "material_no": null,
+            "description": "3RT2035-1AP00 37659870 3 EA 2 68.6800 137.36",
+            "quantity": 3.0,
+            "unit_price": null,
+            "amount": 137.36,
+            "hs_code": "37659870",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RT2517-2B",
+            "material_no": null,
+            "description": "3RT2517-2BF40 37659869 4 EA 2 53.02",
+            "quantity": 4.0,
+            "unit_price": null,
+            "amount": 53.02,
+            "hs_code": "37659869",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "AAA649J12",
+            "material_no": null,
+            "description": "AAA649J12 37659870 6 EA 20 5.0100 100.20",
+            "quantity": 6.0,
+            "unit_price": null,
+            "amount": 100.2,
+            "hs_code": "37659870",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA177AD3-",
+            "material_no": null,
+            "description": "FAA177AD3-5 37659877 7 EA 5 15.9900 79.95",
+            "quantity": 7.0,
+            "unit_price": null,
+            "amount": 79.95,
+            "hs_code": "37659877",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA198C1",
+            "material_no": null,
+            "description": "FAA198C1 37659877 11 EA 2 158.8000 317.60",
+            "quantity": 11.0,
+            "unit_price": null,
+            "amount": 317.6,
+            "hs_code": "37659877",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA23400K5",
+            "material_no": null,
+            "description": "FAA23400K5 37659864 13 EA 12 20.7200 248.64",
+            "quantity": 13.0,
+            "unit_price": null,
+            "amount": 248.64,
+            "hs_code": "37659864",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA25090AH",
+            "material_no": null,
+            "description": "FAA25090AH702 37659863 17 EA 15 28.5300 427.95",
+            "quantity": 17.0,
+            "unit_price": null,
+            "amount": 427.95,
+            "hs_code": "37659863",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA25090L3",
+            "material_no": null,
+            "description": "FAA25090L302 37659869 18 EA 70 14.1700 991.90",
+            "quantity": 18.0,
+            "unit_price": null,
+            "amount": 991.9,
+            "hs_code": "37659869",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA27HV1",
+            "material_no": null,
+            "description": "FAA27HV1 37659870 20 EA N 199.1900 398.38",
+            "quantity": 20.0,
+            "unit_price": null,
+            "amount": 398.38,
+            "hs_code": "37659870",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FBA176DB80",
+            "material_no": null,
+            "description": "FBA176DB802 37659864 25 EA 5 11.7800 58.90",
+            "quantity": 25.0,
+            "unit_price": null,
+            "amount": 58.9,
+            "hs_code": "37659864",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "15",
+            "material_no": "10.5600",
+            "description": "15 10.5600 158.40",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 158.4,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA2040187",
+            "material_no": null,
+            "description": "GAA204018762 37659877 27 EA 4 114.9300 459.72",
+            "quantity": 27.0,
+            "unit_price": null,
+            "amount": 459.72,
+            "hs_code": "204018762",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA2179112",
+            "material_no": null,
+            "description": "GAA2179112 37659879 28 EA 1 154.1500 154.15",
+            "quantity": 28.0,
+            "unit_price": null,
+            "amount": 154.15,
+            "hs_code": "37659879",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA453BM6-",
+            "material_no": null,
+            "description": "GAA453BM6-W 37659880 32 EA 40 13.0400 521.60",
+            "quantity": 32.0,
+            "unit_price": null,
+            "amount": 521.6,
+            "hs_code": "37659880",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA456DH1-",
+            "material_no": null,
+            "description": "GAA456DH1-W 37659877 34 EA 35 6.2800 219.80",
+            "quantity": 34.0,
+            "unit_price": null,
+            "amount": 219.8,
+            "hs_code": "37659877",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA613KK2",
+            "material_no": null,
+            "description": "GAA613KK2 37659879 35 EA 5 10.5100 52.55",
+            "quantity": 35.0,
+            "unit_price": null,
+            "amount": 52.55,
+            "hs_code": "37659879",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA638BY1",
+            "material_no": null,
+            "description": "GAA638BY1 37659877 37 EA 5 25.5300 127.65",
+            "quantity": 37.0,
+            "unit_price": null,
+            "amount": 127.65,
+            "hs_code": "37659877",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAB438BNX1",
+            "material_no": null,
+            "description": "GAB438BNX1 37659879 39 EA 5 10.6000 53.00",
+            "quantity": 39.0,
+            "unit_price": null,
+            "amount": 53.0,
+            "hs_code": "37659879",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GCA657V1",
+            "material_no": null,
+            "description": "GCA657V1 37659877 41 EA 1 189.4500 189.45",
+            "quantity": 41.0,
+            "unit_price": null,
+            "amount": 189.45,
+            "hs_code": "37659877",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "G02002J1",
+            "material_no": null,
+            "description": "G02002J1 37659889 42 EA 2 57.9700 115.94",
+            "quantity": 42.0,
+            "unit_price": null,
+            "amount": 115.94,
+            "hs_code": "37659889",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "KDA225AAP1",
+            "material_no": null,
+            "description": "KDA225AAP1 37659864 46 EA 1 82.2800 82.28",
+            "quantity": 46.0,
+            "unit_price": null,
+            "amount": 82.28,
+            "hs_code": "37659864",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "LAA303SN1",
+            "material_no": null,
+            "description": "LAA303SN1 37659870 48 EA 20 9.4400 188.80",
+            "quantity": 48.0,
+            "unit_price": null,
+            "amount": 188.8,
+            "hs_code": "37659870",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MAA251D103",
+            "material_no": null,
+            "description": "MAA251D103 37659877 ES EA 5 3.4900 17.45",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.45,
+            "hs_code": "37659877",
+            "country_of_origin": "ES"
+          },
+          {
+            "item_no": "MAA251D105",
+            "material_no": null,
+            "description": "MAA251D105 37659869 54 EA 5 3.4900 17.45",
+            "quantity": 54.0,
+            "unit_price": null,
+            "amount": 17.45,
+            "hs_code": "37659869",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MCA610H1",
+            "material_no": null,
+            "description": "MCA610H1 37659877 56 EA 5 127.3600 636.80",
+            "quantity": 56.0,
+            "unit_price": null,
+            "amount": 636.8,
+            "hs_code": "37659877",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TAA177DT1",
+            "material_no": null,
+            "description": "TAA177DT1 37659870 58 EA 5 14.8500 74.25",
+            "quantity": 58.0,
+            "unit_price": null,
+            "amount": 74.25,
+            "hs_code": "37659870",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TAA237AF2",
+            "material_no": null,
+            "description": "TAA237AF2 37659877 60 EA 10 18.6100 186.10",
+            "quantity": 60.0,
+            "unit_price": null,
+            "amount": 186.1,
+            "hs_code": "37659877",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TAA610PN1",
+            "material_no": null,
+            "description": "TAA610PN1 37659869 63 EA 1 68.2300 68.23",
+            "quantity": 63.0,
+            "unit_price": null,
+            "amount": 68.23,
+            "hs_code": "37659869",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TBA237AK1",
+            "material_no": null,
+            "description": "TBA237AK1 37659879 65 EA 10 14.7700 147.70",
+            "quantity": 65.0,
+            "unit_price": null,
+            "amount": 147.7,
+            "hs_code": "37659879",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA20780E1",
+            "material_no": null,
+            "description": "FAA20780E1 37659869 68 EA 2 89.1900 178.38",
+            "quantity": 68.0,
+            "unit_price": null,
+            "amount": 178.38,
+            "hs_code": "37659869",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA23400K5",
+            "material_no": null,
+            "description": "FAA23400K5 37659863 77 EA 12 20.7200 248.64",
+            "quantity": 77.0,
+            "unit_price": null,
+            "amount": 248.64,
+            "hs_code": "37659863",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TBA237AK1",
+            "material_no": null,
+            "description": "TBA237AK1 37659878 79 EA 25 14.7700 369.25",
+            "quantity": 79.0,
+            "unit_price": null,
+            "amount": 369.25,
+            "hs_code": "37659878",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RH2122-2J",
+            "material_no": null,
+            "description": "3RH2122-2JC40 37659871 67 13.7900 923.93",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 923.93,
+            "hs_code": "37659871",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RH2122-2J",
+            "material_no": null,
+            "description": "3RH2122-2JC40 37659876 3 EA 65 13.7900 896.35",
+            "quantity": 3.0,
+            "unit_price": null,
+            "amount": 896.35,
+            "hs_code": "37659876",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RH2122-2I",
+            "material_no": null,
+            "description": "3RH2122-2IC40 37659874 4 EA 67 13.7900 923.93",
+            "quantity": 4.0,
+            "unit_price": null,
+            "amount": 923.93,
+            "hs_code": "37659874",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RH2122-2J",
+            "material_no": null,
+            "description": "3RH2122-2JC40 37659873 11 EA 67 13.7900 923.93",
+            "quantity": 11.0,
+            "unit_price": null,
+            "amount": 923.93,
+            "hs_code": "37659873",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RH2921-2D",
+            "material_no": null,
+            "description": "3RH2921-2DA20 37659887 2 EA 5 6.3000 31.50",
+            "quantity": 2.0,
+            "unit_price": null,
+            "amount": 31.5,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA177CK4",
+            "material_no": null,
+            "description": "FAA177CK4 37659888 8 EA 3 8.2300 24.69",
+            "quantity": 8.0,
+            "unit_price": null,
+            "amount": 24.69,
+            "hs_code": "37659888",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA198B1",
+            "material_no": null,
+            "description": "FAA198B1 37659867 10 EA 7 36.7400 257.18",
+            "quantity": 10.0,
+            "unit_price": null,
+            "amount": 257.18,
+            "hs_code": "37659867",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA20780E1",
+            "material_no": null,
+            "description": "FAA20780E1 37659868 12 EA 2 89.1900 178.38",
+            "quantity": 12.0,
+            "unit_price": null,
+            "amount": 178.38,
+            "hs_code": "37659868",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA237F1",
+            "material_no": null,
+            "description": "FAA237F1 37659862 15 EA 3 5.2200 15.66",
+            "quantity": 15.0,
+            "unit_price": null,
+            "amount": 15.66,
+            "hs_code": "37659862",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA25000DB",
+            "material_no": null,
+            "description": "FAA25000DB1 37659887 16 EA 1 109.2700 109.27",
+            "quantity": 16.0,
+            "unit_price": null,
+            "amount": 109.27,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA25090L3",
+            "material_no": null,
+            "description": "FAA25090L303 37659887 19 EA 30 14.0400 421.20",
+            "quantity": 19.0,
+            "unit_price": null,
+            "amount": 421.2,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA397B1",
+            "material_no": null,
+            "description": "FAA397B1 37659885 21 EA 3 100.8200 302.46",
+            "quantity": 21.0,
+            "unit_price": null,
+            "amount": 302.46,
+            "hs_code": "37659885",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "15",
+            "material_no": "6.4600",
+            "description": "15 6.4600 96.90",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 96.9,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA613KK3",
+            "material_no": null,
+            "description": "GAA613KK3 37659887 36 EA 20 10.5100 210.20",
+            "quantity": 36.0,
+            "unit_price": null,
+            "amount": 210.2,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA639BV1",
+            "material_no": null,
+            "description": "GAA639BV1 37659866 8E EA 5 132.5300 662.65",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 662.65,
+            "hs_code": "37659866",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659897 40 EA 1 346.5200 346.52",
+            "quantity": 40.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659897",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "KAA24180A2",
+            "material_no": null,
+            "description": "KAA24180A2 37659886 44 EA 1 186.2800 186.28",
+            "quantity": 44.0,
+            "unit_price": null,
+            "amount": 186.28,
+            "hs_code": "37659886",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "KAA456K1",
+            "material_no": null,
+            "description": "KAA456K1 37659886 45 EA 10 17.1200 171.20",
+            "quantity": 45.0,
+            "unit_price": null,
+            "amount": 171.2,
+            "hs_code": "37659886",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "KO2022A3",
+            "material_no": null,
+            "description": "KO2022A3 37659862 47 EA 20 44.5600 891.20",
+            "quantity": 47.0,
+            "unit_price": null,
+            "amount": 891.2,
+            "hs_code": "37659862",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MAA177AF4",
+            "material_no": null,
+            "description": "MAA177AF4 37659887 49 EA 5 17.4900 87.45",
+            "quantity": 49.0,
+            "unit_price": null,
+            "amount": 87.45,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MAA250AY37",
+            "material_no": null,
+            "description": "MAA250AY371 37659887 51 EA 5 5.7600 28.80",
+            "quantity": 51.0,
+            "unit_price": null,
+            "amount": 28.8,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MAA251D102",
+            "material_no": null,
+            "description": "MAA251D102 37659887 52 EA 10 3.4900 34.90",
+            "quantity": 52.0,
+            "unit_price": null,
+            "amount": 34.9,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MBA26BSW1",
+            "material_no": null,
+            "description": "MBA26BSW1 37659902 55 EA 650.5900 650.59",
+            "quantity": 55.0,
+            "unit_price": null,
+            "amount": 650.59,
+            "hs_code": "37659902",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TAA175BK1",
+            "material_no": null,
+            "description": "TAA175BK1 37659887 57 EA 20 2.9300 58.60",
+            "quantity": 57.0,
+            "unit_price": null,
+            "amount": 58.6,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TAA209A2",
+            "material_no": null,
+            "description": "TAA209A2 37659862 59 EA 1 181.2200 181.22",
+            "quantity": 59.0,
+            "unit_price": null,
+            "amount": 181.22,
+            "hs_code": "37659862",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "61",
+            "material_no": null,
+            "description": "61 EA 231.5800 463.16",
+            "quantity": 61.0,
+            "unit_price": null,
+            "amount": 463.16,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TAA27076AM",
+            "material_no": null,
+            "description": "TAA27076AM1 37659862 62 EA 20 7.5200 150.40",
+            "quantity": 62.0,
+            "unit_price": null,
+            "amount": 150.4,
+            "hs_code": "37659862",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659895 67 EA 1 346.5200 346.52",
+            "quantity": 67.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659895",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659900 69 EA 1 346.5200 346.52",
+            "quantity": 69.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659900",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659894 70 EA 1 346.5200 346.52",
+            "quantity": 70.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659894",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA20780E1",
+            "material_no": null,
+            "description": "FAA20780E1 37659867 71 EA 1 89.1900 89.19",
+            "quantity": 71.0,
+            "unit_price": null,
+            "amount": 89.19,
+            "hs_code": "37659867",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659901 72 EA 1 346.5200 346.52",
+            "quantity": 72.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659901",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659899 73 EA 1 346.5200 346.52",
+            "quantity": 73.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659899",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659896 74 EA 1 346.5200 346.52",
+            "quantity": 74.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659896",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GBA26800TF",
+            "material_no": null,
+            "description": "GBA26800TF20 37659898 75 EA 1 346.5200 346.52",
+            "quantity": 75.0,
+            "unit_price": null,
+            "amount": 346.52,
+            "hs_code": "37659898",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA23400K5",
+            "material_no": null,
+            "description": "FAA23400K5 37659862 76 EA 1 20.7200 20.72",
+            "quantity": 76.0,
+            "unit_price": null,
+            "amount": 20.72,
+            "hs_code": "37659862",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "KAA24180A2",
+            "material_no": null,
+            "description": "KAA24180A2 37659887 78 EA 1 186.2800 186.28",
+            "quantity": 78.0,
+            "unit_price": null,
+            "amount": 186.28,
+            "hs_code": "37659887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA156BP1",
+            "material_no": null,
+            "description": "FAA156BP1 37659865 EA 25 28.8900 722.25",
+            "quantity": 37659865.0,
+            "unit_price": null,
+            "amount": 722.25,
+            "hs_code": "37659865",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA717G1",
+            "material_no": null,
+            "description": "FAA717G1 37659865 2 EA 50 15.0500 752.50",
+            "quantity": 2.0,
+            "unit_price": null,
+            "amount": 752.5,
+            "hs_code": "37659865",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA232AAZ1",
+            "material_no": null,
+            "description": "GAA232AAZ1 37659865 3 EA 5 13.1900 65.95",
+            "quantity": 3.0,
+            "unit_price": null,
+            "amount": 65.95,
+            "hs_code": "37659865",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA608A3",
+            "material_no": null,
+            "description": "GAA608A3 37659865 EA 2 21.4300 42.86",
+            "quantity": 37659865.0,
+            "unit_price": null,
+            "amount": 42.86,
+            "hs_code": "37659865",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA513KR1",
+            "material_no": null,
+            "description": "GAA513KR1 37659865 5 EA 5 18.9200 94.60",
+            "quantity": 5.0,
+            "unit_price": null,
+            "amount": 94.6,
+            "hs_code": "37659865",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA638JR1",
+            "material_no": null,
+            "description": "GAA638JR1 37659882 1 EA 55 15.4400 849.20",
+            "quantity": 1.0,
+            "unit_price": null,
+            "amount": 849.2,
+            "hs_code": "37659882",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA638JR1",
+            "material_no": null,
+            "description": "GAA638JR1 37659885 6 EA 8 15.4400 123.52",
+            "quantity": 6.0,
+            "unit_price": null,
+            "amount": 123.52,
+            "hs_code": "37659885",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RH2122-2J",
+            "material_no": null,
+            "description": "3RH2122-2JC40 37659875 8 EA 67 13.7900 923.93",
+            "quantity": 8.0,
+            "unit_price": null,
+            "amount": 923.93,
+            "hs_code": "37659875",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3RH2122-2J",
+            "material_no": null,
+            "description": "3RH2122-2JC40 37659872 10 EA 67 13.7900 923.93",
+            "quantity": 10.0,
+            "unit_price": null,
+            "amount": 923.93,
+            "hs_code": "37659872",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "GAA241G2",
+            "material_no": null,
+            "description": "GAA241G2 37659903 29 EA 5 23.2600 116.30",
+            "quantity": 29.0,
+            "unit_price": null,
+            "amount": 116.3,
+            "hs_code": "37659903",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "TAB260AF2",
+            "material_no": null,
+            "description": "TAB260AF2 37659906 64 EA 1 434.5800 434.58",
+            "quantity": 64.0,
+            "unit_price": null,
+            "amount": 434.58,
+            "hs_code": "37659906",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "FAA483T998",
+            "material_no": null,
+            "description": "FAA483T998-0P800 37659904 22 EA 4 137.7700 551.08",
+            "quantity": 22.0,
+            "unit_price": null,
+            "amount": 551.08,
+            "hs_code": "37659904",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1PALETTNR3",
+            "material_no": null,
+            "description": "1PALETTNR37661260(CONTAIN16BOX)DIM,80*1,20*1,31GW328,C000KG",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1.2,
+            "hs_code": "37661260",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1PALETTNR3",
+            "material_no": null,
+            "description": "1PALETTNR37661272CONTAIN25BOX)DIM,80*1,20*1,20GW233,0000KG",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1.2,
+            "hs_code": "37661272",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

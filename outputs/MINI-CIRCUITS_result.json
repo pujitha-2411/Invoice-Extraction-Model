@@ -1,0 +1,45 @@
+{
+  "file_name": "MINI-CIRCUITS.PDF",
+  "processing_time_ms": 49971.99,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "700302",
+        "invoice_date": "4/10/25",
+        "invoice_value": 2232.2,
+        "currency": null,
+        "consignor_name": "QUALCOMM INDIA PRIVATE.LIMITED",
+        "consignee_name": "QUALCOMM INDIA PRIVATE.LIMITED",
+        "po_number": "PICKING LIST#2285801",
+        "hs_code": "8533210090",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "24",
+            "material_no": null,
+            "description": "24 24 FW-5A+ FXD ATTEN / SMA/SDB1WROS 25.020 600.48",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 600.48,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

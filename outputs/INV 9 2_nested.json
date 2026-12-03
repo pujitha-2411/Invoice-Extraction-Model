@@ -1,0 +1,27 @@
+[
+  {
+    "invoice no": "0000154480",
+    "invoice date": "01/06/2025",
+    "invoice value": 994.45,
+    "consignee": "QUALCOMM INDIA PRIVATE LIMITED",
+    "consignee address": "01 to 17,IT-ITESSEZ,KRC TOWER, COMMERZONE SEZin M/s.Sustain PROPERTIES PVT",
+    "consignor": "ABLECONN",
+    "consignor address": "7198 Convoy Court, San Diego,CA 92111",
+    "country of origin": "US",
+    "hs/tariff no": "8544420000",
+    "currency": "USD",
+    "incoterms": "FOB",
+    "line items": [
+      {
+        "item code": null,
+        "item description": "5.00000 198.89000 0.00 US$994.45",
+        "quantity": null,
+        "UOM": null,
+        "unit price": 0.0,
+        "item value": 994.45,
+        "hs/tariff no": "8544420000",
+        "country of origin": "US"
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "file_name": "inv&pl (1).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf",
+    "page_7": "pymupdf",
+    "page_8": "pymupdf"
+  },
+  "invoice_number": "812620127",
+  "invoice_date": "19/09/2026",
+  "invoice_value": 151.55,
+  "purchase_order_number": "4501608861",
+  "currency": "EUR",
+  "consignor_name": "DIONEX CHINA LIMITED , DIONEX CHINA LIMITED",
+  "consignor_address": null,
+  "consignee_name": "THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Ind PVT . LTD . CHINA LIMITED THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD",
+  "consignee_address": null,
+  "number_of_packages": 4,
+  "gross_weight": 326.0,
+  "net_weight": 366.0,
+  "incoterms": null,
+  "country_of_origin": "DE CN DE HU DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": 3.6096,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "Tungsten",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 151.55,
+      "item_disc": null,
+      "item_value": 151.55
+    }
+  ]
+}

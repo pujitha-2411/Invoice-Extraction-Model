@@ -1,0 +1,32 @@
+{
+  "file_name": "533287826112026INBOM4BE0261120262346.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf"
+  },
+  "invoice_number": null,
+  "invoice_date": "26/11/2026",
+  "invoice_value": null,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": "FOR ENTRY FOR CONSUMPTION FOR declare the received and not any other documents information showing",
+  "consignor_address": null,
+  "consignee_name": "the for I/We",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.0,
+  "net_weight": 3.0,
+  "incoterms": "CIF",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

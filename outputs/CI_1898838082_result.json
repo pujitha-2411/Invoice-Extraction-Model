@@ -1,0 +1,54 @@
+{
+  "file_name": "CI_1898838082.pdf",
+  "processing_time_ms": 39614.08,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "26-11-2026",
+        "invoice_value": 11684.16,
+        "currency": "EUR",
+        "consignor_name": "OTIS GmbH",
+        "consignee_name": "Otis Elevator Company Ltd",
+        "po_number": null,
+        "hs_code": "5AW87061142",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": 1,
+        "country_of_origin": "ITEM",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "300,000 pc",
+            "material_no": null,
+            "description": "300,000 pcs 5.574,00",
+            "quantity": 0.0,
+            "unit_price": null,
+            "amount": 5574.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Handelsreg",
+            "material_no": null,
+            "description": "Handelsregister:Amtsgericht Charlottenburg, HRB 277949B Ust-ld.Nr.: DE 136593436 0800-2030 40.50 Telefon (030)43 04-0 13",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 40.5,
+            "hs_code": "136593436",
+            "country_of_origin": "DE"
+          }
+        ]
+      }
+    }
+  ]
+}

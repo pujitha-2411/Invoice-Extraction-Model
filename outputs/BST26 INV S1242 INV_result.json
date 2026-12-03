@@ -1,0 +1,23 @@
+{
+  "file_name": "BST26 INV S1242 INV.pdf",
+  "processing_time_ms": 1135.94,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "pymupdf",
+      "status": "VALIDATION_ERROR",
+      "validation_errors": "1 validation error for CommercialInvoiceSchema\nconsignee_name\n  Field required [type=missing, input_value={'invoice_date': '23-Sep-...e_number': '9004317782'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+      "raw_merged_fields": {
+        "invoice_date": "23-Sep-26",
+        "invoice_value": "45,356.45",
+        "currency": "CNY",
+        "consignor_name": "23-Sep-26 9004317782",
+        "incoterms": "FOB",
+        "invoice_number": "9004317782"
+      }
+    }
+  ]
+}

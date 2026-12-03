@@ -1,0 +1,68 @@
+{
+  "file_name": "INV (18).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf"
+  },
+  "invoice_number": "DIC/10152375",
+  "invoice_date": "24-09-2026",
+  "invoice_value": 20.803,
+  "purchase_order_number": "010479251",
+  "currency": "EUR",
+  "consignor_name": "OTIS",
+  "consignor_address": null,
+  "consignee_name": "Logi World Mumbai",
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": 190000.0,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "FEDERAL DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "85389091",
+    "21380201"
+  ],
+  "cbm": 76855.51,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "GAA21380BAE201",
+      "item_description": "0010 GAA21380BAE201 pcs",
+      "hs_code": null,
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 4.16,
+      "item_disc": null,
+      "item_value": 20.803
+    },
+    {
+      "item_no": "2",
+      "item_code": "52WN26239A",
+      "item_description": "52WN26239A 0020 GAA21380BAE50 pcs",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 14.444,
+      "item_disc": null,
+      "item_value": 14.444
+    },
+    {
+      "item_no": "3",
+      "item_code": "GAA21380BAE201",
+      "item_description": "0030 GAA21380BAE201 pcs",
+      "hs_code": null,
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 4.16,
+      "item_disc": null,
+      "item_value": 41.607
+    }
+  ],
+  "doc_type": "digital"
+}

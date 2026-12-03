@@ -1,0 +1,777 @@
+{
+  "file_name": "INVOICE_04422370_AUTYSA0120260209140149-1.pdf",
+  "processing_time_ms": 1755.15,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4422370",
+        "invoice_date": "02/09/26",
+        "invoice_value": 20.25,
+        "currency": "GBP",
+        "consignor_name": "Avocado Research Chemicals Ltd",
+        "consignee_name": "Thermo Fisher Scientific India PVT Ltd",
+        "po_number": null,
+        "hs_code": "2934999090",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Belgium",
+        "incoterms": "CPT",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "B22134.0B",
+            "description": "1 B22134.0B 1000g Polyethylene glycol 1,000 20.25 20.25",
+            "quantity": null,
+            "unit_price": 20.25,
+            "amount": 20.25,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "L16645.30",
+            "description": "10 L16645.30 250g 2,4,6,8-Tetramethyl-2,4,6,8-tetravinylcyclotetrasi 73.82 738.20",
+            "quantity": null,
+            "unit_price": 73.82,
+            "amount": 738.2,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "28",
+            "material_no": "11591.30",
+            "description": "28 11591.30 250g Sodium dihydrogen phosphate monohydrate, ACS, 98.0 16.11 450.96",
+            "quantity": null,
+            "unit_price": 16.11,
+            "amount": 450.96,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9",
+            "material_no": "11591.30",
+            "description": "9 11591.30 250g Sodium dihydrogen phosphate monohydrate, ACS, 98.0 16.11 144.95",
+            "quantity": null,
+            "unit_price": 16.11,
+            "amount": 144.95,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5",
+            "material_no": "11591.30",
+            "description": "5 11591.30 250g Sodium dihydrogen phosphate monohydrate, ACS, 98.0 16.11 80.53",
+            "quantity": null,
+            "unit_price": 16.11,
+            "amount": 80.53,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "8",
+            "material_no": "11591.30",
+            "description": "8 11591.30 250g Sodium dihydrogen phosphate monohydrate, ACS, 98.0 16.11 128.85",
+            "quantity": null,
+            "unit_price": 16.11,
+            "amount": 128.85,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9",
+            "material_no": "A15583.0C",
+            "description": "9 A15583.0C 10000 Sucrose, 99% 71.48 643.28",
+            "quantity": null,
+            "unit_price": 71.48,
+            "amount": 643.28,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "15",
+            "material_no": "A15583.0C",
+            "description": "15 A15583.0C 10000 Sucrose, 99% 71.48 1072.13",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 71.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A15583.0C",
+            "description": "1 A15583.0C 10000 Sucrose, 99% 71.48 71.48",
+            "quantity": null,
+            "unit_price": 71.48,
+            "amount": 71.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "7",
+            "material_no": "A16057.0F",
+            "description": "7 A16057.0F 2500 Methylcyclohexane, 99% 28.49 199.46",
+            "quantity": null,
+            "unit_price": 28.49,
+            "amount": 199.46,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "A14907.22",
+            "description": "2 A14907.22 100g Heptafluorobutyric acid, 99% 39.26 78.53",
+            "quantity": null,
+            "unit_price": 39.26,
+            "amount": 78.53,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "36480.K2",
+            "description": "1 36480.K2 1L Dimethyl sulfoxide, ACS, 99.9% min 43.17 43.17",
+            "quantity": null,
+            "unit_price": 43.17,
+            "amount": 43.17,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A13146.14",
+            "description": "1 A13146.14 25g 2-Hydroxyisobutyric acid, 99%(dry wt.), water <2% 10.44 10.44",
+            "quantity": null,
+            "unit_price": 10.44,
+            "amount": 10.44,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "38788.22",
+            "description": "1 38788.22 100g Sodium borohydride, 98% 32.64 32.64",
+            "quantity": null,
+            "unit_price": 32.64,
+            "amount": 32.64,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "89026.30",
+            "description": "1 89026.30 250g Strontium chromate, 95% 31.69 31.69",
+            "quantity": null,
+            "unit_price": 31.69,
+            "amount": 31.69,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "6",
+            "material_no": "A12449.14",
+            "description": "6 A12449.14 25g 1,8-Diazabicyclo[5.4.0]undec-7-ene, 98+% 12.91 77.48",
+            "quantity": null,
+            "unit_price": 12.91,
+            "amount": 77.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "13",
+            "material_no": "A12449.14",
+            "description": "13 A12449.14 25g 1,8-Diazabicyclo[5.4.0]undec-7-ene, 98+% 12.91 167.87",
+            "quantity": null,
+            "unit_price": 12.91,
+            "amount": 167.87,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A12449.14",
+            "description": "1 A12449.14 25g 1,8-Diazabicyclo[5.4.0]undec-7-ene, 98+% 12.91 12.91",
+            "quantity": null,
+            "unit_price": 12.91,
+            "amount": 12.91,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4",
+            "material_no": "L03794.18",
+            "description": "4 L03794.18 50g 4-Bromobenzoyl chloride, 98+% 41.22 164.87",
+            "quantity": null,
+            "unit_price": 41.22,
+            "amount": 164.87,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "36444.36",
+            "description": "2 36444.36 500g Sodium bromide, ACS, 99.0% min 26.87 53.75",
+            "quantity": null,
+            "unit_price": 26.87,
+            "amount": 53.75,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "36444.36",
+            "description": "3 36444.36 500g Sodium bromide, ACS, 99.0% min 26.87 80.62",
+            "quantity": null,
+            "unit_price": 26.87,
+            "amount": 80.62,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4",
+            "material_no": "11591.A1",
+            "description": "4 11591.A1 1kg Sodium dihydrogen phosphate monohydrate, ACS, 98.0 40.60 162.39",
+            "quantity": null,
+            "unit_price": 40.6,
+            "amount": 162.39,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "36602.36",
+            "description": "2 36602.36 500g Zinc granules, ACS, -20 mesh,99.8% min 35.07 70.14",
+            "quantity": null,
+            "unit_price": 35.07,
+            "amount": 70.14,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "36602.36",
+            "description": "1 36602.36 500g Zinc granules, ACS, -20 mesh,99.8% min 35.07 35.07",
+            "quantity": null,
+            "unit_price": 35.07,
+            "amount": 35.07,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "44080.36",
+            "description": "2 44080.36 500g Poly(vinylidene fluoride) 60.99 121.98",
+            "quantity": null,
+            "unit_price": 60.99,
+            "amount": 121.98,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "44080.36",
+            "description": "1 44080.36 500g Poly(vinylidene fluoride) 60.99 60.99",
+            "quantity": null,
+            "unit_price": 60.99,
+            "amount": 60.99,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "A15795.0E",
+            "description": "3 A15795.0E 2500g Bentonite, sodium form 35.45 106.35",
+            "quantity": null,
+            "unit_price": 35.45,
+            "amount": 106.35,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "A17205.14",
+            "description": "2 A17205.14 25g 2-Bromopentane, tech. 90% 23.83 47.65",
+            "quantity": null,
+            "unit_price": 23.83,
+            "amount": 47.65,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A17205.14",
+            "description": "1 A17205.14 25g 2-Bromopentane, tech. 90% 23.83 23.83",
+            "quantity": null,
+            "unit_price": 23.83,
+            "amount": 23.83,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "00434.30",
+            "description": "2 00434.30 250g Nickel pieces, 99.9+% (metalsbasis) 39.07 78.15",
+            "quantity": null,
+            "unit_price": 39.07,
+            "amount": 78.15,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "39677.30",
+            "description": "1 39677.30 250g Titanium granules, 99.99% (metals basis excluding 160.58 160.58",
+            "quantity": null,
+            "unit_price": 160.58,
+            "amount": 160.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "39708.A1",
+            "description": "2 39708.A1 1kg Iron granules, 1-2mm (0.04-0.08in), 99.98% (metals 52.42 104.83",
+            "quantity": null,
+            "unit_price": 52.42,
+            "amount": 104.83,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "42702.30",
+            "description": "1 42702.30 250g Amberlite IRA 958, Ion Exchange Resin 21.35 21.35",
+            "quantity": null,
+            "unit_price": 21.35,
+            "amount": 21.35,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "43368.9M",
+            "description": "2 43368.9M *10x1 Paraformaldehyde, 16% w/v aq.soln., methanol free 50.03 100.07",
+            "quantity": null,
+            "unit_price": 50.03,
+            "amount": 100.07,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "A10552.30",
+            "description": "2 A10552.30 250g Sodium bromide, 99+% (dry wt.), water <1.0% 10.91 21.82",
+            "quantity": null,
+            "unit_price": 10.91,
+            "amount": 21.82,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "A11871.14",
+            "description": "2 A11871.14 25g 1-Fluoro-2,4-dinitrobenzene, 99% 32.64 65.28",
+            "quantity": null,
+            "unit_price": 32.64,
+            "amount": 65.28,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "A17931.22",
+            "description": "2 A17931.22 100g Squalane, Tech. 90% (Vegetable Squalane) 21.16 42.31",
+            "quantity": null,
+            "unit_price": 21.16,
+            "amount": 42.31,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "43741.K2",
+            "description": "2 43741.K2 1L 1-Methyl-2-pyrrolidinone, anhydrous, 99.5%, packag 82.43 164.87",
+            "quantity": null,
+            "unit_price": 82.43,
+            "amount": 164.87,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "10379.22",
+            "description": "1 10379.22 100g Tin powder, -325 mesh, 99.8% (metals basis) 14.82 14.82",
+            "quantity": null,
+            "unit_price": 14.82,
+            "amount": 14.82,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "11912.FI",
+            "description": "1 11912.FI 50x50 Zinc foil, 0.1mm (0.004in) thick, Puratronic , 99. 35.21 35.21",
+            "quantity": null,
+            "unit_price": 35.21,
+            "amount": 35.21,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "12839.09",
+            "description": "1 12839.09 10g Lithium sulfide, 99.9% (metals basis) 70.52 70.52",
+            "quantity": null,
+            "unit_price": 70.52,
+            "amount": 70.52,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "13057.88",
+            "description": "1 13057.88 2.5g Hexacarbonylmolybdenum, 98% 17.25 17.25",
+            "quantity": null,
+            "unit_price": 17.25,
+            "amount": 17.25,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "16445.22",
+            "description": "1 16445.22 100g Trimethylolpropane triacrylate, stabilized 18.77 18.77",
+            "quantity": null,
+            "unit_price": 18.77,
+            "amount": 18.77,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "33394.36",
+            "description": "1 33394.36 500g Sulfur powder, sublimed, -100mesh, 99.5% 19.25 19.25",
+            "quantity": null,
+            "unit_price": 19.25,
+            "amount": 19.25,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "36315.14",
+            "description": "1 36315.14 25g Manganese powder, -325 mesh, 99.95% (metals basis) 40.55 40.55",
+            "quantity": null,
+            "unit_price": 40.55,
+            "amount": 40.55,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "40875.KS",
+            "description": "1 40875.KS 1each Nickel sputtering target, 50.8mm (2.0in) dia x 6.3 158.67 158.67",
+            "quantity": null,
+            "unit_price": 158.67,
+            "amount": 158.67,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "41778.09",
+            "description": "1 41778.09 10g Sodium tellurite(IV), 99.5% (metals basis) 25.35 25.35",
+            "quantity": null,
+            "unit_price": 25.35,
+            "amount": 25.35,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "42311.K2",
+            "description": "1 42311.K2 1L Acetonitrile, anhydrous, 99.8+% 52.42 52.42",
+            "quantity": null,
+            "unit_price": 52.42,
+            "amount": 52.42,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A10889.36",
+            "description": "1 A10889.36 500g Antimony potassium tartrate hydrate, 98% 42.69 42.69",
+            "quantity": null,
+            "unit_price": 42.69,
+            "amount": 42.69,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A11662.0B",
+            "description": "1 A11662.0B 1000g Potassium chloride, 99% 14.30 14.30",
+            "quantity": null,
+            "unit_price": 14.3,
+            "amount": 14.3,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A12020.30",
+            "description": "1 A12020.30 250g 1-Octadecanol, 97% 8.82 8.82",
+            "quantity": null,
+            "unit_price": 8.82,
+            "amount": 8.82,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A12569.18",
+            "description": "1 A12569.18 50g 2-Methyl-4(5)-nitroimidazole,99% 9.48 9.48",
+            "quantity": null,
+            "unit_price": 9.48,
+            "amount": 9.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A13080.0B",
+            "description": "1 A13080.0B 1000g Resorcinol, 99% 45.41 45.41",
+            "quantity": null,
+            "unit_price": 45.41,
+            "amount": 45.41,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A13104.0E",
+            "description": "1 A13104.0E 2500g Dimethyl carbonate, 99% 43.27 43.27",
+            "quantity": null,
+            "unit_price": 43.27,
+            "amount": 43.27,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A13172.30",
+            "description": "1 A13172.30 250g Ethyl 4-hydroxybenzoate, 99% 14.06 14.06",
+            "quantity": null,
+            "unit_price": 14.06,
+            "amount": 14.06,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A13481.09",
+            "description": "1 A13481.09 10g Bicyclohexyl, 98% 12.77 12.77",
+            "quantity": null,
+            "unit_price": 12.77,
+            "amount": 12.77,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A13777.30",
+            "description": "1 A13777.30 250g Phenylphosphonic dichloride, 90+% 47.65 47.65",
+            "quantity": null,
+            "unit_price": 47.65,
+            "amount": 47.65,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A14223.36",
+            "description": "1 A14223.36 500g (+/-)-Mandelic acid, 99% 25.64 25.64",
+            "quantity": null,
+            "unit_price": 25.64,
+            "amount": 25.64,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A15327.22",
+            "description": "1 A15327.22 100g 1-Methylnaphthalene, 96% 11.01 11.01",
+            "quantity": null,
+            "unit_price": 11.01,
+            "amount": 11.01,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A15540.22",
+            "description": "1 A15540.22 100g Nickel(II) nitrate hexahydrate, 98% 11.29 11.29",
+            "quantity": null,
+            "unit_price": 11.29,
+            "amount": 11.29,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A15663.AK",
+            "description": "1 A15663.AK 250ml 1-Hexylamine, 99% 22.97 22.97",
+            "quantity": null,
+            "unit_price": 22.97,
+            "amount": 22.97,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A15732.18",
+            "description": "1 A15732.18 50g n-Octadecyltrichlorosilane, 95%, cont. 5-10% branc 13.10 13.10",
+            "quantity": null,
+            "unit_price": 13.1,
+            "amount": 13.1,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A16064.30",
+            "description": "1 A16064.30 250g Copper(II) chloride dihydrate, 99% 9.82 9.82",
+            "quantity": null,
+            "unit_price": 9.82,
+            "amount": 9.82,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "A18105.36",
+            "description": "1 A18105.36 500g Carboxymethylcellulose sodiumsalt 21.01 21.01",
+            "quantity": null,
+            "unit_price": 21.01,
+            "amount": 21.01,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "B20680.AK",
+            "description": "1 B20680.AK 250ml n-Propyl propionate, 99% 23.87 23.87",
+            "quantity": null,
+            "unit_price": 23.87,
+            "amount": 23.87,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "B22430.06",
+            "description": "1 B22430.06 5g 2,3,4,5,6-Pentafluorophenylacetic acid, 98+% 53.84 53.84",
+            "quantity": null,
+            "unit_price": 53.84,
+            "amount": 53.84,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "B23460.09",
+            "description": "1 B23460.09 10g Cobalt(II) thiocyanate, 98+% 18.15 18.15",
+            "quantity": null,
+            "unit_price": 18.15,
+            "amount": 18.15,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "B25002.18",
+            "description": "1 B25002.18 50g Sodium phenoxide, 98% 34.64 34.64",
+            "quantity": null,
+            "unit_price": 34.64,
+            "amount": 34.64,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "H30253.14",
+            "description": "1 H30253.14 25g Carbon black, Super P Conductive, 99+% (metals ba 68.62 68.62",
+            "quantity": null,
+            "unit_price": 68.62,
+            "amount": 68.62,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "H31830.AE",
+            "description": "1 H31830.AE 100ml Titanium(IV) chloride, 1M soln. in dichloromethane 18.39 18.39",
+            "quantity": null,
+            "unit_price": 18.39,
+            "amount": 18.39,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "J63715.06",
+            "description": "1 J63715.06 5g L-Glutathione, oxidized 121.03 121.03",
+            "quantity": null,
+            "unit_price": 121.03,
+            "amount": 121.03,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "L15836.22",
+            "description": "1 L15836.22 100g Zinc cyanide, 98% 11.48 11.48",
+            "quantity": null,
+            "unit_price": 11.48,
+            "amount": 11.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "12609.36",
+            "description": "1 12609.36 500g Potassium carbonate, ACS, 99.0% min 22.54 22.54",
+            "quantity": null,
+            "unit_price": 22.54,
+            "amount": 22.54,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

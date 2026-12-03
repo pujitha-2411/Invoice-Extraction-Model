@@ -1,0 +1,54 @@
+{
+  "file_name": "INV_f053afdb_gray_signed (1).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/18/2026",
+  "invoice_value": 708.8,
+  "purchase_order_number": "411013",
+  "currency": "USD",
+  "consignor_name": "International Inc Information",
+  "consignor_address": null,
+  "consignee_name": "Honeywell Automation INDIA LIMITED DHL",
+  "consignee_address": null,
+  "number_of_packages": 1,
+  "gross_weight": 708.8,
+  "net_weight": 303736.0,
+  "incoterms": "FCA",
+  "country_of_origin": "STMDB",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "000070",
+    "080000"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "000070 STMD5",
+      "hs_code": "000070",
+      "quantity": 1.44,
+      "UOM": "PCS",
+      "unit_price": 180.0,
+      "item_disc": null,
+      "item_value": 260.0
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "080000 STMDB",
+      "hs_code": "080000",
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 149.6,
+      "item_disc": null,
+      "item_value": 448.8
+    }
+  ]
+}

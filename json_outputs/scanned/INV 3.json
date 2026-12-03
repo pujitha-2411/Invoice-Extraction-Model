@@ -1,0 +1,54 @@
+{
+  "file_name": "INV 3.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "09.01.2025",
+  "invoice_value": 250.7,
+  "purchase_order_number": "MSFTWIN10IOTENTLTSC2019COA",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 0.66,
+  "net_weight": 0.66,
+  "incoterms": "FCA",
+  "country_of_origin": "BG",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "8419193905",
+    "85234910"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "1577365543",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "EP-HME520",
+      "item_description": "ORDERINFORMATION",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 75.7,
+      "item_disc": null,
+      "item_value": 75.7
+    },
+    {
+      "item_no": "2",
+      "item_code": "MS-OSLW19",
+      "item_description": "MSFTWIN10IOTENTLTSC2019COA",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 87.5,
+      "item_disc": null,
+      "item_value": 175.0
+    }
+  ],
+  "doc_type": "scanned"
+}

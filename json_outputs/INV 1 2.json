@@ -1,0 +1,32 @@
+{
+  "file_name": "INV 1 2.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf"
+  },
+  "invoice_number": null,
+  "invoice_date": "10.01.2025",
+  "invoice_value": 25.927,
+  "purchase_order_number": "PUNE-PUNE",
+  "currency": "USD",
+  "consignor_name": "Material",
+  "consignor_address": null,
+  "consignee_name": "Automation INDIA LIMITED Estate W/LINEAR INPUT Cust W/LINEAR INPUT Cust W/LINEAR INPUT Cust W/RTD INPUT Cust Automation INDIA LIMITED Hadapsar Industrial",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "EXW",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

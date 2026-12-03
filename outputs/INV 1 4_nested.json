@@ -1,0 +1,27 @@
+[
+  {
+    "invoice no": "10462710764",
+    "invoice date": "15-Jan-2025",
+    "invoice value": 29453.12,
+    "consignee": "QUALCOMM India Private Limited",
+    "consignee address": "01 to 17, IT-ITES SEZ, KRC Tower, Commerzone SEZ in M/s. Sustain Properties Pvt. Ltd., 16/A/1/P and 16/A/2/P,Sy No. 83/1, Knowledge City, Raidurg, Serilingampally, Mandal,Ranga Reddy, Hyderabad India 500081",
+    "consignor": "Qualcomm Technologies, Inc",
+    "consignor address": "5525 Morehouse Dr, San Diego California United States of America 92121-1710",
+    "country of origin": "US",
+    "hs/tariff no": null,
+    "currency": "USD",
+    "incoterms": "DAP",
+    "line items": [
+      {
+        "item code": null,
+        "item description": null,
+        "quantity": null,
+        "UOM": null,
+        "unit price": null,
+        "item value": null,
+        "hs/tariff no": null,
+        "country of origin": "US"
+      }
+    ]
+  }
+]

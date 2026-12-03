@@ -1,0 +1,58 @@
+[
+  {
+    "file": "INV (19).pdf",
+    "invoices": [
+      {
+        "invoice_number": "CPO202603857",
+        "invoice_date": "2026-09-16",
+        "invoice_value": 756.28,
+        "currency": "USD",
+        "consignor_name": "Otis Science and Technology Development (Shanghai) Co., Ltd",
+        "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Consignee",
+        "incoterms": "EXW",
+        "line_items": []
+      },
+      {
+        "invoice_number": "CPO202603772",
+        "invoice_date": "2026-09-11",
+        "invoice_value": 415.0,
+        "currency": "USD",
+        "consignor_name": "Otis Science and Technology Development (Shanghai) Co., Ltd",
+        "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Consignee",
+        "incoterms": "EXW",
+        "line_items": []
+      },
+      {
+        "invoice_number": "CPO202603773",
+        "invoice_date": "2026-09-11",
+        "invoice_value": 12871.6,
+        "currency": "USD",
+        "consignor_name": "Otis Science and Technology Development (Shanghai) Co., Ltd",
+        "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Consignee",
+        "incoterms": "EXW",
+        "line_items": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,197 @@
+{
+  "file_name": "INVOICE-126.pdf",
+  "processing_time_ms": 46883.29,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "11/21/2026",
+        "invoice_value": 10803.01,
+        "currency": "USD",
+        "consignor_name": "Honeywell Automation (I) Ltd",
+        "consignee_name": "Honeywell Automation India Limited",
+        "po_number": "4423534794",
+        "hs_code": "8534000040",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "TW",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "001",
+            "material_no": "89396-99",
+            "description": "001 89396-99 8534.00.0040 EAR99 TW 400EA 10.4758 4,190.32",
+            "quantity": 400.0,
+            "unit_price": null,
+            "amount": 4190.32,
+            "hs_code": null,
+            "country_of_origin": "TW"
+          },
+          {
+            "item_no": "002",
+            "material_no": "79753-99",
+            "description": "002 79753-99 4016.99.6050 EAR99 MX 5000EA 0.21546 1,077.30",
+            "quantity": 5000.0,
+            "unit_price": null,
+            "amount": 1077.3,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "003",
+            "material_no": "74158-999",
+            "description": "003 74158-999 8538.90.8180 EAR99 US 2500EA 0.15642 391.05",
+            "quantity": 2500.0,
+            "unit_price": null,
+            "amount": 391.05,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "004",
+            "material_no": "74858-999",
+            "description": "004 74858-999 4016.93.5010 EAR99 US 2500EA 0.10126 253.15",
+            "quantity": 2500.0,
+            "unit_price": null,
+            "amount": 253.15,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "8538.90.60",
+            "material_no": null,
+            "description": "8538.90.6000 EAR99 MX1700 EA 0.444541 755.72",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 755.72,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "006",
+            "material_no": "75544-999",
+            "description": "006 75544-999 8538.90.8180 EAR99 MX5000 EA 0.1941 970.50",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 970.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "008",
+            "material_no": "74855-999",
+            "description": "008 74855-999 8538.90.6000 EAR99 MX1600EA 0.144581 231.33",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 231.33,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "009",
+            "material_no": "74855-999",
+            "description": "009 74855-999 8538.90.6000 EAR99 MX 1600EA 0.144581 231.33",
+            "quantity": 1600.0,
+            "unit_price": null,
+            "amount": 231.33,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "010",
+            "material_no": "75949-999",
+            "description": "010 75949-999 8538.90.6000 EAR99 MX3200EA 0.178619 571.58",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 571.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0.11 75949",
+            "material_no": null,
+            "description": "0.11 75949-999 8538.90.6000 EAR99 MX}3200 EA 0.178619 571.58",
+            "quantity": 3200.0,
+            "unit_price": 0.11,
+            "amount": 571.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "012 78903-",
+            "material_no": "78903-999",
+            "description": "012 78903-999 8538.90.6000 EAR99 MX 1000EA 0.44454 444.54",
+            "quantity": 1000.0,
+            "unit_price": null,
+            "amount": 444.54,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "013 75057-",
+            "material_no": "75057-99",
+            "description": "013 75057-99 7318.29.0000 EAR99 MX 1500EA 0.084773 127.16",
+            "quantity": 1500.0,
+            "unit_price": null,
+            "amount": 127.16,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "001",
+            "material_no": "78193-999",
+            "description": "001 78193-999 8538.90.8180 EAR99 MX 2500EA 1.082652 2,706.63",
+            "quantity": 2500.0,
+            "unit_price": null,
+            "amount": 2706.63,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2,706.63",
+            "material_no": null,
+            "description": "2,706.63",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 2706.63,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "001",
+            "material_no": "79948-99",
+            "description": "001 79948-99 8538.90.6000 EAR99 MX 100 EA 0.4413 44.13",
+            "quantity": 100.0,
+            "unit_price": null,
+            "amount": 44.13,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "44.13",
+            "material_no": null,
+            "description": "44.13",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 44.13,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

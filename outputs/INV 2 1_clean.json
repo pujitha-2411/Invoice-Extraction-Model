@@ -1,0 +1,17 @@
+[
+  {
+    "invoice_number": "Page 1 of",
+    "invoice_date": "15-Jan-2025",
+    "invoice_value": 176284.84,
+    "currency": "USD",
+    "consignor_name": "15-Jan-2025 10462714342 500081",
+    "consignee_name": "PVT.LTD TAX ( HYD ID:",
+    "po_number": null,
+    "hs_code": null,
+    "container_number": null,
+    "gross_weight": null,
+    "net_weight": null,
+    "packages_count": null,
+    "country_of_origin": "QUANTITY 1 CoO QUANTITY"
+  }
+]

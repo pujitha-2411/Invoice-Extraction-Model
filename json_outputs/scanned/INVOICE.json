@@ -1,0 +1,83 @@
+{
+  "file_name": "INVOICE.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "25/11/2026",
+  "invoice_value": 2967.85,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": "INDIA LIMITED PHILIPS INDIA LIMITED PHILIPS INDIA LIMITED Haryana",
+  "consignor_address": null,
+  "consignee_name": "PHILIPS INDIA LIMITED",
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": null,
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "85444299",
+    "293305",
+    "296785",
+    "4523138307",
+    "130725",
+    "85371099",
+    "90229090",
+    "85364990"
+  ],
+  "cbm": null,
+  "freight_charges": 34.8,
+  "tracking_id": "4979351436",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "459800151715",
+      "hs_code": null,
+      "quantity": 1634.06,
+      "UOM": "PCS",
+      "unit_price": 0.8,
+      "item_disc": null,
+      "item_value": 1307.25
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "300006124061",
+      "hs_code": null,
+      "quantity": 203.86,
+      "UOM": "PCS",
+      "unit_price": 1.6,
+      "item_disc": null,
+      "item_value": 326.18
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "459800042711",
+      "hs_code": null,
+      "quantity": 795.95,
+      "UOM": "PCS",
+      "unit_price": 0.6,
+      "item_disc": null,
+      "item_value": 477.57
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "453564180891",
+      "hs_code": null,
+      "quantity": 183.0,
+      "UOM": "PCS",
+      "unit_price": 0.1,
+      "item_disc": null,
+      "item_value": 18.3
+    }
+  ],
+  "doc_type": "scanned"
+}

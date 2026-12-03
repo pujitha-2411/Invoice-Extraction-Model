@@ -1,0 +1,83 @@
+{
+  "file_name": "INV (14).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf"
+  },
+  "invoice_number": "-",
+  "invoice_date": "09/29/26",
+  "invoice_value": 3554.02,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": "( INDIA ) OTIS ELEVATOR COMPANY LTD COMPANY",
+  "consignor_address": null,
+  "consignee_name": "OTIS ELEVATOR OTIS ( INDIA ) ELEVATOR COMPANY ELEVATOR",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CPT",
+  "country_of_origin": "U.S.A.",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "105176",
+    "261528641",
+    "152890",
+    "307733",
+    "355402",
+    "154843"
+  ],
+  "cbm": null,
+  "freight_charges": 1051.76,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "26139400A",
+      "item_description": "26139400A",
+      "hs_code": "105176",
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 525.88,
+      "item_disc": null,
+      "item_value": 1051.76
+    },
+    {
+      "item_no": "2",
+      "item_code": "XCA23505A993-1-0-1",
+      "item_description": "261528641",
+      "hs_code": "261528641",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 496.67,
+      "item_disc": null,
+      "item_value": 496.67
+    },
+    {
+      "item_no": "3",
+      "item_code": "26192974B",
+      "item_description": "26192974B",
+      "hs_code": "152890",
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 305.78,
+      "item_disc": null,
+      "item_value": 1528.9
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "EAR99",
+      "hs_code": null,
+      "quantity": 1.01,
+      "UOM": "PCS",
+      "unit_price": 1528.9,
+      "item_disc": null,
+      "item_value": 1548.43
+    }
+  ],
+  "doc_type": "digital"
+}

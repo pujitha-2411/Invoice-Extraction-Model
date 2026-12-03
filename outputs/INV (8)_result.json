@@ -1,0 +1,57 @@
+{
+  "file_name": "INV (8).pdf",
+  "processing_time_ms": 10355.81,
+  "total_invoices_found": 2,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501602639",
+        "invoice_date": "20-Sep-2026",
+        "invoice_value": 22521.75,
+        "currency": "EUR",
+        "consignor_name": "4501602639 20-Sep-2026 Thermo Fisher Scientific",
+        "consignee_name": "Thermo Fisher Scientific Ind Pvt. Ltd.",
+        "po_number": "812619142",
+        "hs_code": "90279000",
+        "container_number": null,
+        "gross_weight": 90.0,
+        "net_weight": 80.0,
+        "packages_count": 1,
+        "country_of_origin": "of"
+      }
+    },
+    {
+      "pages": [
+        7,
+        8
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "812619145",
+        "invoice_date": "19/09/2026",
+        "invoice_value": 1428.67,
+        "currency": "EUR",
+        "consignor_name": "812619145 Thermo Fisher Scientific India",
+        "consignee_name": "Thermo Fisher Scientific India Pvt. Ltd.",
+        "po_number": null,
+        "hs_code": "84818090",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 0.75,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "file_name": "CI_5094631566_26-11-2026-085936-2_e053afb2_signed (1).pdf",
+  "processing_time_ms": 10817.21,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "25-11-26",
+        "invoice_value": 601.79,
+        "currency": "EUR",
+        "consignor_name": "OTIS MOBILITY,S.A",
+        "consignee_name": "OTIS ELEVATOR CO INDIA) LTD",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "36,00 KGS.",
+            "material_no": null,
+            "description": "36,00 KGS.",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 36.0,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

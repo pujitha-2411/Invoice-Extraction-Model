@@ -1,0 +1,31 @@
+{
+  "file_name": "22C0870260_4030526863_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "94930962",
+  "invoice_date": "11/19/26",
+  "invoice_value": 6807.52,
+  "purchase_order_number": "23737908",
+  "currency": "USD",
+  "consignor_name": "PHILIPS INDIA San LIMITED",
+  "consignor_address": null,
+  "consignee_name": "Philips India Limited",
+  "consignee_address": "Invoice Date: 11/19/26 Terms: Net 30Days Invoice amount: $ 6,807.52",
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "US",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "680752"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [],
+  "doc_type": "scanned"
+}

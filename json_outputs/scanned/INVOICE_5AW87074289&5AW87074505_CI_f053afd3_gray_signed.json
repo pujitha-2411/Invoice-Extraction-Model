@@ -1,0 +1,87 @@
+{
+  "file_name": "INVOICE_5AW87074289&5AW87074505_CI_f053afd3_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": "CPO202604811",
+  "invoice_date": "2026-11-25",
+  "invoice_value": 5897.64,
+  "purchase_order_number": null,
+  "currency": "CNY",
+  "consignor_name": "Otis Science and Technology Development (Shanghai) Co., LTD",
+  "consignor_address": null,
+  "consignee_name": "Terms",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "Consignee",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "589764",
+    "449800"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "5AW87074289",
+      "item_description": "5AW87074289 bottom OTIS",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 401.48,
+      "item_disc": null,
+      "item_value": 802.96
+    },
+    {
+      "item_no": "2",
+      "item_code": "5AW87074289",
+      "item_description": "5AW87074289 middle OTIS",
+      "hs_code": "589764",
+      "quantity": 14.0,
+      "UOM": "PCS",
+      "unit_price": 421.26,
+      "item_disc": null,
+      "item_value": 5897.64
+    },
+    {
+      "item_no": "3",
+      "item_code": "5AW87074289",
+      "item_description": "5AW87074289 top OTIS",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 401.48,
+      "item_disc": null,
+      "item_value": 802.96
+    },
+    {
+      "item_no": "4",
+      "item_code": "5AW87074505",
+      "item_description": "5AW87074505 THREE TRANSFORMER PHASE LINE KCA225AAV3",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 917.42,
+      "item_disc": null,
+      "item_value": 917.42
+    },
+    {
+      "item_no": "5",
+      "item_code": "5AW87074505",
+      "item_description": "5AW87074505 Auxiliary Contact XAA156K2",
+      "hs_code": "449800",
+      "quantity": 40.0,
+      "UOM": "PCS",
+      "unit_price": 112.45,
+      "item_disc": null,
+      "item_value": 4498.0
+    }
+  ],
+  "doc_type": "scanned"
+}

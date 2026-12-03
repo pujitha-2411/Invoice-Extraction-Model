@@ -1,0 +1,53 @@
+{
+  "file_name": "INV&PL (7).pdf",
+  "processing_time_ms": 137.23,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "70771277",
+        "invoice_date": "20260911",
+        "invoice_value": 121486.32,
+        "currency": "CNY",
+        "consignor_name": "Otis Science and Technology Development (Shanghai) Co., Ltd",
+        "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+        "po_number": "70771277",
+        "hs_code": "70771277",
+        "container_number": null,
+        "gross_weight": 499.2,
+        "net_weight": 499.2,
+        "packages_count": 3,
+        "country_of_origin": "China",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "ULTRA DRIV",
+            "material_no": null,
+            "description": "ULTRA DRIVE KEA21310ABG6 70771277 26 120*120*120cm 499.20 582.60",
+            "quantity": null,
+            "unit_price": 499.2,
+            "amount": 582.6,
+            "hs_code": "70771277",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "ULTRA DRIV",
+            "material_no": null,
+            "description": "ULTRA DRIVE KEA21310ABG6 70771277 10 120*120*80cm 192.00 228.00",
+            "quantity": null,
+            "unit_price": 192.0,
+            "amount": 228.0,
+            "hs_code": "70771277",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

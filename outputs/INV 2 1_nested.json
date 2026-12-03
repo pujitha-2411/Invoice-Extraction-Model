@@ -1,0 +1,67 @@
+[
+  {
+    "invoice no": "10462714342",
+    "invoice date": "15-Jan-2025",
+    "invoice value": 176284.84,
+    "consignee": "QUALCOMM INDIA PVT.LTD",
+    "consignee address": "Qualcomm India Pvt. Ltd, 01 to 17, IT-ITES SEZ, KRC Tower, Commerzone SEZ in M/s. Sustain, Properties Pvt. Ltd., 16/A/1/P and 16/A/2/P,Sy No. 83/1, Knowledge City Raidurg Village, Serilingampally Mandal, Ranga Reddy India 500081",
+    "consignor": "Qualcomm Technologies Inc",
+    "consignor address": "5525 Morehouse Drive, San Diego California United States of America 92121",
+    "country of origin": "TW",
+    "hs/tariff no": "8543709860",
+    "currency": "USD",
+    "incoterms": "DAP",
+    "line items": [
+      {
+        "item code": "28000006037",
+        "item description": "Part 28000006037 (PO 500118855)",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 11941.051,
+        "item value": 11941.05,
+        "hs/tariff no": "8543709860",
+        "country of origin": "TW"
+      },
+      {
+        "item code": "28000006037",
+        "item description": "Part 28000006037 (PO 500118855)",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 11941.051,
+        "item value": 11941.05,
+        "hs/tariff no": "8543709860",
+        "country of origin": "TW"
+      },
+      {
+        "item code": "28000006040",
+        "item description": "Part 28000006040 (PO 500118857)",
+        "quantity": 3.0,
+        "UOM": "EA",
+        "unit price": 17218.7885,
+        "item value": 51656.37,
+        "hs/tariff no": "8543709860",
+        "country of origin": "US"
+      },
+      {
+        "item code": "28000006040",
+        "item description": "Part 28000006040 (PO 500118857)",
+        "quantity": 2.0,
+        "UOM": "EA",
+        "unit price": 7326.2141,
+        "item value": 14652.43,
+        "hs/tariff no": "9030908940",
+        "country of origin": "US"
+      },
+      {
+        "item code": "65-P3918-152",
+        "item description": "KIT, TOPCAT, SPARE, TRAC (TBS RF ACQUISITION CARD) 38918",
+        "quantity": 5.0,
+        "UOM": "EA",
+        "unit price": 17218.7885,
+        "item value": 86093.94,
+        "hs/tariff no": "9030908940",
+        "country of origin": "US"
+      }
+    ]
+  }
+]

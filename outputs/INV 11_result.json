@@ -1,0 +1,37 @@
+{
+  "file_name": "INV 11.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "INV 11.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "rapidocr",
+          "page_3": "rapidocr"
+        },
+        "invoice_number": "8419207978",
+        "invoice_date": "14.01.2025",
+        "invoice_value": 1.607,
+        "purchase_order_number": "the",
+        "currency": "USD",
+        "consignor_name": "Life Information sales goods servlces the Honeywell may lnstrument prohibitlon Terms shall",
+        "consignor_address": null,
+        "consignee_name": "Payment Full apply. Purchase orders are non-cancelable consents anc Buyer pays Haneywells acceptance Purchase",
+        "consignee_address": null,
+        "number_of_packages": 1,
+        "gross_weight": 55.0,
+        "net_weight": 5225.0,
+        "incoterms": null,
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": "I\"PRODUCTS\")",
+        "hs_code": [],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": "7101848261",
+        "line_items": []
+      }
+    }
+  ]
+}

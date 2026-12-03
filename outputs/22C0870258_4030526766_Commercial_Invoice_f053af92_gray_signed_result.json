@@ -1,0 +1,53 @@
+{
+  "file_name": "22C0870258_4030526766_Commercial_Invoice_f053af92_gray_signed.pdf",
+  "processing_time_ms": 17770.23,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "94930672",
+        "invoice_date": "11/16/26",
+        "invoice_value": 2639.87,
+        "currency": "USD",
+        "consignor_name": "Philips India Limited",
+        "consignee_name": "ATL International,LLC",
+        "po_number": "Net30Days",
+        "hs_code": "3751512200",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "BASEIDNUMBER",
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "Bothell-UN",
+            "material_no": null,
+            "description": "Bothell-UNITEDSTATES Account#:3751512200 Terms: $2,639.87",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 2639.87,
+            "hs_code": "3751512200",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9018.19.95",
+            "material_no": null,
+            "description": "9018.19.9560 / US EAR99 2.639.87",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 639.87,
+            "hs_code": null,
+            "country_of_origin": "US"
+          }
+        ]
+      }
+    }
+  ]
+}

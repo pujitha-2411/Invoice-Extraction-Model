@@ -1,0 +1,191 @@
+{
+  "file_name": "INV&PL (6).pdf",
+  "processing_time_ms": 419.1,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501593768",
+        "invoice_date": "14-Sep-2026",
+        "invoice_value": 52970.86,
+        "currency": "EUR",
+        "consignor_name": "Dionex China Limited",
+        "consignee_name": "Dionex China Limited",
+        "po_number": "Units 10-13 & 15-16, Level 13, Tower1,",
+        "hs_code": "90272000",
+        "container_number": null,
+        "gross_weight": 241.0,
+        "net_weight": 221.0,
+        "packages_count": 2,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "4501593768",
+            "material_no": null,
+            "description": "4501593768 2 VANQUISH CORE HPLC System with VWD and accessories. 90272000 DE $ 26,485.43 $ 52,970.86",
+            "quantity": null,
+            "unit_price": 26485.43,
+            "amount": 52970.86,
+            "hs_code": "4501593768",
+            "country_of_origin": "DE"
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 VC-P21-A-01 QUATERNARY PUMP CN 2 EA 7,982.62 EUR 15,965.24 EUR",
+            "quantity": null,
+            "unit_price": 7982.62,
+            "amount": 15965.24,
+            "hs_code": null,
+            "country_of_origin": "CN"
+          },
+          {
+            "item_no": "20",
+            "material_no": null,
+            "description": "20 VC-A12-A-02 SPLIT SAMPLER CT 2 EA 9,876.44 EUR 19,752.88 EUR",
+            "quantity": null,
+            "unit_price": 9876.44,
+            "amount": 19752.88,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": null,
+            "description": "30 6732.1904 Column Holder Kit, VH/VC-C10 2 EA 25.67 EUR 51.34 EUR",
+            "quantity": null,
+            "unit_price": 25.67,
+            "amount": 51.34,
+            "hs_code": "67321904",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": null,
+            "description": "40 VC-D40-A-01 VARIABLE WAVELENGTH DETECTOR C 2 EA 4,421.31 EUR 8,842.62 EUR",
+            "quantity": null,
+            "unit_price": 4421.31,
+            "amount": 8842.62,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 6000.1090 POWER CORD INDIA-VERSION /SA SW, 1.8M 12 EA 0.03 EUR 0.36 EUR",
+            "quantity": null,
+            "unit_price": 0.03,
+            "amount": 0.36,
+            "hs_code": "60001090",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": null,
+            "description": "20 6077.0250 FLOW CELL STD, 11UL, VF/C-D4 2 EA 691.72 EUR 1,383.44 EUR",
+            "quantity": null,
+            "unit_price": 691.72,
+            "amount": 1383.44,
+            "hs_code": "60770250",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": null,
+            "description": "30 6036.2200 STRONG SOLVENT LOOP 2 EA 137.70 EUR 275.40 EUR",
+            "quantity": null,
+            "unit_price": 137.7,
+            "amount": 275.4,
+            "hs_code": "60362200",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": null,
+            "description": "40 4801.0000 Installation/Qualific. HARDWARE folder 2 EA 21.33 EUR 42.66 EUR",
+            "quantity": null,
+            "unit_price": 21.33,
+            "amount": 42.66,
+            "hs_code": "48010000",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "50",
+            "material_no": null,
+            "description": "50 3323.0010 OQ/PQ standards (caffeine, pyrene) 2 EA 236.72 EUR 473.44 EUR",
+            "quantity": null,
+            "unit_price": 236.72,
+            "amount": 473.44,
+            "hs_code": "33230010",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 VC-C10-A-03 COLUMN COMPARTMENT C 2 EA 2,204.16 EUR 4,408.32 EUR",
+            "quantity": null,
+            "unit_price": 2204.16,
+            "amount": 4408.32,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 6261.5065A VIPER TQ ADAPTER, SST (2 PCS.) 2 EA 72.00 EUR 144.00 EUR",
+            "quantity": null,
+            "unit_price": 72.0,
+            "amount": 144.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": null,
+            "description": "20 6261.5060 VIPER TQ UNION, TITANIUM 2 EA 39.00 EUR 78.00 EUR",
+            "quantity": null,
+            "unit_price": 39.0,
+            "amount": 78.0,
+            "hs_code": "62615060",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 VC-S01-A-03 SYSTEM BASE VANQUISH CORE 2 EA 703.19 EUR 1,406.38 EUR",
+            "quantity": null,
+            "unit_price": 703.19,
+            "amount": 1406.38,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 6007.9311 TOOL KIT VANQUISH H/F/C 2 EA 73.39 EUR 146.78 EUR",
+            "quantity": null,
+            "unit_price": 73.39,
+            "amount": 146.78,
+            "hs_code": "60079311",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

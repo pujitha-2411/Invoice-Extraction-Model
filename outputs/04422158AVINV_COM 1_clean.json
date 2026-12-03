@@ -1,0 +1,19 @@
+[
+  {
+    "pages": [
+      1
+    ],
+    "source": "pymupdf",
+    "status": "VALIDATION_ERROR",
+    "validation_errors": "2 validation errors for CommercialInvoiceSchema\ninvoice_number\n  Field required [type=missing, input_value={'consignor_name': '60035...090', 'currency': 'GBP'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ninvoice_date\n  Field required [type=missing, input_value={'consignor_name': '60035...090', 'currency': 'GBP'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+    "raw_merged_fields": {
+      "consignor_name": "6003500829 Scientific 65,097.80",
+      "consignee_name": "Fisher Scientific Phone: India PVT",
+      "invoice_value": "65,097.80",
+      "incoterms": "EXW",
+      "country_of_origin": "of goods Country INDIA of",
+      "po_number": "6003500829 code: of Origin: 2909440090",
+      "currency": "GBP"
+    }
+  }
+]

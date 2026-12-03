@@ -1,0 +1,29 @@
+{
+  "file_name": "INV & PL (1).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf"
+  },
+  "invoice_number": null,
+  "invoice_date": "28.09.26",
+  "invoice_value": 38.853,
+  "purchase_order_number": null,
+  "currency": "EUR",
+  "consignor_name": "Gmb H",
+  "consignor_address": null,
+  "consignee_name": "Otis",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FCA",
+  "country_of_origin": "DE XX",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": 24715.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

@@ -1,0 +1,41 @@
+{
+  "file_name": "BST26 INV S1242 INV.pdf",
+  "page_sources": {
+    "page_1": "pymupdf"
+  },
+  "invoice_number": null,
+  "invoice_date": "23-Sep-26",
+  "invoice_value": 45356.45,
+  "purchase_order_number": "70783701",
+  "currency": "RMB",
+  "consignor_name": "INDUSTRIAL Company",
+  "consignor_address": null,
+  "consignee_name": "about",
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "70783701"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "WAA316EA2",
+      "item_description": "WAA316EA2 WAA323A1 END CAR PLATE Call Button BOTTOM with Mark COMM 70783701 70783701 250",
+      "hs_code": "70783701",
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 1.95,
+      "item_disc": null,
+      "item_value": 9.75
+    }
+  ]
+}

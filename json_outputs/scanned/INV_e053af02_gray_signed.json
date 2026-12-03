@@ -1,0 +1,45 @@
+{
+  "file_name": "INV_e053af02_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": "8461289492",
+  "invoice_date": "2026-11-26",
+  "invoice_value": 48.0,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": "LIMITED 411013 300457",
+  "consignee_address": null,
+  "number_of_packages": 10640,
+  "gross_weight": 61.0,
+  "net_weight": 51.0,
+  "incoterms": "EXW",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "266071912",
+    "8461289492",
+    "1207246309",
+    "8543709990"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "266071912 4423908975 4423908975 IOM BATTERY RAM CHARGER COATED 30IN 8544422100 80V China Pcs",
+      "hs_code": "266071912",
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 4.59,
+      "item_disc": null,
+      "item_value": 9.18
+    }
+  ],
+  "doc_type": "scanned"
+}

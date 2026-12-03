@@ -1,0 +1,81 @@
+{
+  "file_name": "INV 880164632509.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "2-Nov-26",
+  "invoice_date": "11/02/2026",
+  "invoice_value": 10931.2,
+  "purchase_order_number": "4501458427",
+  "currency": "USD",
+  "consignor_name": "Packing SHIP PHILIPS",
+  "consignor_address": null,
+  "consignee_name": "PACKING",
+  "consignee_address": null,
+  "number_of_packages": 8,
+  "gross_weight": 13.0,
+  "net_weight": 7.0,
+  "incoterms": null,
+  "country_of_origin": "Currency",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501458427",
+    "118586",
+    "474344",
+    "154694",
+    "618776",
+    "9018129190"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "4501458427",
+      "hs_code": "4501458427",
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 1185.86,
+      "item_disc": null,
+      "item_value": 4743.44
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "4501458427",
+      "hs_code": "4501458427",
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 1546.94,
+      "item_disc": null,
+      "item_value": 6187.76
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "RoHS 4501458427 CHN OF2",
+      "hs_code": "4501458427",
+      "quantity": 1.86,
+      "UOM": "PCS",
+      "unit_price": 3.5,
+      "item_disc": null,
+      "item_value": 6.5
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "4501458427 CHN 2OF2",
+      "hs_code": "4501458427",
+      "quantity": 1.86,
+      "UOM": "PCS",
+      "unit_price": 3.5,
+      "item_disc": null,
+      "item_value": 6.5
+    }
+  ],
+  "doc_type": "scanned"
+}

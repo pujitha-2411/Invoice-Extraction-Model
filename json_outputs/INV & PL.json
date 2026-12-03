@@ -1,0 +1,45 @@
+{
+  "file_name": "INV & PL.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf"
+  },
+  "invoice_number": "812661695",
+  "invoice_date": "29-Sep-2026",
+  "invoice_value": 1220.96,
+  "purchase_order_number": "4501614666",
+  "currency": "EUR",
+  "consignor_name": "DIONEX CHINA LIMITED , DIONEX CHINA LIMITED HONG KONG Palande",
+  "consignor_address": null,
+  "consignee_name": "Delphi Business THERMO FISHER SCIENTIFIC INDIA PVT . LTD",
+  "consignee_address": null,
+  "number_of_packages": 2,
+  "gross_weight": 165.0,
+  "net_weight": 185.0,
+  "incoterms": null,
+  "country_of_origin": "DE HU FT DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501614666"
+  ],
+  "cbm": 2.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "4501614666 Vanquish Flex HPLC System with 90272000",
+      "hs_code": "4501614666",
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 79845.43,
+      "item_disc": null,
+      "item_value": 79845.43
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "file_name": "22C0857400_4520166021_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "8910033458",
+  "invoice_date": "17/09/2026",
+  "invoice_value": 165.169,
+  "purchase_order_number": "28199",
+  "currency": "EUR",
+  "consignor_name": "THERMO FISHER SCIENTIFIC (Bremen) Gmb H THERMO",
+  "consignor_address": null,
+  "consignee_name": "THERMO ( INDIA ) LOGISTICS THERMO",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FCA",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "90278100",
+    "84141025"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "BRE725536",
+      "item_description": "BRE725536 Orbitrap Exploris instrument",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 157.669,
+      "item_disc": null,
+      "item_value": 157.669
+    },
+    {
+      "item_no": "2",
+      "item_code": "BRE0003732",
+      "item_description": "BRE0003732 Accessory kit",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 7.5,
+      "item_disc": null,
+      "item_value": 7.5
+    }
+  ],
+  "doc_type": "digital"
+}

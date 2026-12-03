@@ -1,0 +1,67 @@
+{
+  "file_name": "INV (2).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf"
+  },
+  "invoice_number": "95574897",
+  "invoice_date": "02.09.2025",
+  "invoice_value": 3.42,
+  "purchase_order_number": "Confidential",
+  "currency": "EUR",
+  "consignor_name": "ARTICLE THESE AND Commerce under threaten, incite, promote actively encourage other serious harm; communications software addition, Advantech shall under liability the event regulations country where obligation shortcoming",
+  "consignor_address": null,
+  "consignee_name": "makes available items under whatever title including licence contract performs any other and any The terms \"product\" are hereinafter also taken mean conditions shall govern contracts related send, facilitate the sending unsolicited mass email solicitations may investigate suspected violation these general terms and operation these comply own exclusive costs with applicable product delivered repairs maintenance the not has not been, used applicable being",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "EXW",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": "NETHERLANDS",
+  "hs_code": [
+    "24284472"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 0.01,
+      "UOM": "PCS",
+      "unit_price": 342.0,
+      "item_disc": null,
+      "item_value": 3.42
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Insurance",
+      "hs_code": null,
+      "quantity": null,
+      "UOM": "PCS",
+      "unit_price": 0.0,
+      "item_disc": null,
+      "item_value": 0.0
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "Restocking Additional Service",
+      "hs_code": null,
+      "quantity": null,
+      "UOM": "PCS",
+      "unit_price": 0.0,
+      "item_disc": null,
+      "item_value": 0.0
+    }
+  ],
+  "doc_type": "digital"
+}

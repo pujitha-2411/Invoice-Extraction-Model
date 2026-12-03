@@ -1,0 +1,94 @@
+{
+  "file_name": "INVOICE (8).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr",
+    "page_4": "rapidocr",
+    "page_5": "rapidocr"
+  },
+  "invoice_number": "099215",
+  "invoice_date": "11/24/2026",
+  "invoice_value": 3510.0,
+  "purchase_order_number": "4501433040",
+  "currency": "USD",
+  "consignor_name": "LLP",
+  "consignor_address": null,
+  "consignee_name": "GBS",
+  "consignee_address": null,
+  "number_of_packages": 0.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": "US",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "136983",
+    "205680",
+    "351000",
+    "155496",
+    "298948"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "001 33312 STRAPANDWHITEBUCKLEASSY",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 21.0,
+      "item_disc": null,
+      "item_value": 21.0
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "001 33439",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 15.0,
+      "item_disc": null,
+      "item_value": 15.0
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "001 33291 HEADPADNVC",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 50.0,
+      "item_disc": null,
+      "item_value": 50.0
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "001 33435",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 19.0,
+      "item_disc": null,
+      "item_value": 19.0
+    },
+    {
+      "item_no": "5",
+      "item_code": null,
+      "item_description": "001 33115 SPHERICALPHANTOMTABLEPOSITI",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 26.0,
+      "item_disc": null,
+      "item_value": 26.0
+    }
+  ],
+  "doc_type": "scanned"
+}

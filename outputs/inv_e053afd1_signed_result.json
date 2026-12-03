@@ -1,0 +1,52 @@
+{
+  "file_name": "inv_e053afd1_signed.pdf",
+  "processing_time_ms": 6462.6,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "24.11.2026",
+        "invoice_value": 1351.07,
+        "currency": "USD",
+        "consignor_name": "Honeywell Products & Solutions S.a",
+        "consignee_name": "Estate Honeywell Automation India Limited",
+        "po_number": null,
+        "hs_code": "85234990",
+        "container_number": null,
+        "gross_weight": 1.29,
+        "net_weight": 1.29,
+        "packages_count": null,
+        "country_of_origin": "BG",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "8139854709",
+            "material_no": null,
+            "description": "8139854709/000010 1,000 50,87",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 50.87,
+            "hs_code": "8139854709",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "8139854709",
+            "material_no": null,
+            "description": "8139854709/000020 MS-OSLW21 4,000 EA 325,05 1.300,20",
+            "quantity": 0.0,
+            "unit_price": 325.05,
+            "amount": 1300.2,
+            "hs_code": "8139854709",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

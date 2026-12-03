@@ -1,0 +1,43 @@
+{
+  "file_name": "INV_e053af73_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "8565803166",
+  "invoice_date": "16.10.2026",
+  "invoice_value": 880.0,
+  "purchase_order_number": "265395715",
+  "currency": "EUR",
+  "consignor_name": "Elster-lnstromet INDIA PVT",
+  "consignor_address": null,
+  "consignee_name": "AlembicRd1965AlembicCityAve",
+  "consignee_address": "GF 1AlembicPrmices2nd 390003VADODARA-VADODARA India",
+  "number_of_packages": 1,
+  "gross_weight": 25.0,
+  "net_weight": 22.0,
+  "incoterms": "FCA",
+  "country_of_origin": "Germany",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "85437090"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "000090 04115530 Head Usb",
+      "hs_code": null,
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 88.0,
+      "item_disc": null,
+      "item_value": 880.0
+    }
+  ],
+  "doc_type": "scanned"
+}

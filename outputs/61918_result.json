@@ -1,0 +1,37 @@
+{
+  "file_name": "61918.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61918.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 360.0,
+        "purchase_order_number": "CORP.",
+        "currency": "USD",
+        "consignor_name": "HSINCHU",
+        "consignor_address": null,
+        "consignee_name": null,
+        "consignee_address": null,
+        "number_of_packages": 20,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": "CN",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "847330"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "file_name": "INV_e053af4c_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/25/2026",
+  "invoice_value": 20333.98,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": "HONG ywell International Inc",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.0,
+  "net_weight": 1.0,
+  "incoterms": null,
+  "country_of_origin": "US",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": 412208.0,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "611 8945",
+      "hs_code": null,
+      "quantity": 1.73,
+      "UOM": "PCS",
+      "unit_price": 0.26,
+      "item_disc": null,
+      "item_value": 0.45
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "001 EALEDSWITCH HM1 EAR99",
+      "hs_code": null,
+      "quantity": 41.0,
+      "UOM": "PCS",
+      "unit_price": 495.65,
+      "item_disc": null,
+      "item_value": 20321.65
+    }
+  ]
+}

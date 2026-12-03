@@ -1,0 +1,500 @@
+[
+  {
+    "invoice no": "812617796",
+    "invoice date": "19/09/2026",
+    "invoice value": 553.26,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "JP",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6081.2250",
+        "item description": "10 6081.2250 Corona Qualification Kit 1 EA 553.26 EUR 553.26 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 553.26,
+        "item value": 553.26,
+        "hs/tariff no": "38229000",
+        "country of origin": "JP"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617797",
+    "invoice date": "19/09/2026",
+    "invoice value": 0.75,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "LI",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6751.1365",
+        "item description": "10 6751.1365 VIPER TQ SST 0.13X650 MM 1 EA 0.75 EUR 0.75 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 0.75,
+        "item value": 0.75,
+        "hs/tariff no": "38229000",
+        "country of origin": "LI"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617798",
+    "invoice date": "19/09/2026",
+    "invoice value": 394.5,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6751.1335",
+        "item description": "10 6751.1335 VIPER TQ SST 0.13X350 MM 2 EA 96.75 EUR 193.50 EUR",
+        "quantity": 2.0,
+        "UOM units": "EA",
+        "unit price": 96.75,
+        "item value": 193.5,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6751.1345",
+        "item description": "20 6751.1345 VIPER TQ SST 0.13X450 MM 2 EA 100.50 EUR 201.00 EUR",
+        "quantity": 2.0,
+        "UOM units": "EA",
+        "unit price": 100.5,
+        "item value": 201.0,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617799",
+    "invoice date": "19/09/2026",
+    "invoice value": 68.48,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "US",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6263.0035",
+        "item description": "10 6263.0035 Tee Piece ID 0.020in f. 1/16in capillary 1 EA 68.48 EUR 68.48 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 68.48,
+        "item value": 68.48,
+        "hs/tariff no": "38229000",
+        "country of origin": "US"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617800",
+    "invoice date": "19/09/2026",
+    "invoice value": 691.72,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6077.0250",
+        "item description": "10 6077.0250 FLOW CELL STD, 11UL, VF/C-D4 1 EA 691.72 EUR 691.72 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 691.72,
+        "item value": 691.72,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617801",
+    "invoice date": "19/09/2026",
+    "invoice value": 119.43,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "BE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6040.0304",
+        "item description": "10 6040.0304 SEAL RP FOR PUMP SD, 2 PCS. 2 EA 59.72 EUR 119.43 EUR",
+        "quantity": 2.0,
+        "UOM units": "EA",
+        "unit price": 59.72,
+        "item value": 119.43,
+        "hs/tariff no": "38229000",
+        "country of origin": "BE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617802",
+    "invoice date": "19/09/2026",
+    "invoice value": 62.61,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6040.0306",
+        "item description": "10 6040.0306 Piston seal NP, 2 pcs. 2 EA 31.31 EUR 62.61 EUR",
+        "quantity": 2.0,
+        "UOM units": "EA",
+        "unit price": 31.31,
+        "item value": 62.61,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617803",
+    "invoice date": "19/09/2026",
+    "invoice value": 420.79,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "CH",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6041.2301",
+        "item description": "10 6041.2301 Valve cartridge VQ Flex/Core U3000 RS/SD 2 EA 210.40 EUR 420.79 EUR",
+        "quantity": 2.0,
+        "UOM units": "EA",
+        "unit price": 210.4,
+        "item value": 420.79,
+        "hs/tariff no": "38229000",
+        "country of origin": "CH"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618597",
+    "invoice date": "19/09/2026",
+    "invoice value": 19253.87,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "VF-P20-A",
+        "item description": "10 VF-P20-A QUATERNARY PUMP F 1 EA 11,653.13 EUR 11,653.13 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 11653.13,
+        "item value": 11653.13,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "VF-S01-A-03",
+        "item description": "20 VF-S01-A-03 SYSTEM BASE VANQUISH HORIZON/FLEX 1 EA 1,296.29 EUR 1,296.29 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 1296.29,
+        "item value": 1296.29,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "VH-C10-A-03",
+        "item description": "30 VH-C10-A-03 COLUMN COMPARTMENT H 1 EA 4,100.29 EUR 4,100.29 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 4100.29,
+        "item value": 4100.29,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "VC-C10-A-03",
+        "item description": "40 VC-C10-A-03 COLUMN COMPARTMENT C 1 EA 2,204.16 EUR 2,204.16 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 2204.16,
+        "item value": 2204.16,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618598",
+    "invoice date": "19/09/2026",
+    "invoice value": 4421.31,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "VC-D40-A-01",
+        "item description": "10 VC-D40-A-01 VARIABLE WAVELENGTH DETECTOR C 1 EA 4,421.31 EUR 4,421.31 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 4421.31,
+        "item value": 4421.31,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617790",
+    "invoice date": "19/09/2026",
+    "invoice value": 14291.86,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "90279000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "VF-A10-A-03",
+        "item description": "30 VF-A10-A-03 SPLIT SAMPLER FT 1 EA 13,561.26 EUR 13,561.26 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 13561.26,
+        "item value": 13561.26,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6044.5110A",
+        "item description": "40 6044.5110A STATIC MIXER, 150UL, 150MPA 1 EA 242.00 EUR 242.00 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 242.0,
+        "item value": 242.0,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6000.1090",
+        "item description": "50 6000.1090 POWER CORD INDIA-VERSION /SA SW, 1.8M 6 EA 0.03 EUR 0.18 EUR",
+        "quantity": 6.0,
+        "UOM units": "EA",
+        "unit price": 0.03,
+        "item value": 0.18,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6732.1904",
+        "item description": "80 6732.1904 Column Holder Kit, VH/VC-C10 1 EA 25.67 EUR 25.67 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 25.67,
+        "item value": 25.67,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6261.5060",
+        "item description": "90 6261.5060 VIPER TQ UNION, TITANIUM 1 EA 39.00 EUR 39.00 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 39.0,
+        "item value": 39.0,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6752.1065",
+        "item description": "100 6752.1065 VIPER TQ MP35N 0.10X650 MM 1 EA 174.75 EUR 174.75 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 174.75,
+        "item value": 174.75,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6752.1035",
+        "item description": "110 6752.1035 VIPER TQ MP35N 0.10X350 MM 1 EA 152.25 EUR 152.25 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 152.25,
+        "item value": 152.25,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6751.1335",
+        "item description": "120 6751.1335 VIPER TQ SST 0.13X350 MM 1 EA 96.75 EUR 96.75 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 96.75,
+        "item value": 96.75,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617791",
+    "invoice date": "19/09/2026",
+    "invoice value": 261.78,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6722.0550",
+        "item description": "10 6722.0550 Pre-Column heater 11uL ID0.25mm TCC-3x00 1 EA 261.78 EUR 261.78 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 261.78,
+        "item value": 261.78,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617792",
+    "invoice date": "19/09/2026",
+    "invoice value": 593.25,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6036.2010A",
+        "item description": "10 6036.2010A Workflow Kit, Vanquish Inverse Gradient 1 EA 593.25 EUR 593.25 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 593.25,
+        "item value": 593.25,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617793",
+    "invoice date": "19/09/2026",
+    "invoice value": 395.74,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6036.2200",
+        "item description": "10 6036.2200 STRONG SOLVENT LOOP 1 EA 137.70 EUR 137.70 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 137.7,
+        "item value": 137.7,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "3323.0010",
+        "item description": "20 3323.0010 OQ/PQ standards (caffeine, pyrene) 1 EA 236.71 EUR 236.71 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 236.71,
+        "item value": 236.71,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "4801.0000",
+        "item description": "30 4801.0000 Installation/Qualific. HARDWARE folder 1 EA 21.33 EUR 21.33 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 21.33,
+        "item value": 21.33,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617794",
+    "invoice date": "19/09/2026",
+    "invoice value": 30468.36,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "DE",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "VH-D20-A",
+        "item description": "10 VH-D20-A CHARGED AEROSOL DETECTOR H 1 EA 30,468.36 EUR 30,468.36 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 30468.36,
+        "item value": 30468.36,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812617795",
+    "invoice date": "19/09/2026",
+    "invoice value": 11488.62,
+    "consignee name and address": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consigner name and address": "Commercial Invoice Dionex China Limited",
+    "country of origin": "GB",
+    "hs/tariff no": "38229000",
+    "currency": "EUR",
+    "inco terms": "EXW",
+    "line items": [
+      {
+        "item code": "6084.8230A",
+        "item description": "10 6084.8230A Corona 1010A N2 generator/compress. 230V 1 EA 11,488.62 EUR 11,488.62 EUR",
+        "quantity": 1.0,
+        "UOM units": "EA",
+        "unit price": 11488.62,
+        "item value": 11488.62,
+        "hs/tariff no": "38229000",
+        "country of origin": "GB"
+      }
+    ]
+  }
+]

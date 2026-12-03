@@ -1,0 +1,88 @@
+{
+  "file_name": "INV 7 1.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "/",
+  "invoice_date": "15-Jan-2025",
+  "invoice_value": 1216845.41,
+  "purchase_order_number": "Sl",
+  "currency": "INR",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "36023143",
+    "20250115"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "Amount INR",
+      "hs_code": null,
+      "quantity": 0.64,
+      "UOM": "PCS",
+      "unit_price": 786524.97,
+      "item_disc": null,
+      "item_value": 501169.3
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Private LUT SEZ Assessable Value the",
+      "hs_code": null,
+      "quantity": 0.64,
+      "UOM": "PCS",
+      "unit_price": 786524.97,
+      "item_disc": null,
+      "item_value": 501169.3
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "Value DTA",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 71502.27,
+      "item_disc": null,
+      "item_value": 71502.27
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "Invoice per",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 71502.27,
+      "item_disc": null,
+      "item_value": 71502.27
+    },
+    {
+      "item_no": "5",
+      "item_code": null,
+      "item_description": "Unit",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 71502.27,
+      "item_disc": null,
+      "item_value": 71502.27
+    }
+  ],
+  "doc_type": "digital"
+}

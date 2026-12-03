@@ -1,0 +1,123 @@
+{
+  "file_name": "22C0870257_4030526765_Commercial_Invoice_f053af81_gray_signed.pdf",
+  "processing_time_ms": 17163.42,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "94930272",
+        "invoice_date": "11/09/26",
+        "invoice_value": 3145.32,
+        "currency": "USD",
+        "consignor_name": "Philips India Limited",
+        "consignee_name": "Philips Ultrasound LLC",
+        "po_number": "Net 30Days",
+        "hs_code": "3751512200",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "BASEIDNUMBER",
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "Bothell-UN",
+            "material_no": null,
+            "description": "Bothell-UNITED STATES Account#:3751512200 Terms: $3,145.32",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 3145.32,
+            "hs_code": "3751512200",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0.91 gross",
+            "material_no": null,
+            "description": "0.91 gross kg/ 0.64 net kg/ 13x1/x5 in",
+            "quantity": null,
+            "unit_price": 0.91,
+            "amount": 0.64,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "8523.59.00",
+            "material_no": null,
+            "description": "8523.59.0000 TW 5A992.C 580.74",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 580.74,
+            "hs_code": null,
+            "country_of_origin": "TW"
+          },
+          {
+            "item_no": "8542.32.00",
+            "material_no": null,
+            "description": "8542.32.0036 TW EAR99 1,829.15 Address as per import license (as applicable)",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1829.15,
+            "hs_code": null,
+            "country_of_origin": "TW"
+          },
+          {
+            "item_no": "8523.51.00",
+            "material_no": null,
+            "description": "8523.51.0000 US EAR99 84.04 N5.N6,C/O.EXPEDITORSINTL.INDIAPVTLTD",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 84.04,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "8523.51.00",
+            "material_no": null,
+            "description": "8523.51.0000 User Info doc.Affiniti.Multi / US EAR99.154.16 (India)-110037",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 154.16,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "8523.51.00",
+            "material_no": null,
+            "description": "8523.51.0000 US EAR99 124.07",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 124.07,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "4901.99.00",
+            "material_no": null,
+            "description": "4901.99.0050 1 US EAR99.9.30",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 9.3,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "4901.10.00",
+            "material_no": null,
+            "description": "4901.10.0040 US EAR99 358.49",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 358.49,
+            "hs_code": null,
+            "country_of_origin": "US"
+          }
+        ]
+      }
+    }
+  ]
+}

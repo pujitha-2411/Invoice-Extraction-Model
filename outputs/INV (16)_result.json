@@ -1,0 +1,36 @@
+{
+  "file_name": "INV (16).pdf",
+  "processing_time_ms": 467.56,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "18-09-26",
+        "invoice_value": 1074.6,
+        "currency": "EUR",
+        "consignor_name": "OTIS MOBILITY, S.A",
+        "consignee_name": "OTIS ELEVATOR CO. (INDIA) LTD",
+        "po_number": null,
+        "hs_code": "84313100",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "FOB",
+        "line_items": []
+      }
+    }
+  ]
+}

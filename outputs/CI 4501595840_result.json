@@ -1,0 +1,60 @@
+{
+  "file_name": "CI 4501595840.pdf",
+  "processing_time_ms": 9647.67,
+  "total_invoices_found": 2,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "90321000",
+        "invoice_date": "16/09/2026",
+        "invoice_value": 2204.16,
+        "currency": "EUR",
+        "consignor_name": "Thermo Fisher Scientific India Pvt. 90321000",
+        "consignee_name": "Thermo Fisher Scientific India Pvt. Ltd.",
+        "po_number": null,
+        "hs_code": "90321000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 14.2,
+        "packages_count": null,
+        "country_of_origin": "HU"
+      }
+    },
+    {
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "90279000",
+        "invoice_date": "16/09/2026",
+        "invoice_value": 5.59,
+        "currency": "EUR",
+        "consignor_name": "Thermo Fisher Scientific India 90279000",
+        "consignee_name": "Thermo Fisher Scientific India Pvt. Ltd.",
+        "po_number": "812460148",
+        "hs_code": "90279000",
+        "container_number": null,
+        "gross_weight": 104.0,
+        "net_weight": 0.002,
+        "packages_count": 1,
+        "country_of_origin": "CH"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "file_name": "inv (6).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "24.11.2026",
+  "invoice_value": 95.44,
+  "purchase_order_number": "266243215/10",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 0.05,
+  "net_weight": 0.05,
+  "incoterms": "FCA",
+  "country_of_origin": "BG",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "8461285200",
+    "85234910"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "FS-SMSBP165-01",
+      "item_description": "ORDERINFORMATION",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 95.44,
+      "item_disc": null,
+      "item_value": 95.44
+    }
+  ],
+  "doc_type": "scanned"
+}

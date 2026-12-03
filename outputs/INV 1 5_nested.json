@@ -1,0 +1,47 @@
+[
+  {
+    "invoice no": "10462710764",
+    "invoice date": "15-Jan-2025",
+    "invoice value": 29453.12,
+    "consignee": "QUALCOMM INDIA PRIVATE LIMITED",
+    "consignee address": "01 to 17, IT-ITES SEZ, KRC TOWER, COMMERZONE SEZ in M/s. Sustain PROPERTIES PVT . LTD, 16/A/1/P and 16/A/2/P,Sy No. 83/1, Knowledge City, RAIDURG , Serilingampally, MANDAL , RANGA REDDY, Hyderabad INDIA 500081",
+    "consignor": "QUALCOMM TECHNOLOGIES , Inc",
+    "consignor address": "5525 Morehouse Dr, San Diego California United States of America 92121-1710",
+    "country of origin": "US",
+    "hs/tariff no": "9030908940",
+    "currency": "USD",
+    "incoterms": "DAP",
+    "line items": [
+      {
+        "item code": null,
+        "item description": "Commerzone SEZ in M/s. Sustain Properties Pvt. Ltd.",
+        "quantity": 16.0,
+        "UOM": "NOS",
+        "unit price": 1.0,
+        "item value": 16.0,
+        "hs/tariff no": "9030908940",
+        "country of origin": "US"
+      },
+      {
+        "item code": null,
+        "item description": "Commerzone SEZ in M/s. Sustain Properties Pvt. Ltd.",
+        "quantity": 16.0,
+        "UOM": "NOS",
+        "unit price": 1.0,
+        "item value": 16.0,
+        "hs/tariff no": "9030908940",
+        "country of origin": "US"
+      },
+      {
+        "item code": null,
+        "item description": "Commerzone",
+        "quantity": 16.0,
+        "UOM": "NOS",
+        "unit price": 1.0,
+        "item value": 16.0,
+        "hs/tariff no": "9030908940",
+        "country of origin": "US"
+      }
+    ]
+  }
+]

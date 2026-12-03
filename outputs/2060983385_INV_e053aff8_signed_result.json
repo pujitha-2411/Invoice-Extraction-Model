@@ -1,0 +1,62 @@
+{
+  "file_name": "2060983385_INV_e053aff8_signed.pdf",
+  "processing_time_ms": 9296.71,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "25/11/2026",
+        "invoice_value": 1603.19,
+        "currency": "USD",
+        "consignor_name": "PHILIPS INDIA LIMITED",
+        "consignee_name": "PHILIPS INDIA LIMITED",
+        "po_number": "4523138304",
+        "hs_code": "85015119",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": 1,
+        "country_of_origin": null,
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "500043689",
+            "material_no": null,
+            "description": "500043689 37x30x23 6.60",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 6.6,
+            "hs_code": "500043689",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1 PKGS TOT",
+            "material_no": null,
+            "description": "1 PKGS TOT. (M3)/ GROSS: 0.026 / 6.60",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 6.6,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30.33",
+            "material_no": null,
+            "description": "30.33",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 30.33,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

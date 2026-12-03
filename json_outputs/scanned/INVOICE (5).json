@@ -1,0 +1,42 @@
+{
+  "file_name": "INVOICE (5).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "8/19/2026",
+  "invoice_value": 4063.5,
+  "purchase_order_number": "4501420714",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "406350"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 812.7,
+      "item_disc": null,
+      "item_value": 4063.5
+    }
+  ],
+  "doc_type": "scanned"
+}

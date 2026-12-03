@@ -1,0 +1,54 @@
+{
+  "file_name": "INVOICE_f053af08_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr",
+    "page_4": "rapidocr",
+    "page_5": "rapidocr"
+  },
+  "invoice_number": "0000173445",
+  "invoice_date": "Date:6/4/2026",
+  "invoice_value": 958.44,
+  "purchase_order_number": "0000057199",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 7,
+  "gross_weight": 3.8,
+  "net_weight": 3.8,
+  "incoterms": null,
+  "country_of_origin": "Ship",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "RIGHT IBC EACH Back Order",
+      "hs_code": null,
+      "quantity": 0.0,
+      "UOM": "PCS",
+      "unit_price": 7958.44,
+      "item_disc": null,
+      "item_value": 0.0
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 0.57,
+      "UOM": "PCS",
+      "unit_price": 53.34,
+      "item_disc": null,
+      "item_value": 30.48
+    }
+  ]
+}

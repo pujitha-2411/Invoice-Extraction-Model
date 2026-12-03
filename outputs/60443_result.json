@@ -1,0 +1,148 @@
+{
+  "file_name": "60443.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60443.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": "of",
+        "invoice_date": "31-Dec-22",
+        "invoice_value": 588.0,
+        "purchase_order_number": null,
+        "currency": null,
+        "consignor_name": "Micron Depreciation",
+        "consignor_address": null,
+        "consignee_name": "Goods 3000016 1101.14 40151900",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": "NA",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "3000002",
+          "3000016",
+          "3000017",
+          "101780",
+          "110114",
+          "455625",
+          "636964",
+          "110413",
+          "507000",
+          "117482",
+          "182162",
+          "121594"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "3000002 Qty debonded ESD HAND GLOVES HYDERABAD Value Value 61169990",
+            "hs_code": "3000002",
+            "quantity": 0.0,
+            "UOM": "PCS",
+            "unit_price": 65.55,
+            "item_disc": null,
+            "item_value": 0.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "3000016 3000016 CUT FAB RESISTANT TAPE GLOVES HYDERABAD HYDERABAD 40151900 39199090",
+            "hs_code": "3000016",
+            "quantity": 0.0,
+            "UOM": "PCS",
+            "unit_price": 1101.14,
+            "item_disc": null,
+            "item_value": 0.0
+          },
+          {
+            "item_no": "3",
+            "item_code": null,
+            "item_description": "3000017 3000017 500 500 SCREWS KAPTION TAPE NUTS MATERIAL HYDERABAD HYDERABAD 30375 3564 73181110 39199010",
+            "hs_code": "3000017",
+            "quantity": null,
+            "UOM": "PCS",
+            "unit_price": 0.0,
+            "item_disc": null,
+            "item_value": 0.0
+          },
+          {
+            "item_no": "4",
+            "item_code": null,
+            "item_description": "3000017 3000017 DOUBLE TRANSPARENT SIDE TAPE DOUBLE SIDE TAPE HYDERABAD HYDERABAD 972 972 39199090 39199090 972",
+            "hs_code": "3000017",
+            "quantity": null,
+            "UOM": "PCS",
+            "unit_price": 0.0,
+            "item_disc": null,
+            "item_value": 0.0
+          },
+          {
+            "item_no": "5",
+            "item_code": null,
+            "item_description": "3000017 3000017 BREAKAWAY SCREW DRIVER UTILITY KNIFE HYDERABAD HYDERABAD 50700 972 972 82074090 82054000 972",
+            "hs_code": "3000017",
+            "quantity": null,
+            "UOM": "PCS",
+            "unit_price": 0.0,
+            "item_disc": null,
+            "item_value": 0.0
+          },
+          {
+            "item_no": "6",
+            "item_code": null,
+            "item_description": "3000017 SANDALWOOD KNIFE FOR BGA REWORK HYDERABAD 5880 82089090",
+            "hs_code": "3000017",
+            "quantity": null,
+            "UOM": "PCS",
+            "unit_price": 0.0,
+            "item_disc": null,
+            "item_value": 588.0
+          },
+          {
+            "item_no": "7",
+            "item_code": null,
+            "item_description": "3000017 3000017 DURACELL DURACELL AAA HYDERABAD HYDERABAD 897 897 304 85068090 85068090 897 304",
+            "hs_code": "3000017",
+            "quantity": null,
+            "UOM": "PCS",
+            "unit_price": 0.0,
+            "item_disc": null,
+            "item_value": 0.0
+          },
+          {
+            "item_no": "8",
+            "item_code": null,
+            "item_description": "3000017 3000017 KAPTION KAPTION TAPE TAPE HYDERABAD HYDERABAD 2592 1248 39199090 39199090",
+            "hs_code": "3000017",
+            "quantity": null,
+            "UOM": "PCS",
+            "unit_price": 0.0,
+            "item_disc": null,
+            "item_value": 0.0
+          },
+          {
+            "item_no": "9",
+            "item_code": null,
+            "item_description": "557 557 101780",
+            "hs_code": "101780",
+            "quantity": 0.0,
+            "UOM": "PCS",
+            "unit_price": 101780.19,
+            "item_disc": null,
+            "item_value": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

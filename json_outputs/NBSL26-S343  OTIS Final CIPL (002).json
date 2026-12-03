@@ -1,0 +1,28 @@
+{
+  "file_name": "NBSL26-S343  OTIS Final CIPL (002).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "NBSL26-S343",
+  "invoice_date": "20-Sep-26",
+  "invoice_value": 1.0,
+  "purchase_order_number": null,
+  "currency": "CNY",
+  "consignor_name": "SOLD LTD",
+  "consignor_address": null,
+  "consignee_name": "Company TENSION Company",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": 294.0,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

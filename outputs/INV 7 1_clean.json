@@ -1,0 +1,17 @@
+[
+  {
+    "pages": [
+      1,
+      2
+    ],
+    "source": "pymupdf",
+    "status": "VALIDATION_ERROR",
+    "validation_errors": "3 validation errors for CommercialInvoiceSchema\ninvoice_value\n  Field required [type=missing, input_value={'invoice_date': '10-Mar-...umber': '322117197/001'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nconsignor_name\n  Field required [type=missing, input_value={'invoice_date': '10-Mar-...umber': '322117197/001'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nconsignee_name\n  Field required [type=missing, input_value={'invoice_date': '10-Mar-...umber': '322117197/001'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+    "raw_merged_fields": {
+      "invoice_date": "10-Mar-2024",
+      "currency": "INR",
+      "hs_code": "84714900",
+      "invoice_number": "322117197/001"
+    }
+  }
+]

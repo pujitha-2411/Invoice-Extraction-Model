@@ -1,0 +1,28 @@
+{
+  "file_name": "INV 9 1.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "0000154480",
+  "invoice_date": "01/06/2025",
+  "invoice_value": 994.45,
+  "purchase_order_number": "074377",
+  "currency": null,
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

@@ -1,0 +1,63 @@
+{
+  "file_name": "INV_385389979340_f053afbf_gray_signed.pdf",
+  "processing_time_ms": 16584.8,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 12798.0,
+        "currency": "USD",
+        "consignor_name": "Shenyang Torch-BigTide Digital Technology Co., Ltd",
+        "consignee_name": "PHILIPS INDIA LIMITED",
+        "po_number": "4501357946",
+        "hs_code": "4501357946",
+        "container_number": null,
+        "gross_weight": 21.0,
+        "net_weight": 21.0,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "FOB",
+        "line_items": [
+          {
+            "item_no": "4501357946",
+            "material_no": null,
+            "description": "4501357946 4512-134-15083 AP800134 3 3548.00 $10,644.00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 10644.0,
+            "hs_code": "4501357946",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4501357946",
+            "material_no": null,
+            "description": "4501357946 CSll Keyboard with base 4512-134-15052 B900573 3 96.00 $288.00",
+            "quantity": null,
+            "unit_price": 96.0,
+            "amount": 288.0,
+            "hs_code": "4501357946",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4501357946",
+            "material_no": null,
+            "description": "4501357946 CSlll Controller PCB for Control Grip 451213415093 B900574 3 622.00 $1,866.00",
+            "quantity": null,
+            "unit_price": 622.0,
+            "amount": 1866.0,
+            "hs_code": "4501357946",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

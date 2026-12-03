@@ -1,0 +1,53 @@
+{
+  "file_name": "22C0870260_4030526863_Commercial Invoice.pdf",
+  "processing_time_ms": 15640.24,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "94930962",
+        "invoice_date": "11/19/26",
+        "invoice_value": 6807.52,
+        "currency": "USD",
+        "consignor_name": "Philips India Limited",
+        "consignee_name": "ATL International,LLC",
+        "po_number": "Net 30 Days",
+        "hs_code": "3751512200",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "US",
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "Account#:3",
+            "material_no": null,
+            "description": "Account#:3751512200 Terms: $6,807.52",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 6807.52,
+            "hs_code": "3751512200",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9018.19.95",
+            "material_no": null,
+            "description": "9018.19.9560 1 US EAR996,807.52",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 807.52,
+            "hs_code": null,
+            "country_of_origin": "US"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "file_name": "INV&PL.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf",
+    "page_7": "pymupdf",
+    "page_8": "pymupdf",
+    "page_9": "pymupdf",
+    "page_10": "pymupdf"
+  },
+  "invoice_number": "4501609778",
+  "invoice_date": "19-Sep-2026",
+  "invoice_value": 137.7,
+  "purchase_order_number": "4501609778",
+  "currency": "EUR",
+  "consignor_name": "DIONEX CHINA LIMITED , DIONEX CHINA LIMITED",
+  "consignor_address": null,
+  "consignee_name": "DIONEX THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Dussa THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Dussa",
+  "consignee_address": null,
+  "number_of_packages": 3,
+  "gross_weight": 334.0,
+  "net_weight": 362.0,
+  "incoterms": null,
+  "country_of_origin": "DE CN HU DE CN DE CN",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501609778"
+  ],
+  "cbm": 3.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "4501609778 VANQUISH CORE HPLC System with and 90272000",
+      "hs_code": "4501609778",
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 27976.5,
+      "item_disc": null,
+      "item_value": 83929.51
+    }
+  ]
+}

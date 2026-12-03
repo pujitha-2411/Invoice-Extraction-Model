@@ -1,0 +1,138 @@
+{
+  "file_name": "60216.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60216.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 25.0,
+        "purchase_order_number": null,
+        "currency": null,
+        "consignor_name": null,
+        "consignor_address": null,
+        "consignee_name": null,
+        "consignee_address": null,
+        "number_of_packages": 2.0,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": "US",
+        "eccn": "EAR99",
+        "container_number": "SEMICONDUCTOR",
+        "hs_code": [
+          "6100408856"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 Laptop power adapters 65W Type lenovo Ideapad Gaming Each",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 40.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "002 Laptop Power adapter DELL OptiPlex 3280 AIO for130W round Each",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 25.0,
+            "item_disc": null,
+            "item_value": 50.0
+          },
+          {
+            "item_no": "3",
+            "item_code": "941065W",
+            "item_description": "003 Laptop power adapter for DELL Latitude 941065W Each",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 20.0
+          },
+          {
+            "item_no": "4",
+            "item_code": null,
+            "item_description": "004 Laptop power adapter for DELL XPS 9500130w Each",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 20.0
+          },
+          {
+            "item_no": "5",
+            "item_code": null,
+            "item_description": "005 Laptop power adapter for ProBook 430 G845W round Each",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 20.0
+          },
+          {
+            "item_no": "6",
+            "item_code": null,
+            "item_description": "006 aw100Type _65W laptop power adapter for Spectre x360 Convertible Each",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 20.0
+          },
+          {
+            "item_no": "7",
+            "item_code": null,
+            "item_description": "007 Spectre x360 Convertible Each",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 20.0
+          },
+          {
+            "item_no": "8",
+            "item_code": null,
+            "item_description": "008 Mitchell Flashing tool Each",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 80.0,
+            "item_disc": null,
+            "item_value": 80.0
+          },
+          {
+            "item_no": "9",
+            "item_code": null,
+            "item_description": "Carton 6100408856",
+            "hs_code": "6100408856",
+            "quantity": 0.45,
+            "UOM": "PCS",
+            "unit_price": 9.92,
+            "item_disc": null,
+            "item_value": 4.5
+          }
+        ]
+      }
+    }
+  ]
+}

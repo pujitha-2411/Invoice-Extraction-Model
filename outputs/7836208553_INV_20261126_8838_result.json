@@ -1,0 +1,52 @@
+{
+  "file_name": "7836208553_INV_20261126_8838.pdf",
+  "processing_time_ms": 10254.81,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "26/11/2026",
+        "invoice_value": null,
+        "currency": "USD",
+        "consignor_name": "PHILIPS INDIALIMITED Philips India Limited",
+        "consignee_name": "PHILIPS INDIALIMITED Philips India Limited",
+        "po_number": null,
+        "hs_code": "90181300",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": 1,
+        "country_of_origin": null,
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "100914364",
+            "material_no": null,
+            "description": "100914364 72x70x39 6.60",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 6.6,
+            "hs_code": "100914364",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "39.27",
+            "material_no": null,
+            "description": "39.27",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 39.27,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

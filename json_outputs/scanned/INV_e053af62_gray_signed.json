@@ -1,0 +1,57 @@
+{
+  "file_name": "INV_e053af62_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "0021774058",
+  "invoice_date": "02.08.2026",
+  "invoice_value": 87.36,
+  "purchase_order_number": "4423679259",
+  "currency": "EUR",
+  "consignor_name": "Honeywell Measurex (lreland) LIMITED Combustion",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.0,
+  "net_weight": 0.95,
+  "incoterms": null,
+  "country_of_origin": "Burner",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "84033020",
+    "35445302",
+    "84162080",
+    "90329000"
+  ],
+  "cbm": 182.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "0230 84033020",
+      "hs_code": "84033020",
+      "quantity": 0.49,
+      "UOM": "PCS",
+      "unit_price": 22.0,
+      "item_disc": null,
+      "item_value": 10.802
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "0231 35445302",
+      "hs_code": "35445302",
+      "quantity": 3.48,
+      "UOM": "PCS",
+      "unit_price": 22.0,
+      "item_disc": null,
+      "item_value": 76.56
+    }
+  ],
+  "doc_type": "scanned"
+}

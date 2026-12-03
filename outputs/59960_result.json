@@ -1,0 +1,49 @@
+{
+  "file_name": "59960.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "59960.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": "XZ23033181",
+        "invoice_date": "31-Mar-23",
+        "invoice_value": 6585.0,
+        "purchase_order_number": "3500997969",
+        "currency": null,
+        "consignor_name": null,
+        "consignor_address": null,
+        "consignee_name": "KONG AIR",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "658500"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "Phone Redmi K50",
+            "hs_code": null,
+            "quantity": 15.0,
+            "UOM": "PCS",
+            "unit_price": 439.0,
+            "item_disc": null,
+            "item_value": 6585.0
+          }
+        ]
+      }
+    }
+  ]
+}

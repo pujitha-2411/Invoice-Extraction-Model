@@ -1,0 +1,72 @@
+{
+  "file_name": "INV 7(1).PDF",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "INV 7(1).PDF",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 499.4,
+        "purchase_order_number": "Talleres",
+        "currency": null,
+        "consignor_name": null,
+        "consignor_address": null,
+        "consignee_name": null,
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": 42.16,
+        "incoterms": null,
+        "country_of_origin": "Spain",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "5030000189"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": "FAA24390N11",
+            "item_description": "FAA24390N11 COUPLING PAX",
+            "hs_code": null,
+            "quantity": 24.97,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 499.4
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": null,
+            "hs_code": null,
+            "quantity": 0.08,
+            "UOM": "PCS",
+            "unit_price": 499.4,
+            "item_disc": null,
+            "item_value": 42.16
+          },
+          {
+            "item_no": "3",
+            "item_code": null,
+            "item_description": "PALLET",
+            "hs_code": null,
+            "quantity": 0.67,
+            "UOM": "PCS",
+            "unit_price": 1.2,
+            "item_disc": null,
+            "item_value": 0.8
+          }
+        ]
+      }
+    }
+  ]
+}

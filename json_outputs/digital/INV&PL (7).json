@@ -1,0 +1,77 @@
+{
+  "file_name": "INV&PL (7).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "-",
+  "invoice_date": "20260911",
+  "invoice_value": 121486.32,
+  "purchase_order_number": "70771277",
+  "currency": "CNY",
+  "consignor_name": "Otis Science and Technology Development (Shanghai) Co., LTD",
+  "consignor_address": null,
+  "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+  "consignee_address": null,
+  "number_of_packages": 36,
+  "gross_weight": 810.6,
+  "net_weight": 691.2,
+  "incoterms": null,
+  "country_of_origin": "Currency",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "70771277",
+    "337462"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "KEA21310ABG6",
+      "item_description": "ULTRA DRIVE KEA21310ABG6 70771277",
+      "hs_code": "70771277",
+      "quantity": 26.0,
+      "UOM": "PCS",
+      "unit_price": 3374.62,
+      "item_disc": null,
+      "item_value": 87740.12
+    },
+    {
+      "item_no": "2",
+      "item_code": "KEA21310ABG6",
+      "item_description": "ULTRA DRIVE KEA21310ABG6 70771277",
+      "hs_code": "70771277",
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 3374.62,
+      "item_disc": null,
+      "item_value": 33746.2
+    },
+    {
+      "item_no": "3",
+      "item_code": "KEA21310ABG6",
+      "item_description": "ULTRA DRIVE KEA21310ABG6 70771277",
+      "hs_code": "70771277",
+      "quantity": 1.17,
+      "UOM": "PCS",
+      "unit_price": 499.2,
+      "item_disc": null,
+      "item_value": 582.6
+    },
+    {
+      "item_no": "4",
+      "item_code": "KEA21310ABG6",
+      "item_description": "ULTRA DRIVE KEA21310ABG6 70771277",
+      "hs_code": "70771277",
+      "quantity": 1.19,
+      "UOM": "PCS",
+      "unit_price": 192.0,
+      "item_disc": null,
+      "item_value": 228.0
+    }
+  ],
+  "doc_type": "digital"
+}

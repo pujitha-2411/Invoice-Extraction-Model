@@ -1,0 +1,174 @@
+{
+  "file_name": "INV & PL.pdf",
+  "processing_time_ms": 407.41,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501614666",
+        "invoice_date": "28/09/2026",
+        "invoice_value": 25527.7,
+        "currency": "EUR",
+        "consignor_name": "Commercial Invoice Dionex China Limited",
+        "consignee_name": "Thermo Fisher Scientific India Pvt. Ltd",
+        "po_number": "4501614666",
+        "hs_code": "84135090",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 148.412,
+        "packages_count": null,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "10",
+            "material_no": "VF-S02-A-03",
+            "description": "10 VF-S02-A-03 SYSTEM BASE VANQUISH DUO 1 EA 2,256.64 EUR 2,256.64 EUR",
+            "quantity": 1.0,
+            "unit_price": 2256.64,
+            "amount": 2256.64,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": "VF-P32-A-01",
+            "description": "20 VF-P32-A-01 Dual Pump F 1 EA 14,165.38 EUR 14,165.38 EUR",
+            "quantity": 1.0,
+            "unit_price": 14165.38,
+            "amount": 14165.38,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": "VF-A40-A-03",
+            "description": "30 VF-A40-A-03 DUAL SPLIT SAMPLER FT 1 EA 18,678.78 EUR 18,678.78 EUR",
+            "quantity": 1.0,
+            "unit_price": 18678.78,
+            "amount": 18678.78,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": "VF-D11-A-01",
+            "description": "40 VF-D11-A-01 Diode Array Detector FG 2 EA 12,763.85 EUR 25,527.70 EUR",
+            "quantity": 2.0,
+            "unit_price": 12763.85,
+            "amount": 25527.7,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "50",
+            "material_no": "VH-C10-A-03",
+            "description": "50 VH-C10-A-03 COLUMN COMPARTMENT H 2 EA 4,100.29 EUR 8,200.58 EUR",
+            "quantity": 2.0,
+            "unit_price": 4100.29,
+            "amount": 8200.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "60",
+            "material_no": "6732.0720",
+            "description": "60 6732.0720 ACTIVE PREHEATER TQ 0.10X610MM MP35N 2 EA 594.00 EUR 1,188.00 EUR",
+            "quantity": 2.0,
+            "unit_price": 594.0,
+            "amount": 1188.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "70",
+            "material_no": "6083.9260",
+            "description": "70 6083.9260 OVERPRESSURE RELIEF V., 60BAR, VH-D1 2 EA 610.48 EUR 1,220.96 EUR",
+            "quantity": 2.0,
+            "unit_price": 610.48,
+            "amount": 1220.96,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "80",
+            "material_no": "6732.0007",
+            "description": "80 6732.0007 CONVERSION KIT, VTCC VC/VH 2 EA 153.74 EUR 307.48 EUR",
+            "quantity": 2.0,
+            "unit_price": 153.74,
+            "amount": 307.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "90",
+            "material_no": "6036.2520",
+            "description": "90 6036.2520 VALVE 2-P 6-P 150 MPA BIO VH-C/VC-C 2 EA 1,499.25 EUR 2,998.50 EUR",
+            "quantity": 2.0,
+            "unit_price": 1499.25,
+            "amount": 2998.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "100",
+            "material_no": "6036.2530",
+            "description": "100 6036.2530 VALVE 6-P 7-P 150 MPA BIO VH-C/VC-C 2 EA 1,499.25 EUR 2,998.50 EUR",
+            "quantity": 2.0,
+            "unit_price": 1499.25,
+            "amount": 2998.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "110",
+            "material_no": "6000.1090",
+            "description": "110 6000.1090 POWER CORD INDIA-VERSION /SA SW, 1.8M 10 EA 0.03 EUR 0.30 EUR",
+            "quantity": 10.0,
+            "unit_price": 0.03,
+            "amount": 0.3,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "120",
+            "material_no": "6752.1045",
+            "description": "120 6752.1045 VIPER TQ MP35N 0.10X450 MM 3 EA 159.75 EUR 479.25 EUR",
+            "quantity": 3.0,
+            "unit_price": 159.75,
+            "amount": 479.25,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "130",
+            "material_no": "6083.2425",
+            "description": "130 6083.2425 WASTE LINE, VH-D1 2 EA 153.02 EUR 306.04 EUR",
+            "quantity": 2.0,
+            "unit_price": 153.02,
+            "amount": 306.04,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "140",
+            "material_no": "6083.0540",
+            "description": "140 6083.0540 FLOW CELL STD BIO, 13UL, VF/C-D1X 2 EA 758.66 EUR 1,517.32 EUR",
+            "quantity": 2.0,
+            "unit_price": 758.66,
+            "amount": 1517.32,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

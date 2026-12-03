@@ -1,0 +1,62 @@
+{
+  "file_name": "60140.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60140.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": "04/Apr/23",
+        "invoice_value": 576.1,
+        "purchase_order_number": "20230404",
+        "currency": null,
+        "consignor_name": "#",
+        "consignor_address": null,
+        "consignee_name": "BILL TO:",
+        "consignee_address": "M/s. Micron Technology Operations India Block B, Ground Floor, 1st to 8th &11th Phoenix Tech Zone Private Limited -SEZ",
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "8471504090",
+          "9031900090",
+          "144088"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "Build HSN 8471504090",
+            "hs_code": "8471504090",
+            "quantity": 7.0,
+            "UOM": "PCS",
+            "unit_price": 205.84,
+            "item_disc": null,
+            "item_value": 1440.88
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "3015A Coyote Debug Board HTS 9031900090",
+            "hs_code": "9031900090",
+            "quantity": 14.0,
+            "UOM": "PCS",
+            "unit_price": 41.15,
+            "item_disc": null,
+            "item_value": 576.1
+          }
+        ]
+      }
+    }
+  ]
+}

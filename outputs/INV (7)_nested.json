@@ -1,0 +1,252 @@
+[
+  {
+    "invoice no": "0000169845",
+    "invoice date": "2/26/2025",
+    "invoice value": 2024.55,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- PCBA, CH.",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 45.0,
+        "item value": 44.99,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169846",
+    "invoice date": "2/26/2025",
+    "invoice value": 1021.44,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- PCBA, TDC, CH5,12, 1.5T, LB",
+        "quantity": 28.0,
+        "UOM": "EA",
+        "unit price": 36.48,
+        "item value": 1021.44,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169847",
+    "invoice date": "8/29/2025",
+    "invoice value": 3091.2,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS-ROHS-PCBA",
+        "item description": "PHILIPS-ROHS-PCBA,SMT DECOUPLER,ORTHO FAC",
+        "quantity": 60.0,
+        "UOM": "EA",
+        "unit price": 51.52,
+        "item value": 3091.2,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169853",
+    "invoice date": "10/18/2024",
+    "invoice value": 10130.4,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- PCBA, FEED, PHC SHLDR, CH11",
+        "quantity": 48.0,
+        "UOM": "EA",
+        "unit price": 211.05,
+        "item value": 10130.4,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169854",
+    "invoice date": "10/18/2024",
+    "invoice value": 10244.64,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- PCBA, FEED, PHC SHLDR, CH9",
+        "quantity": 48.0,
+        "UOM": "EA",
+        "unit price": 213.43,
+        "item value": 10244.64,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169855",
+    "invoice date": "9/2/2025",
+    "invoice value": 13209.12,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- PCBA,FEED,1.5T PHC SHR, CH5",
+        "quantity": 144.0,
+        "UOM": "EA",
+        "unit price": 91.73,
+        "item value": 13209.12,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169865",
+    "invoice date": "10/22/2024",
+    "invoice value": 2968.65,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- PCBA, 3CH INTERFACE, JAGUAR",
+        "quantity": 15.0,
+        "UOM": "EA",
+        "unit price": 197.91,
+        "item value": 2968.65,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169867",
+    "invoice date": "9/3/2025",
+    "invoice value": 2189.46,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- POST ASSY, MEDIAL",
+        "quantity": 42.0,
+        "UOM": "EA",
+        "unit price": 52.13,
+        "item value": 2189.46,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169868",
+    "invoice date": "9/3/2025",
+    "invoice value": 6754.44,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- POST ASSY, LATERAL, LEFT",
+        "quantity": 43.0,
+        "UOM": "EA",
+        "unit price": 157.08,
+        "item value": 6754.44,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  },
+  {
+    "invoice no": "0000169870",
+    "invoice date": "1/29/2025",
+    "invoice value": 24853.82,
+    "consignee": "Philips GBS LLP, Pune",
+    "consignee address": "Plot B 78 and B 79, MIDC Chakan, Ph 2, VILLAGE Sawardari-Bhamboli, 410501",
+    "consignor": "Arc-Tronics Inc",
+    "consignor address": "1150 Pagni Dr, Elk Grove VILLAGE , IL, 60007",
+    "country of origin": "USA",
+    "hs/tariff no": "85340095",
+    "currency": "USD",
+    "incoterms": null,
+    "line items": [
+      {
+        "item code": "PHILIPS",
+        "item description": "PHILIPS -ROHS- PCBA, 1.5T 16CH SEC DCEB, T",
+        "quantity": 53.0,
+        "UOM": "EA",
+        "unit price": 468.94,
+        "item value": 24853.82,
+        "hs/tariff no": "85340095",
+        "country of origin": "USA"
+      }
+    ]
+  }
+]

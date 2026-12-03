@@ -1,0 +1,129 @@
+{
+  "file_name": "INV (13).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "70782195",
+  "invoice_date": "20260917",
+  "invoice_value": 137951.96,
+  "purchase_order_number": "70782195",
+  "currency": "CNY",
+  "consignor_name": "Otis Science and Technology Development (Shanghai) Co., LTD",
+  "consignor_address": null,
+  "consignee_name": "OTIS ELEVATOR COMPANY INDIA LTD",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "CHINA",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "70782195",
+    "70784866",
+    "297584",
+    "367193",
+    "734386",
+    "492308",
+    "516189",
+    "214584",
+    "858336",
+    "253686"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "HCA21305CD2",
+      "item_description": "ULTRA DRIVE HCA21305CD2 70782195",
+      "hs_code": "70782195",
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 2975.84,
+      "item_disc": null,
+      "item_value": 29758.4
+    },
+    {
+      "item_no": "2",
+      "item_code": "KCA21305ACJ1",
+      "item_description": "ULTRA DRIVE KCA21305ACJ1 70782195",
+      "hs_code": "70782195",
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 3671.93,
+      "item_disc": null,
+      "item_value": 7343.86
+    },
+    {
+      "item_no": "3",
+      "item_code": "KDA21310ABL1",
+      "item_description": "ULTRA DRIVE KDA21310ABL1 70782195",
+      "hs_code": "70782195",
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 4923.08,
+      "item_disc": null,
+      "item_value": 49230.8
+    },
+    {
+      "item_no": "4",
+      "item_code": "KDA21310ABL2",
+      "item_description": "ULTRA DRIVE KDA21310ABL2 70782195",
+      "hs_code": "70782195",
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 5161.89,
+      "item_disc": null,
+      "item_value": 51618.9
+    },
+    {
+      "item_no": "5",
+      "item_code": "KBA21310ABD1",
+      "item_description": "ULTRA DRIVE KBA21310ABD1 70784866",
+      "hs_code": "70784866",
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 2145.84,
+      "item_disc": null,
+      "item_value": 8583.36
+    },
+    {
+      "item_no": "6",
+      "item_code": "KBA21310ABF2",
+      "item_description": "ULTRA DRIVE KBA21310ABF2 70784866",
+      "hs_code": "70784866",
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 2536.86,
+      "item_disc": null,
+      "item_value": 10147.44
+    },
+    {
+      "item_no": "7",
+      "item_code": "KDA21310ABL2",
+      "item_description": "ULTRA DRIVE KDA21310ABL2 70784866",
+      "hs_code": "70784866",
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 5161.89,
+      "item_disc": null,
+      "item_value": 20647.56
+    },
+    {
+      "item_no": "8",
+      "item_code": "HCA21305CD2",
+      "item_description": "ULTRA DRIVE HCA21305CD2 70784866",
+      "hs_code": "70784866",
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 2975.84,
+      "item_disc": null,
+      "item_value": 29758.4
+    }
+  ],
+  "doc_type": "digital"
+}

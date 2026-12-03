@@ -1,0 +1,35 @@
+{
+  "file_name": "60211.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60211.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": "07.01.20",
+        "invoice_value": 1.0,
+        "purchase_order_number": null,
+        "currency": "INR",
+        "consignor_name": null,
+        "consignor_address": null,
+        "consignee_name": null,
+        "consignee_address": null,
+        "number_of_packages": 1,
+        "gross_weight": 25.0,
+        "net_weight": null,
+        "incoterms": "CIF",
+        "country_of_origin": "India",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": []
+      }
+    }
+  ]
+}

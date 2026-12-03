@@ -1,0 +1,42 @@
+{
+  "file_name": "INVOICE (5).pdf",
+  "processing_time_ms": 4912.62,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "8/19/2026",
+        "invoice_value": 4063.5,
+        "currency": "USD",
+        "consignor_name": null,
+        "consignee_name": null,
+        "po_number": "4501420714",
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "5",
+            "material_no": null,
+            "description": "5 ea 812.70 4,063.50",
+            "quantity": 5.0,
+            "unit_price": 812.7,
+            "amount": 4063.5,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "file_name": "61629 2.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61629 2.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": "30-May-23",
+        "invoice_value": 2.09,
+        "purchase_order_number": null,
+        "currency": "INR",
+        "consignor_name": "Micron item",
+        "consignor_address": null,
+        "consignee_name": "value",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "84715000",
+          "85176290",
+          "84733099",
+          "84733010",
+          "84733030",
+          "85235100",
+          "85423200",
+          "84717090",
+          "85235210"
+        ],
+        "cbm": 707.0,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "SERVER CASE 84715000 2921221007 6000584 762",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 7092216.0,
+            "item_disc": null,
+            "item_value": 7092216.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "DELL POWEREDGE SERVER R7525 84715000 2921221007 6000584 762",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 2016050.0,
+            "item_disc": null,
+            "item_value": 2016050.0
+          },
+          {
+            "item_no": "3",
+            "item_code": null,
+            "item_description": "SERVER CASE 84715000 1410713918 6001213 607",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 5947493.61,
+            "item_disc": null,
+            "item_value": 5947493.61
+          },
+          {
+            "item_no": "4",
+            "item_code": null,
+            "item_description": "DELL POWEREDGE SERVER R7525 84715000 1410751190 6001481 532",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 6623120.0,
+            "item_disc": null,
+            "item_value": 6623120.0
+          },
+          {
+            "item_no": "5",
+            "item_code": null,
+            "item_description": "SERVER CASE 84715000 2110654650 3001318 673",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 3824012.0,
+            "item_disc": null,
+            "item_value": 3824012.0
+          },
+          {
+            "item_no": "6",
+            "item_code": null,
+            "item_description": "DELL POWEREDGE SERVER R640 84715000 1410694828 6001044 651",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 4507176.0,
+            "item_disc": null,
+            "item_value": 4507176.0
+          },
+          {
+            "item_no": "7",
+            "item_code": null,
+            "item_description": "SERVER CASE 84715000 2920211247 6000213 806",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 3914000.0,
+            "item_disc": null,
+            "item_value": 3914000.0
+          },
+          {
+            "item_no": "8",
+            "item_code": "S5224F",
+            "item_description": "DELL SWITCH EMC S5224F beSFP28 85176290 2921221010 6000583 762",
+            "hs_code": "85176290",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 511732.0,
+            "item_disc": null,
+            "item_value": 511732.0
+          },
+          {
+            "item_no": "9",
+            "item_code": null,
+            "item_description": "SUPERMICRO AND HARDWARE SERVER 84715000 1514688 1000299 761",
+            "hs_code": "84715000",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 446079.68,
+            "item_disc": null,
+            "item_value": 446079.68
+          },
+          {
+            "item_no": "10",
+            "item_code": null,
+            "item_description": "MICRON RACK ASSEMBLY 42U RACK 84733099 6000244 813",
+            "hs_code": "84733099",
+            "quantity": 0.23,
+            "UOM": "PCS",
+            "unit_price": 447629.0,
+            "item_disc": null,
+            "item_value": 103299.0
+          },
+          {
+            "item_no": "11",
+            "item_code": "IHY2122005747",
+            "item_description": "HYNIX 84733010 IHY2122005747 6001328 567",
+            "hs_code": "84733010",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 1071712.0,
+            "item_disc": null,
+            "item_value": 1071712.0
+          },
+          {
+            "item_no": "12",
+            "item_code": "IHY2122005747",
+            "item_description": "SAMSUNG 84733030 IHY2122005747 6001328 567",
+            "hs_code": "84733030",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 1095680.0,
+            "item_disc": null,
+            "item_value": 1095680.0
+          },
+          {
+            "item_no": "13",
+            "item_code": "M510DC",
+            "item_description": "MICRON SATA M510DC SSDS 960GB 85235100 1543604 1000680 670",
+            "hs_code": "85235100",
+            "quantity": 0.34,
+            "UOM": "PCS",
+            "unit_price": 798062.34,
+            "item_disc": null,
+            "item_value": 271341.2
+          },
+          {
+            "item_no": "14",
+            "item_code": null,
+            "item_description": "NAND INTERGRATED Component CIRCUIT B58R 85423200 1002132 555",
+            "hs_code": "85423200",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 26108.99,
+            "item_disc": null,
+            "item_value": 26108.99
+          },
+          {
+            "item_no": "15",
+            "item_code": null,
+            "item_description": "DELL NETWORKING 84717090 1410740023 6001439 538",
+            "hs_code": "84717090",
+            "quantity": 0.9,
+            "UOM": "PCS",
+            "unit_price": 182000.0,
+            "item_disc": null,
+            "item_value": 163800.0
+          },
+          {
+            "item_no": "16",
+            "item_code": "F033-051721-121",
+            "item_description": "32GB MODULE DDR4 SDRAM 84733010 1000416 727",
+            "hs_code": "84733010",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 595273.12,
+            "item_disc": null,
+            "item_value": 595273.12
+          },
+          {
+            "item_no": "17",
+            "item_code": "F033-052721-187",
+            "item_description": "MODULE 8GB DDR4 MEMORY SDRAM 84733010 1000475 714",
+            "hs_code": "84733010",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 125104.51,
+            "item_disc": null,
+            "item_value": 125104.51
+          },
+          {
+            "item_no": "18",
+            "item_code": "F033-052821-048",
+            "item_description": "64GB MODULE DDR4 SDRAM 84733010 1000483 707",
+            "hs_code": "84733010",
+            "quantity": 0.97,
+            "UOM": "PCS",
+            "unit_price": 600435.26,
+            "item_disc": null,
+            "item_value": 581671.66
+          },
+          {
+            "item_no": "19",
+            "item_code": "F033-071521-134",
+            "item_description": "16GB MODULE DDR4 SDRAM 84733099 1000683 670",
+            "hs_code": "84733099",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 164474.65,
+            "item_disc": null,
+            "item_value": 164474.65
+          },
+          {
+            "item_no": "20",
+            "item_code": "F033-071521-134",
+            "item_description": "16GB MODULE DDR4 SDRAM 84733099 1000683 670",
+            "hs_code": "84733099",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 164474.65,
+            "item_disc": null,
+            "item_value": 164474.65
+          },
+          {
+            "item_no": "21",
+            "item_code": "F033-071521-134",
+            "item_description": "32GB MODULE DDR4 SDRAM 84733099 1000683 670",
+            "hs_code": "84733099",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 386212.31,
+            "item_disc": null,
+            "item_value": 386212.31
+          },
+          {
+            "item_no": "22",
+            "item_code": "F033-071621-186",
+            "item_description": "8GB DDR4 MODULE SDRAM 84733099 1000695 670",
+            "hs_code": "84733099",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 180844.55,
+            "item_disc": null,
+            "item_value": 180844.55
+          },
+          {
+            "item_no": "23",
+            "item_code": "F033-072121-169",
+            "item_description": "64GB MODULE DDR4 SDRAM 84733010 1000725 670",
+            "hs_code": "84733010",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 638996.64,
+            "item_disc": null,
+            "item_value": 638996.64
+          },
+          {
+            "item_no": "24",
+            "item_code": "MTA72SS16G72LZ-3G2B3",
+            "item_description": "MEMORY MODULE 84733010 1000901 638",
+            "hs_code": "84733010",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 2154314.89,
+            "item_disc": null,
+            "item_value": 2154314.89
+          },
+          {
+            "item_no": "25",
+            "item_code": "F033-082322-123",
+            "item_description": "8471 SDRAMMODULE 64GB DDR4 84733099 1001610 100 100 638",
+            "hs_code": "84733099",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 2398292.05,
+            "item_disc": null,
+            "item_value": 2398292.05
+          },
+          {
+            "item_no": "26",
+            "item_code": "F033-100721-098",
+            "item_description": "64GB MODULE DDR4 SDRAM 84733099 1001129 567",
+            "hs_code": "84733099",
+            "quantity": 0.5,
+            "UOM": "PCS",
+            "unit_price": 1529212.8,
+            "item_disc": null,
+            "item_value": 764606.4
+          },
+          {
+            "item_no": "27",
+            "item_code": "3358720NAND",
+            "item_description": "3358720NAND FLASH SSD 85235100 1002088 200",
+            "hs_code": "85235100",
+            "quantity": 0.2,
+            "UOM": "PCS",
+            "unit_price": 523977.11,
+            "item_disc": null,
+            "item_value": 104795.42
+          },
+          {
+            "item_no": "28",
+            "item_code": "IB2122001279",
+            "item_description": "AMD INSTINCT GRAPHIC MI100 CARD 84733099 IB2122001279 6000663 732",
+            "hs_code": "84733099",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 1934400.0,
+            "item_disc": null,
+            "item_value": 1934400.0
+          },
+          {
+            "item_no": "29",
+            "item_code": "F033-052821-150",
+            "item_description": "MODULE DDR4 SDRAM 84733010 1000482 707",
+            "hs_code": "84733010",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 156641.47,
+            "item_disc": null,
+            "item_value": 156641.47
+          },
+          {
+            "item_no": "30",
+            "item_code": "F175-100621-044",
+            "item_description": "32GB MODULE DDR4 SDRAM 84733099 1001131 567",
+            "hs_code": "84733099",
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 390980.33,
+            "item_disc": null,
+            "item_value": 390980.33
+          },
+          {
+            "item_no": "31",
+            "item_code": null,
+            "item_description": "SanDisk 32GB Pendrive 85235210 2919201183 6000648 1383",
+            "hs_code": "85235210",
+            "quantity": 0.03,
+            "UOM": "PCS",
+            "unit_price": 17200.0,
+            "item_disc": null,
+            "item_value": 430.0
+          },
+          {
+            "item_no": "32",
+            "item_code": null,
+            "item_description": "798 674",
+            "hs_code": null,
+            "quantity": 0.96,
+            "UOM": "PCS",
+            "unit_price": 50463905.96,
+            "item_disc": null,
+            "item_value": 48355333.13
+          }
+        ]
+      }
+    }
+  ]
+}

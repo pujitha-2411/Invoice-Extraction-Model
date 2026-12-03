@@ -1,0 +1,29 @@
+{
+  "file_name": "inv (2).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr (empty)"
+  },
+  "invoice_number": null,
+  "invoice_date": "04/09/26",
+  "invoice_value": null,
+  "purchase_order_number": null,
+  "currency": null,
+  "consignor_name": "S.A",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

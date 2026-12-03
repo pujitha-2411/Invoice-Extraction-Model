@@ -1,0 +1,64 @@
+{
+  "file_name": "INV_385389979340_f053afbf_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": null,
+  "invoice_value": 12798.0,
+  "purchase_order_number": "4501357946",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": "end List Shenyang",
+  "consignee_address": null,
+  "number_of_packages": 9,
+  "gross_weight": 1.0,
+  "net_weight": 1.0,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501357946"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "AP800134",
+      "item_description": "4501357946 Control Grip CSllI NICOL AP800134",
+      "hs_code": "4501357946",
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 3548.0,
+      "item_disc": null,
+      "item_value": 10644.0
+    },
+    {
+      "item_no": "2",
+      "item_code": "B900573",
+      "item_description": "4501357946 CSll Keyboard with base B900573",
+      "hs_code": "4501357946",
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 96.0,
+      "item_disc": null,
+      "item_value": 288.0
+    },
+    {
+      "item_no": "3",
+      "item_code": "B900574",
+      "item_description": "4501357946 CSlll Controller PCB for Control Grip 451213415093 B900574",
+      "hs_code": "4501357946",
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 622.0,
+      "item_disc": null,
+      "item_value": 1866.0
+    }
+  ]
+}

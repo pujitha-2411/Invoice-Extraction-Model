@@ -1,0 +1,63 @@
+{
+  "file_name": "22C0855654_4520165782_Commercial Invoice.pdf",
+  "processing_time_ms": 108.52,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501601488",
+        "invoice_date": "09/09/2026",
+        "invoice_value": 317899.23,
+        "currency": "EUR",
+        "consignor_name": "Thermo Fisher Scientific (Bremen) GmbH",
+        "consignee_name": "TOLL (INDIA) LOGISTICS PVT. LTD",
+        "po_number": "Bremen 28199",
+        "hs_code": "90278100",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "BRE725535",
+            "description": "1 BRE725535 Orbitrap Exploris 240 instrument 1 EA 287.970,00 EUR 287.970,00 EUR",
+            "quantity": 1.0,
+            "unit_price": 287970.0,
+            "amount": 287970.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "BRE725539",
+            "description": "2 BRE725539 BioPharmaOption for Orbitrap Exploris 1 EA 22.429,23 EUR 22.429,23 EUR",
+            "quantity": 1.0,
+            "unit_price": 22429.23,
+            "amount": 22429.23,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "BRE0003732",
+            "description": "3 BRE0003732 Accessory kit OE240/120/MX/EFox w/ OP 1 EA 7.500,00 EUR 7.500,00 EUR",
+            "quantity": 1.0,
+            "unit_price": 7500.0,
+            "amount": 7500.0,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

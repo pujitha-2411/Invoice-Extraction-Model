@@ -1,0 +1,42 @@
+{
+  "file_name": "INV (26).pdf",
+  "processing_time_ms": 10246.6,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": null,
+        "currency": "USD",
+        "consignor_name": "Bun Lan Industrial Co Ltd",
+        "consignee_name": "Honeywell Technology solutions Lab Pvt. Ltd",
+        "po_number": "A002331077",
+        "hs_code": "85429000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "China",
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "51404092-7",
+            "material_no": null,
+            "description": "51404092-700 85429000 30 EA $16.98 $509.40",
+            "quantity": 30.0,
+            "unit_price": 16.98,
+            "amount": 509.4,
+            "hs_code": "51404092",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

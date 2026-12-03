@@ -1,0 +1,44 @@
+{
+  "file_name": "SAMSUNG ELECTRONICS CO. LTD. (ONYANG).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "rapidocr",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "rapidocr"
+  },
+  "invoice_number": "9501010694",
+  "invoice_date": "2025-04-29",
+  "invoice_value": 1.0,
+  "purchase_order_number": "QAM8538",
+  "currency": "USD",
+  "consignor_name": "QUALCOMM INDIA PRIVATE LIMITED SOUTH CONSIGNEE QUALCOMM INDIA PRIVATE",
+  "consignor_address": null,
+  "consignee_name": "LTD , Knowledge City, Tel Sustain",
+  "consignee_address": null,
+  "number_of_packages": 5,
+  "gross_weight": 0.0,
+  "net_weight": 1.0,
+  "incoterms": "CIP",
+  "country_of_origin": "CONFIRMER",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": 1.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "KLUDG2RHVF-B0EP051",
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 13.67,
+      "item_disc": null,
+      "item_value": 68.35
+    }
+  ]
+}

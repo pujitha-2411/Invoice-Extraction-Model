@@ -1,0 +1,41 @@
+{
+  "file_name": "INV_385395014631_f053af61_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "2026-11-23",
+  "invoice_value": 210.1,
+  "purchase_order_number": "4150258624",
+  "currency": "USD",
+  "consignor_name": "TIME Interconnect LIMITED",
+  "consignor_address": null,
+  "consignee_name": "PHILIPS Ultrasound LLC",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "85444220"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "300017965061 CWFlex Cable 85444220",
+      "hs_code": "85444220",
+      "quantity": 5.0,
+      "UOM": "PCS",
+      "unit_price": 42.02,
+      "item_disc": null,
+      "item_value": 210.1
+    }
+  ]
+}

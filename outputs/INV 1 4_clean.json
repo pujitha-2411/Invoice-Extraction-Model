@@ -1,0 +1,17 @@
+[
+  {
+    "invoice_number": "Page 1 of",
+    "invoice_date": "15-Jan-2025",
+    "invoice_value": 29453.12,
+    "currency": "USD",
+    "consignor_name": "953685934 Carl India Private",
+    "consignee_name": "QUALCOMM India Private Limited",
+    "po_number": null,
+    "hs_code": null,
+    "container_number": "RITM4339962",
+    "gross_weight": null,
+    "net_weight": null,
+    "packages_count": null,
+    "country_of_origin": "QUANTITY 3 CoO QUANTITY"
+  }
+]

@@ -1,0 +1,458 @@
+{
+  "file_name": "INV 5 2.pdf",
+  "processing_time_ms": 575268.09,
+  "total_invoices_found": 19,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097019",
+        "invoice_date": "24.11.24",
+        "invoice_value": 9.032200071939011e+23,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421286254",
+        "hs_code": "90322000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 3.5,
+        "packages_count": null,
+        "country_of_origin": "SK"
+      }
+    },
+    {
+      "pages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097018",
+        "invoice_date": "25.11.24",
+        "invoice_value": 10.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421286249",
+        "hs_code": "84213985",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 90.0,
+        "packages_count": null,
+        "country_of_origin": "SK"
+      }
+    },
+    {
+      "pages": [
+        10,
+        11
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097017",
+        "invoice_date": "20.11.24",
+        "invoice_value": 20.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421271540",
+        "hs_code": "85366990",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 72.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        12,
+        13
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097013",
+        "invoice_date": "20.11.24",
+        "invoice_value": 4.673384818079749e+28,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421271537",
+        "hs_code": "84818079",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 1200.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097014",
+        "invoice_date": "24.11.24",
+        "invoice_value": 8.481409086050011e+23,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421286248",
+        "hs_code": "84814090",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 480.0,
+        "packages_count": null,
+        "country_of_origin": "SK"
+      }
+    },
+    {
+      "pages": [
+        17,
+        18
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097012",
+        "invoice_date": "11.11.24",
+        "invoice_value": 54821.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421232841",
+        "hs_code": "85011010",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 1.98,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097015",
+        "invoice_date": "01.12.24",
+        "invoice_value": 8.481808103151135e+18,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421312234",
+        "hs_code": "84818081",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 168.0,
+        "packages_count": null,
+        "country_of_origin": "CN"
+      }
+    },
+    {
+      "pages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097016",
+        "invoice_date": "25.11.24",
+        "invoice_value": 8800000984814090.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421290389",
+        "hs_code": "84814090",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 100.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        29,
+        30
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097028",
+        "invoice_date": "03.01.25",
+        "invoice_value": 84213985.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421424213",
+        "hs_code": "84213985",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 40.0,
+        "packages_count": null,
+        "country_of_origin": "SK"
+      }
+    },
+    {
+      "pages": [
+        31,
+        32
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097029",
+        "invoice_date": "05.11.24",
+        "invoice_value": 50.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421207094",
+        "hs_code": "85365080",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 32.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        33,
+        34
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097027",
+        "invoice_date": "05.11.24",
+        "invoice_value": 10.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421207099",
+        "hs_code": "90262080",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 1.4,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097020",
+        "invoice_date": "28.11.24",
+        "invoice_value": 9026204084213984.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421303839",
+        "hs_code": "90262040",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 53.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        50,
+        51
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097026",
+        "invoice_date": "25.10.24",
+        "invoice_value": 20.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421169058",
+        "hs_code": "90262080",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 70.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        52,
+        53
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097021",
+        "invoice_date": "21.10.24",
+        "invoice_value": 70.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421145836",
+        "hs_code": "83100000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 1.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        54,
+        55
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097022",
+        "invoice_date": "20.12.24",
+        "invoice_value": 74920951456.54,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421391487",
+        "hs_code": "96139000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 12.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        56,
+        57
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097025",
+        "invoice_date": "15.10.24",
+        "invoice_value": 90.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (lreland) Limited Eclipse Combustion Pv",
+        "po_number": "4421122624",
+        "hs_code": "90262080",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 20.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        58,
+        59
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "31097023",
+        "invoice_date": "31.12.24",
+        "invoice_value": 5878058780.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (Ireland) Limited Eclipse Combustion Pv",
+        "po_number": "4421417889",
+        "hs_code": "96139000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 116.0,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        60
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "DE350889470",
+        "invoice_date": "28.11.24",
+        "invoice_value": 4421303846.0,
+        "currency": "EUR",
+        "consignor_name": "Limited Eclipse Combustion Pvt. Ltd.",
+        "consignee_name": "Honeywell Measurex (Ireland) Limited Eclipse Combustion Pv",
+        "po_number": "4421303846",
+        "hs_code": "85365080",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        61
+      ],
+      "source": "pymupdf",
+      "status": "VALIDATION_ERROR",
+      "validation_errors": "3 validation errors for CommercialInvoiceSchema\ninvoice_value\n  Field required [type=missing, input_value={'invoice_number': '31097...e Combustion Pvt. Ltd.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ncurrency\n  Field required [type=missing, input_value={'invoice_number': '31097...e Combustion Pvt. Ltd.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nconsignee_name\n  Field required [type=missing, input_value={'invoice_number': '31097...e Combustion Pvt. Ltd.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+      "raw_merged_fields": {
+        "invoice_number": "31097024",
+        "invoice_date": "08.01.25",
+        "consignor_name": "Eclipse Combustion Pvt. Ltd."
+      }
+    }
+  ]
+}

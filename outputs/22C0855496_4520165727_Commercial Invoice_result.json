@@ -1,0 +1,103 @@
+{
+  "file_name": "22C0855496_4520165727_Commercial Invoice.pdf",
+  "processing_time_ms": 126.33,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501599425",
+        "invoice_date": "07/09/2026",
+        "invoice_value": 43720.88,
+        "currency": "EUR",
+        "consignor_name": "Thermo Fisher Scientific (Bremen) GmbH",
+        "consignee_name": "TOLL (INDIA) LOGISTICS PVT. LTD",
+        "po_number": "Bremen 28199",
+        "hs_code": "90273000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "BRE731413",
+            "description": "1 BRE731413 iCAP PRO XP Duo ICP-OES (made in EU) 1 EA 43.720,88 EUR 43.720,88 EUR",
+            "quantity": 1.0,
+            "unit_price": 43720.88,
+            "amount": 43720.88,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "BRE0066602",
+            "description": "2 BRE0066602 LabTech H150-1000N 230 V 50/60Hz 1 EA 3.469,50 EUR 3.469,50 EUR",
+            "quantity": 1.0,
+            "unit_price": 3469.5,
+            "amount": 3469.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "BRE0066858",
+            "description": "3 BRE0066858 LabTech 1kW 230V Chiller CountKit IN/ZA 1 EA 46,26 EUR 46,26 EUR",
+            "quantity": 1.0,
+            "unit_price": 46.26,
+            "amount": 46.26,
+            "hs_code": null,
+            "country_of_origin": "IN"
+          },
+          {
+            "item_no": "4",
+            "material_no": "BRE0020564",
+            "description": "4 BRE0020564 Qtegra ISDS for iCAP PRO 1 EA 2.090,13 EUR 2.090,13 EUR",
+            "quantity": 1.0,
+            "unit_price": 2090.13,
+            "amount": 2090.13,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5",
+            "material_no": "BRE0020416",
+            "description": "5 BRE0020416 iCAP PRO and Chiller CountKit IN/ZA 2 EA 92,87 EUR 185,74 EUR",
+            "quantity": 2.0,
+            "unit_price": 92.87,
+            "amount": 185.74,
+            "hs_code": null,
+            "country_of_origin": "IN"
+          },
+          {
+            "item_no": "6",
+            "material_no": "842313050711",
+            "description": "6 842313050711 Test Solutions for iCAP Series ICP-OES 1 EA 123,58 EUR 123,58 EUR",
+            "quantity": 1.0,
+            "unit_price": 123.58,
+            "amount": 123.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "7",
+            "material_no": "BRE0003260",
+            "description": "7 BRE0003260 CETAC Model ASX560 Autosampler 1 EA 5.948,39 EUR 5.948,39 EUR",
+            "quantity": 1.0,
+            "unit_price": 5948.39,
+            "amount": 5948.39,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "file_name": "INV (24).pdf",
+  "processing_time_ms": 19472.66,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "22.11.2026",
+        "invoice_value": 1889.0,
+        "currency": "EUR",
+        "consignor_name": "Elster-lnstrometIndiaPvt Ltd",
+        "consignee_name": "Elster-lnstrometIndiaPvt Ltd",
+        "po_number": "265395715",
+        "hs_code": "90289090",
+        "container_number": null,
+        "gross_weight": 1194.0,
+        "net_weight": 894.0,
+        "packages_count": null,
+        "country_of_origin": "Germany",
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "000070",
+            "material_no": null,
+            "description": "000070 73025763 2 EA 544,25 1.088,50 %0",
+            "quantity": 2.0,
+            "unit_price": 544.25,
+            "amount": 1088.5,
+            "hs_code": "73025763",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

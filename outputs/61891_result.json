@@ -1,0 +1,49 @@
+{
+  "file_name": "61891.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61891.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": "XZ23051908",
+        "invoice_date": "19-May-23",
+        "invoice_value": 8988.0,
+        "purchase_order_number": "3501007834",
+        "currency": null,
+        "consignor_name": null,
+        "consignor_address": null,
+        "consignee_name": "Hyderabad, India",
+        "consignee_address": "MOI_INDIA_AP@micron.com Micron Technology Operations",
+        "number_of_packages": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "898800"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "Phone Magic",
+            "hs_code": null,
+            "quantity": 12.0,
+            "UOM": "PCS",
+            "unit_price": 749.0,
+            "item_disc": null,
+            "item_value": 8988.0
+          }
+        ]
+      }
+    }
+  ]
+}

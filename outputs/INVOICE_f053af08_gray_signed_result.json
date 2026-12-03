@@ -1,0 +1,80 @@
+{
+  "file_name": "INVOICE_f053af08_gray_signed.pdf",
+  "processing_time_ms": 55402.67,
+  "total_invoices_found": 2,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "0000173445",
+        "invoice_date": "Order Date:6/4/2026",
+        "invoice_value": null,
+        "currency": "USD",
+        "consignor_name": null,
+        "consignee_name": null,
+        "po_number": "0000057199",
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": 128.0,
+        "net_weight": 128.0,
+        "packages_count": null,
+        "country_of_origin": "SHIP",
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "7, 958.44",
+            "material_no": null,
+            "description": "7, 958.44",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 958.44,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    },
+    {
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "0000173426",
+        "invoice_date": "Order Date:6/5/2026",
+        "invoice_value": 2257.36,
+        "currency": "USD",
+        "consignor_name": null,
+        "consignee_name": null,
+        "po_number": "0000057353",
+        "hs_code": "8534000095",
+        "container_number": null,
+        "gross_weight": 156.0,
+        "net_weight": 156.0,
+        "packages_count": null,
+        "country_of_origin": "SHIP",
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "2,257.36 U",
+            "material_no": null,
+            "description": "2,257.36 USD",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 2257.36,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "file_name": "inv pl_invpl2_merged.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr",
+    "page_4": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "20.07.2026",
+  "invoice_value": 183.0,
+  "purchase_order_number": "70746305",
+  "currency": null,
+  "consignor_name": "Science Protect.Perform",
+  "consignor_address": null,
+  "consignee_name": "LTD . khodiyar mata vadape Logi",
+  "consignee_address": null,
+  "number_of_packages": 4745,
+  "gross_weight": 0.0,
+  "net_weight": 0.0,
+  "incoterms": "FCA",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "1018759"
+  ],
+  "cbm": 85371000999.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "CH01-009566",
+      "item_description": "1018759 85371000999 100 pcs",
+      "hs_code": "1018759",
+      "quantity": 100.0,
+      "UOM": "PCS",
+      "unit_price": 47.45,
+      "item_disc": null,
+      "item_value": 4745.0
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": null,
+      "UOM": "PCS",
+      "unit_price": 0.0,
+      "item_disc": null,
+      "item_value": 0.0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "file_name": "007516861575_INV_STR_HPS_CST_20250519_195431_20250519_140831_81244.PDF",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr"
+  },
+  "invoice_number": "7516861575",
+  "invoice_date": "19-May-2025",
+  "invoice_value": 1.0,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": "City Packing Exporter Zhanye INDIA",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.051,
+  "net_weight": 1.0,
+  "incoterms": "FCA",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "7516861575",
+    "90308200",
+    "350000",
+    "85258900",
+    "449627",
+    "596042388"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [],
+  "doc_type": "scanned"
+}

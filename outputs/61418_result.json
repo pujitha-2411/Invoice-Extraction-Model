@@ -1,0 +1,38 @@
+{
+  "file_name": "61418.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61418.pdf",
+        "page_sources": {
+          "page_1": "rapidocr",
+          "page_2": "rapidocr",
+          "page_3": "rapidocr",
+          "page_4": "rapidocr"
+        },
+        "invoice_number": ":B1M-230505001/B1M-230508002/0",
+        "invoice_date": null,
+        "invoice_value": 12213.9,
+        "purchase_order_number": "NO.1,QUNYIRD.,JHUNAN,MIAOLICOUNTY350,TAIWAN",
+        "currency": "USD",
+        "consignor_name": null,
+        "consignor_address": null,
+        "consignee_name": "LTD",
+        "consignee_address": null,
+        "number_of_packages": 118,
+        "gross_weight": 15.0,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": []
+      }
+    }
+  ]
+}

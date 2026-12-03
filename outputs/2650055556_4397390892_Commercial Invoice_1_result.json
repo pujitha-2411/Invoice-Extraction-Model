@@ -1,0 +1,62 @@
+{
+  "file_name": "2650055556_4397390892_Commercial Invoice_1.pdf",
+  "processing_time_ms": 11799.3,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "23/11/2026",
+        "invoice_value": 425.75,
+        "currency": "USD",
+        "consignor_name": "Philips India Limited",
+        "consignee_name": "Philips India Limited",
+        "po_number": null,
+        "hs_code": "8544422900",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": 10,
+        "country_of_origin": null,
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "CARTON",
+            "description": "1 CARTON 4397390892 30×25×14 1.00 Item0010/",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1.0,
+            "hs_code": "4397390892",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "PKGSTOT",
+            "description": "1 PKGSTOT.(M3)/GROSS: 0.027000 /1.00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "425.75",
+            "material_no": null,
+            "description": "425.75",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 425.75,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

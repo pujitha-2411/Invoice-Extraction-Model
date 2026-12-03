@@ -1,0 +1,105 @@
+{
+  "file_name": "INV (6).pdf",
+  "processing_time_ms": 369.11,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501608308",
+        "invoice_date": "23-Sep-2026",
+        "invoice_value": 37230.6,
+        "currency": "EUR",
+        "consignor_name": "Dionex China Limited",
+        "consignee_name": "Dionex China Limited",
+        "po_number": null,
+        "hs_code": "84798990",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 90.929,
+        "packages_count": null,
+        "country_of_origin": "CN",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "10",
+            "material_no": "B51004329",
+            "description": "10 B51004329 PROD, 240V, ASE350, 66ML BUNDLE,CH 1 EA 37,168.12 EUR 37,168.12 EUR",
+            "quantity": 1.0,
+            "unit_price": 37168.12,
+            "amount": 37168.12,
+            "hs_code": "51004329",
+            "country_of_origin": "CH"
+          },
+          {
+            "item_no": "20",
+            "material_no": "049457",
+            "description": "20 049457 PROD, O-RING, TEFLON, ASE, 50EA 2 EA 31.24 EUR 62.48 EUR",
+            "quantity": 50.0,
+            "unit_price": 31.24,
+            "amount": 62.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "049458",
+            "description": "10 049458 FLTR,D28,19.8MM DIA,PKG/100 1 EA 14.57 EUR 14.57 EUR",
+            "quantity": 1.0,
+            "unit_price": 14.57,
+            "amount": 14.57,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": "068260",
+            "description": "20 068260 PROD, FRITS, ZR, ASE, 10EA 1 EA 402.22 EUR 402.22 EUR",
+            "quantity": 10.0,
+            "unit_price": 402.22,
+            "amount": 402.22,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": "068099",
+            "description": "30 068099 PROD, CELL, 33 ML, SST, ASE, 6EA 2 EA 2,082.09 EUR 4,164.18 EUR",
+            "quantity": 6.0,
+            "unit_price": 2082.09,
+            "amount": 4164.18,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": "068102",
+            "description": "40 068102 PROD, CELL, 66 ML, ZR, ASE, 1EA 2 EA 938.18 EUR 1,876.36 EUR",
+            "quantity": 1.0,
+            "unit_price": 938.18,
+            "amount": 1876.36,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "6,457.33",
+            "material_no": null,
+            "description": "6,457.33",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 6457.33,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

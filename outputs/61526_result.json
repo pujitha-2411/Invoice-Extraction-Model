@@ -1,0 +1,47 @@
+{
+  "file_name": "61526.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61526.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 500.0,
+        "purchase_order_number": null,
+        "currency": "USD",
+        "consignor_name": "LLP Floor MICRON",
+        "consignor_address": null,
+        "consignee_name": "Phoenix Tech Zone PVT LTD – Ship MANDAL",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 1.0,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": "4A994",
+        "container_number": null,
+        "hs_code": [],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 Samsung 496b LP5x components",
+            "hs_code": null,
+            "quantity": 5.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 500.0
+          }
+        ]
+      }
+    }
+  ]
+}

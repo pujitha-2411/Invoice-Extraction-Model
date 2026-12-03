@@ -1,0 +1,51 @@
+{
+  "file_name": "INV & PL 10.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "INV & PL 10.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf"
+        },
+        "invoice_number": "TEC20250018",
+        "invoice_date": "20250107",
+        "invoice_value": 4.0,
+        "purchase_order_number": "30",
+        "currency": "USD",
+        "consignor_name": "Shanghai Tec Co., Shanghai Tec Co",
+        "consignor_address": null,
+        "consignee_name": "PACKING",
+        "consignee_address": null,
+        "number_of_packages": 13,
+        "gross_weight": 60.0,
+        "net_weight": 54.0,
+        "incoterms": "FCA",
+        "country_of_origin": "CN",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "8543709990",
+          "229407"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "SKU1A",
+            "hs_code": null,
+            "quantity": 13.0,
+            "UOM": "PCS",
+            "unit_price": 2294.07,
+            "item_disc": null,
+            "item_value": 29822.91
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file_name": "inv (1).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": "ORIGINAL",
+  "invoice_date": "·2026-11-26",
+  "invoice_value": 2964.15,
+  "purchase_order_number": "4422359207",
+  "currency": "USD",
+  "consignor_name": "Destination",
+  "consignor_address": null,
+  "consignee_name": "Yin Road, Jiangning",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": "China",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "165970",
+    "296415"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "3330833111",
+  "line_items": [],
+  "doc_type": "scanned"
+}

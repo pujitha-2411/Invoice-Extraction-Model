@@ -1,0 +1,28 @@
+{
+  "file_name": "6999997981_INV_20261123_4360_(1)_f053afb8_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "20-NOV-2026",
+  "invoice_value": 1.0,
+  "purchase_order_number": "4523125969",
+  "currency": null,
+  "consignor_name": "PHILIPS ELECTRONICS (S) PTE LTD",
+  "consignor_address": null,
+  "consignee_name": "WEBSITE:WWW.PHILIPS.COM.SG",
+  "consignee_address": "622LORONG 1.TOAPAYOH SINGAPORE319763",
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "6999997981",
+  "line_items": [],
+  "doc_type": "scanned"
+}

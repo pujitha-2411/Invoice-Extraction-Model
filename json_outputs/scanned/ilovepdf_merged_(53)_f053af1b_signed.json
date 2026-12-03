@@ -1,0 +1,43 @@
+{
+  "file_name": "ilovepdf_merged_(53)_f053af1b_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "8461269894",
+  "invoice_date": "19.11.2026",
+  "invoice_value": 492.18,
+  "purchase_order_number": "4423916284",
+  "currency": "EUR",
+  "consignor_name": "Honeywell Measurex(lreland) LIMITED",
+  "consignor_address": null,
+  "consignee_name": "Camford",
+  "consignee_address": null,
+  "number_of_packages": 1,
+  "gross_weight": 51.0,
+  "net_weight": 49.0,
+  "incoterms": "CPT",
+  "country_of_origin": "SK",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "90282000"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "1933116511",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "LUPPD4800",
+      "item_description": "000020 LUPPD4800 HH080FEF200KBXXM0125KXX",
+      "hs_code": null,
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 164.06,
+      "item_disc": null,
+      "item_value": 492.18
+    }
+  ],
+  "doc_type": "scanned"
+}

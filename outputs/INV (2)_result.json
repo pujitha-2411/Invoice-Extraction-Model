@@ -1,0 +1,33 @@
+{
+  "file_name": "INV (2).pdf",
+  "processing_time_ms": 435.28,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "95574897",
+        "invoice_date": "02.09.2025",
+        "invoice_value": null,
+        "currency": "EUR",
+        "consignor_name": "PHILIPS INDIA LTD",
+        "consignee_name": "PHILIPS INDIA LTD",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 0.0,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "EXW"
+      }
+    }
+  ]
+}

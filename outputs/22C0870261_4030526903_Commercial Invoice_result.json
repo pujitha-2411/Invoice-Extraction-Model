@@ -1,0 +1,53 @@
+{
+  "file_name": "22C0870261_4030526903_Commercial Invoice.pdf",
+  "processing_time_ms": 16108.02,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "94931116",
+        "invoice_date": "11/20/26",
+        "invoice_value": 5101.4,
+        "currency": "USD",
+        "consignor_name": "Philips Ultrasound LLC",
+        "consignee_name": "ATLInternational,LLC",
+        "po_number": "Net 30 Days",
+        "hs_code": "3751512200",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "CN",
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "Account#:3",
+            "material_no": null,
+            "description": "Account#:3751512200 Invoice amount: $5,101.40",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 5101.4,
+            "hs_code": "3751512200",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9018.19.95",
+            "material_no": null,
+            "description": "9018.19.9560 1 CN EAR993,642.38",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 642.38,
+            "hs_code": null,
+            "country_of_origin": "CN"
+          }
+        ]
+      }
+    }
+  ]
+}

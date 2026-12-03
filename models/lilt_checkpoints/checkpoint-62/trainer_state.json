@@ -1,0 +1,72 @@
+{
+  "best_global_step": 62,
+  "best_metric": 49.19,
+  "best_model_checkpoint": "models/lilt_checkpoints\\checkpoint-62",
+  "epoch": 2.0,
+  "eval_steps": 500,
+  "global_step": 62,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 1.0,
+      "grad_norm": 22.978580474853516,
+      "learning_rate": 3.981044169275006e-05,
+      "loss": 2.4406,
+      "step": 31
+    },
+    {
+      "epoch": 1.0,
+      "eval_entity_accuracy_pct": 20.27,
+      "eval_f1_pct": 39.17,
+      "eval_loss": 1.6050045490264893,
+      "eval_precision_pct": 93.41,
+      "eval_recall_pct": 24.78,
+      "eval_runtime": 21.0994,
+      "eval_samples_per_second": 0.901,
+      "eval_steps_per_second": 0.237,
+      "step": 31
+    },
+    {
+      "epoch": 2.0,
+      "grad_norm": 25.033607482910156,
+      "learning_rate": 3.68924624344493e-05,
+      "loss": 1.302,
+      "step": 62
+    },
+    {
+      "epoch": 2.0,
+      "eval_entity_accuracy_pct": 56.04,
+      "eval_f1_pct": 49.19,
+      "eval_loss": 0.8140674233436584,
+      "eval_precision_pct": 45.84,
+      "eval_recall_pct": 53.06,
+      "eval_runtime": 28.527,
+      "eval_samples_per_second": 0.666,
+      "eval_steps_per_second": 0.175,
+      "step": 62
+    }
+  ],
+  "logging_steps": 500,
+  "max_steps": 248,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 8,
+  "save_steps": 500,
+  "stateful_callbacks": {
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": false
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 67887860305920.0,
+  "train_batch_size": 4,
+  "trial_name": null,
+  "trial_params": null
+}

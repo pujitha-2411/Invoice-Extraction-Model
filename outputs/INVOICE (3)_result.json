@@ -1,0 +1,42 @@
+{
+  "file_name": "INVOICE (3).pdf",
+  "processing_time_ms": 10303.44,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "26/11/2026",
+        "invoice_value": 1347.78,
+        "currency": "USD",
+        "consignor_name": null,
+        "consignee_name": null,
+        "po_number": null,
+        "hs_code": "85044019",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": 1,
+        "country_of_origin": null,
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "100913439",
+            "description": "1 100913439 36x26x12 1.86",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1.86,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

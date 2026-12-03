@@ -1,0 +1,29 @@
+{
+  "file_name": "inv_e053afa0_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "25.11.2026",
+  "invoice_value": 764.4,
+  "purchase_order_number": "411013",
+  "currency": "USD",
+  "consignor_name": "Distribution Gmb H Information sales goods services Products\") the Honeywell and may instrument THE (EG., Purchase are",
+  "consignor_address": null,
+  "consignee_name": "Honeyw ell Automation INDIA LIMITED Material Full orders ell's acceptance Purchase assent acceplance acceptance FULL INCLUDING BUT NOT",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.0,
+  "net_weight": 75.0,
+  "incoterms": "EXW",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

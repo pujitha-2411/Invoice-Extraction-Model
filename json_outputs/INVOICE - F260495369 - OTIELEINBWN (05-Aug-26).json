@@ -1,0 +1,95 @@
+{
+  "file_name": "INVOICE - F260495369 - OTIELEINBWN (05-Aug-26).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "37598404",
+  "invoice_date": "05-Aug-26",
+  "invoice_value": 5780.6380995,
+  "purchase_order_number": null,
+  "currency": "INR",
+  "consignor_name": "OTIS ELEVATOR CO INDIA LTD HOUSE OTIS ELEVATOR CO INDIA LTD HOUSE",
+  "consignor_address": null,
+  "consignee_name": "KHODIYAR CEVA FREIGHT INDIA PRIVATE LIMITED KHODIYAR CEVA FREIGHT INDIA PRIVATE LIMITED",
+  "consignee_address": null,
+  "number_of_packages": 2,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CPT",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": "HSBC0700004",
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "NEW ELEVATOR PARTS PKG",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 879.0,
+      "item_disc": null,
+      "item_value": 879.0
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "DESCRIPTION DELIVERY ORDER QTY CUR INR AMOUNT RATE CHARGES INR CGST INR",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 3000.0,
+      "item_disc": null,
+      "item_value": 3000.0
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "INR DESTINATION FEES 879 INR CGST",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 966.9,
+      "item_disc": null,
+      "item_value": 966.9
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "DOCUMENTATION DESTINATION FEES INR CGST",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 500.0,
+      "item_disc": null,
+      "item_value": 500.0
+    },
+    {
+      "item_no": "5",
+      "item_code": null,
+      "item_description": "HANDLING CHARGES DESTINATION INR CGST",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 5000.0,
+      "item_disc": null,
+      "item_value": 5000.0
+    },
+    {
+      "item_no": "6",
+      "item_code": null,
+      "item_description": "CONSOLIDATION DESTINATION FEES INR CGST",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 925.0,
+      "item_disc": null,
+      "item_value": 925.0
+    }
+  ]
+}

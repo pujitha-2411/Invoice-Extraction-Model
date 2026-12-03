@@ -1,0 +1,82 @@
+{
+  "file_name": "INVOICE-126.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr",
+    "page_4": "rapidocr",
+    "page_5": "rapidocr",
+    "page_6": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/21/2026",
+  "invoice_value": 10803.01,
+  "purchase_order_number": "4423534794",
+  "currency": "USD",
+  "consignor_name": "Juarez Automation Juarez AMERICA",
+  "consignor_address": null,
+  "consignee_name": "LTD . Honeywell Automation INDIA LIMITED Honeywell",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.0,
+  "net_weight": 1.0,
+  "incoterms": "EXW",
+  "country_of_origin": "TW US MX",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "419032",
+    "107730",
+    "270663"
+  ],
+  "cbm": null,
+  "freight_charges": 412216.0,
+  "tracking_id": "2537451604",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 8.93,
+      "UOM": "PCS",
+      "unit_price": 18.31,
+      "item_disc": null,
+      "item_value": 163.52
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "PLUG EAR99",
+      "hs_code": null,
+      "quantity": 5196.18,
+      "UOM": "PCS",
+      "unit_price": 0.11,
+      "item_disc": null,
+      "item_value": 571.58
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "Yes",
+      "hs_code": null,
+      "quantity": 31.51,
+      "UOM": "PCS",
+      "unit_price": 5.19,
+      "item_disc": null,
+      "item_value": 163.52
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": "VALUEIN",
+      "hs_code": null,
+      "quantity": 5450.67,
+      "UOM": "PCS",
+      "unit_price": 0.03,
+      "item_disc": null,
+      "item_value": 163.52
+    }
+  ],
+  "doc_type": "scanned"
+}

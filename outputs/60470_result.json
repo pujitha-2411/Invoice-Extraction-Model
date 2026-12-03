@@ -1,0 +1,42 @@
+{
+  "file_name": "60470.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60470.pdf",
+        "page_sources": {
+          "page_1": "rapidocr",
+          "page_2": "pymupdf",
+          "page_3": "rapidocr",
+          "page_4": "rapidocr",
+          "page_5": "rapidocr",
+          "page_6": "rapidocr"
+        },
+        "invoice_number": ":B1M-230414001",
+        "invoice_date": "2023-04-14",
+        "invoice_value": 89.0,
+        "purchase_order_number": "CORP.",
+        "currency": "USD",
+        "consignor_name": "Phone ELECTr ONICS tf'e",
+        "consignor_address": null,
+        "consignee_name": "attachod",
+        "consignee_address": null,
+        "number_of_packages": 89,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "814600"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": []
+      }
+    }
+  ]
+}

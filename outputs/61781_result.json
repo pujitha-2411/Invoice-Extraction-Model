@@ -1,0 +1,35 @@
+{
+  "file_name": "61781.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61781.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 2783550.0,
+        "purchase_order_number": null,
+        "currency": "INR",
+        "consignor_name": "Micron",
+        "consignor_address": null,
+        "consignee_name": "INDIA LLP",
+        "consignee_address": null,
+        "number_of_packages": 1,
+        "gross_weight": null,
+        "net_weight": null,
+        "incoterms": null,
+        "country_of_origin": "#",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+[
+  {
+    "invoice no": "812618790",
+    "invoice date": "19/09/2026",
+    "invoice value": 13689.33,
+    "consignee": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consignee address": "Address :, 4th Floor, Delphi B – Wing, Hirananadani Business Park Powai,Mumbai, 400076, India",
+    "consignor": "Dionex China Limited",
+    "consignor address": "Units 10-13 And 15-16, Level 13, Tower 1, Kowloon Commerce Centre, No. 51 Kwai Cheong Road, Kwai Chung, New Territories, HK., Tel: 852-31077600",
+    "country of origin": "CN",
+    "hs/tariff no": "90279000",
+    "currency": "EUR",
+    "incoterms": "EXW",
+    "line items": [
+      {
+        "item code": "6000.1090",
+        "item description": "POWER CORD INDIA-VERSION /SA SW, 1.8M",
+        "quantity": 8.0,
+        "UOM": "EA",
+        "unit price": 0.03,
+        "item value": 0.24,
+        "hs/tariff no": "90279000",
+        "country of origin": "CN"
+      },
+      {
+        "item code": "6261.5065A",
+        "item description": "VIPER TQ ADAPTER, SST (2 PCS.)",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 72.0,
+        "item value": 72.0,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6732.1904",
+        "item description": "Column Holder Kit, VH/VC-C10",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 25.67,
+        "item value": 25.67,
+        "hs/tariff no": "39269090",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6261.5060",
+        "item description": "VIPER TQ UNION, TITANIUM",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 39.0,
+        "item value": 39.0,
+        "hs/tariff no": "81089000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6084.8230A",
+        "item description": "Corona 1010A N2 generator/compress. 230V",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 11488.62,
+        "item value": 11488.62,
+        "hs/tariff no": "90279000",
+        "country of origin": "GB"
+      },
+      {
+        "item code": "6751.1335",
+        "item description": "VIPER TQ SST 0.13X350 MM",
+        "quantity": 2.0,
+        "UOM": "EA",
+        "unit price": 96.75,
+        "item value": 193.5,
+        "hs/tariff no": "90279000",
+        "country of origin": "LI"
+      },
+      {
+        "item code": "6751.1345",
+        "item description": "VIPER TQ SST 0.13X450 MM",
+        "quantity": 2.0,
+        "UOM": "EA",
+        "unit price": 100.5,
+        "item value": 201.0,
+        "hs/tariff no": "90279000",
+        "country of origin": "LI"
+      },
+      {
+        "item code": "6040.0306",
+        "item description": "Piston seal NP, 2 pcs.",
+        "quantity": 2.0,
+        "UOM": "EA",
+        "unit price": 31.31,
+        "item value": 62.61,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6268.0110",
+        "item description": "Eluent filter frits SST 10pcs, U3000 pmp",
+        "quantity": 8.0,
+        "UOM": "EA",
+        "unit price": 35.51,
+        "item value": 284.1,
+        "hs/tariff no": "90279000",
+        "country of origin": "US"
+      },
+      {
+        "item code": "6041.2301",
+        "item description": "Valve cartridge VQ Flex/Core U3000 RS/SD",
+        "quantity": 2.0,
+        "UOM": "EA",
+        "unit price": 210.4,
+        "item value": 420.79,
+        "hs/tariff no": "90279000",
+        "country of origin": "CH"
+      },
+      {
+        "item code": "6077.1110",
+        "item description": "D2 LAMP ASSY., STD, VF/C-D4",
+        "quantity": 2.0,
+        "UOM": "EA",
+        "unit price": 450.9,
+        "item value": 901.8,
+        "hs/tariff no": "85394900",
+        "country of origin": "JP"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618791",
+    "invoice date": "19/09/2026",
+    "invoice value": 283.11,
+    "consignee": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consignee address": "Address :, 4th Floor, Delphi B – Wing, Hirananadani Business Park Powai,Mumbai, 400076, India",
+    "consignor": "Dionex China Limited",
+    "consignor address": "Units 10-13 And 15-16, Level 13, Tower 1, Kowloon Commerce Centre, No. 51 Kwai Cheong Road, Kwai Chung, New Territories, HK., Tel: 852-31077600",
+    "country of origin": "DE",
+    "hs/tariff no": "90279000",
+    "currency": "EUR",
+    "incoterms": "EXW",
+    "line items": [
+      {
+        "item code": "6722.0550",
+        "item description": "Pre-Column heater 11uL ID0.25mm TCC-3x00",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 261.78,
+        "item value": 261.78,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "4801.0000",
+        "item description": "Installation/Qualific. HARDWARE folder",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 21.33,
+        "item value": 21.33,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618792",
+    "invoice date": "19/09/2026",
+    "invoice value": 752.85,
+    "consignee": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consignee address": "Address :, 4th Floor, Delphi B – Wing, Hirananadani Business Park Powai,Mumbai, 400076, India",
+    "consignor": "Dionex China Limited",
+    "consignor address": "Units 10-13 And 15-16, Level 13, Tower 1, Kowloon Commerce Centre, No. 51 Kwai Cheong Road, Kwai Chung, New Territories, HK., Tel: 852-31077600",
+    "country of origin": "DE",
+    "hs/tariff no": "85362000",
+    "currency": "EUR",
+    "incoterms": "EXW",
+    "line items": [
+      {
+        "item code": "6083.0510",
+        "item description": "FLOW CELL STD, 13UL, VF/C-D1X",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 752.85,
+        "item value": 752.85,
+        "hs/tariff no": "85362000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618793",
+    "invoice date": "19/09/2026",
+    "invoice value": 525.96,
+    "consignee": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consignee address": "Address :, 4th Floor, Delphi B – Wing, Hirananadani Business Park Powai,Mumbai, 400076, India",
+    "consignor": "Dionex China Limited",
+    "consignor address": "Units 10-13 And 15-16, Level 13, Tower 1, Kowloon Commerce Centre, No. 51 Kwai Cheong Road, Kwai Chung, New Territories, HK., Tel: 852-31077600",
+    "country of origin": "DE",
+    "hs/tariff no": "85392100",
+    "currency": "EUR",
+    "incoterms": "EXW",
+    "line items": [
+      {
+        "item code": "6083.2000",
+        "item description": "Tungsten lamp, VF/C-D1x/D4 U3DAD/MWD/VWD",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 151.55,
+        "item value": 151.55,
+        "hs/tariff no": "85392100",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "6036.2200",
+        "item description": "STRONG SOLVENT LOOP",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 137.7,
+        "item value": 137.7,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "3323.0010",
+        "item description": "OQ/PQ standards (caffeine, pyrene)",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 236.71,
+        "item value": 236.71,
+        "hs/tariff no": "38229000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618794",
+    "invoice date": "19/09/2026",
+    "invoice value": 1428.67,
+    "consignee": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consignee address": "Address :, 4th Floor, Delphi B – Wing, Hirananadani Business Park Powai,Mumbai, 400076, India",
+    "consignor": "Dionex China Limited",
+    "consignor address": "Units 10-13 And 15-16, Level 13, Tower 1, Kowloon Commerce Centre, No. 51 Kwai Cheong Road, Kwai Chung, New Territories, HK., Tel: 852-31077600",
+    "country of origin": "DE",
+    "hs/tariff no": "84818090",
+    "currency": "EUR",
+    "incoterms": "EXW",
+    "line items": [
+      {
+        "item code": "6036.3972",
+        "item description": "NORMAL PHASE (NP) KIT VQ CORE SYSTEMS",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 1428.67,
+        "item value": 1428.67,
+        "hs/tariff no": "84818090",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618863",
+    "invoice date": "19/09/2026",
+    "invoice value": 43895.6,
+    "consignee": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consignee address": "Address :, 4th Floor, Delphi B – Wing, Hirananadani Business Park Powai,Mumbai, 400076, India",
+    "consignor": "Dionex China Limited",
+    "consignor address": "Units 10-13 And 15-16, Level 13, Tower 1, Kowloon Commerce Centre, No. 51 Kwai Cheong Road, Kwai Chung, New Territories, HK., Tel: 852-31077600",
+    "country of origin": "DE",
+    "hs/tariff no": "84798990",
+    "currency": "EUR",
+    "incoterms": "EXW",
+    "line items": [
+      {
+        "item code": "VC-A12-A-02",
+        "item description": "SPLIT SAMPLER CT",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 9876.44,
+        "item value": 9876.44,
+        "hs/tariff no": "84798990",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "VC-C10-A-03",
+        "item description": "COLUMN COMPARTMENT C",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 2204.16,
+        "item value": 2204.16,
+        "hs/tariff no": "90321000",
+        "country of origin": "HU"
+      },
+      {
+        "item code": "VH-D21-A-01",
+        "item description": "CHARGED AEROSOL DETECTOR HP",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 31815.0,
+        "item value": 31815.0,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      }
+    ]
+  },
+  {
+    "invoice no": "812618989",
+    "invoice date": "19/09/2026",
+    "invoice value": 17782.03,
+    "consignee": "Thermo Fisher Scientific India Pvt. Ltd",
+    "consignee address": "Address :, 4th Floor, Delphi B – Wing, Hirananadani Business Park Powai,Mumbai, 400076, India",
+    "consignor": "Dionex China Limited",
+    "consignor address": "Units 10-13 And 15-16, Level 13, Tower 1, Kowloon Commerce Centre, No. 51 Kwai Cheong Road, Kwai Chung, New Territories, HK., Tel: 852-31077600",
+    "country of origin": "DE",
+    "hs/tariff no": "90279000",
+    "currency": "EUR",
+    "incoterms": "EXW",
+    "line items": [
+      {
+        "item code": "VC-S01-A-03",
+        "item description": "SYSTEM BASE VANQUISH CORE",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 703.19,
+        "item value": 703.19,
+        "hs/tariff no": "90279000",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "VC-P21-A-01",
+        "item description": "QUATERNARY PUMP CN",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 7982.62,
+        "item value": 7982.62,
+        "hs/tariff no": "84135090",
+        "country of origin": "DE"
+      },
+      {
+        "item code": "VC-D11-A-01",
+        "item description": "DIODE ARRAY DETECTOR CG",
+        "quantity": 1.0,
+        "UOM": "EA",
+        "unit price": 9096.22,
+        "item value": 9096.22,
+        "hs/tariff no": "90273000",
+        "country of origin": "DE"
+      }
+    ]
+  }
+]

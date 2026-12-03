@@ -1,0 +1,66 @@
+{
+  "file_name": "60170.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "60170.pdf",
+        "page_sources": {
+          "page_1": "rapidocr",
+          "page_2": "rapidocr",
+          "page_3": "rapidocr",
+          "page_4": "rapidocr",
+          "page_5": "rapidocr"
+        },
+        "invoice_number": "10015575",
+        "invoice_date": "06-Apr-2023",
+        "invoice_value": 8000.0,
+        "purchase_order_number": "3500959483",
+        "currency": "USD",
+        "consignor_name": "Sippars Nanand hps Na Adress Cargo Manifest Kintetsu World Express ( INDIA ) PVT . Technology Ship From: Technology",
+        "consignor_address": null,
+        "consignee_name": "POINT ROAD LEWIS Aedress Kintetsu Nanie Addes Iron Point Road",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 475.0,
+        "net_weight": null,
+        "incoterms": "FCA",
+        "country_of_origin": "US",
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "9164583003",
+          "2304011978",
+          "800000"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "rRIVC IUIAL",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 8000.0,
+            "item_disc": null,
+            "item_value": 8000.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "Line Item Each UOM Quantity UnitValue ExtValue",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 8000.0,
+            "item_disc": null,
+            "item_value": 8000.0
+          }
+        ]
+      }
+    }
+  ]
+}

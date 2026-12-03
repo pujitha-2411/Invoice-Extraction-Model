@@ -1,0 +1,33 @@
+{
+  "file_name": "22C0870257_4030526765_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "94930272",
+  "invoice_date": "11/09/26",
+  "invoice_value": 3145.32,
+  "purchase_order_number": "Net30Days",
+  "currency": "USD",
+  "consignor_name": "PHILIPS LIMITED Uitrasound LLC",
+  "consignor_address": null,
+  "consignee_name": "PHILIPS LIMITED",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "GalaxyEnterprise TW US",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "314532",
+    "182915",
+    "599299"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [],
+  "doc_type": "scanned"
+}

@@ -1,0 +1,555 @@
+{
+  "file_name": "INV-50133.pdf",
+  "processing_time_ms": 22553.42,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 25266.78,
+        "currency": "USD",
+        "consignor_name": "LSELECTRICCO.,LTD",
+        "consignee_name": "Honeywell AutomationIndia Ltd",
+        "po_number": "4422990806",
+        "hs_code": "8537109000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "SOUTHKOREA",
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "2MLI-D22A",
+            "material_no": null,
+            "description": "2MLI-D22A 4422990806 3 EA USD 46.67USD 140.01",
+            "quantity": 3.0,
+            "unit_price": null,
+            "amount": 140.01,
+            "hs_code": "4422990806",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLF-HO2A",
+            "material_no": null,
+            "description": "2MLF-HO2A 4422990806 117.42 117.42",
+            "quantity": null,
+            "unit_price": 117.42,
+            "amount": 117.42,
+            "hs_code": "4422990806",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-C42B",
+            "material_no": null,
+            "description": "2MLL-C42B 4422990806 2 148.29 296.58",
+            "quantity": null,
+            "unit_price": 148.29,
+            "amount": 296.58,
+            "hs_code": "4422990806",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-DBDT",
+            "material_no": null,
+            "description": "2MLR-DBDT 4422990806 2 168.00 336.00",
+            "quantity": null,
+            "unit_price": 168.0,
+            "amount": 336.0,
+            "hs_code": "4422990806",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-CPUH/",
+            "material_no": null,
+            "description": "2MLR-CPUH/T 4422997001 2 601.43 1,202.86",
+            "quantity": null,
+            "unit_price": 601.43,
+            "amount": 1202.86,
+            "hs_code": "4422997001",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB 4422997001 2 127.58 255.16",
+            "quantity": null,
+            "unit_price": 127.58,
+            "amount": 255.16,
+            "hs_code": "4422997001",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLQ-RY1A-",
+            "material_no": null,
+            "description": "2MLQ-RY1A-CC 4422997001 62.43 62.43",
+            "quantity": null,
+            "unit_price": 62.43,
+            "amount": 62.43,
+            "hs_code": "4422997001",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLE-DC32A",
+            "material_no": null,
+            "description": "MLE-DC32A 4422997001 56.04 168.12",
+            "quantity": null,
+            "unit_price": 56.04,
+            "amount": 168.12,
+            "hs_code": "4422997001",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLE-TN16A",
+            "material_no": null,
+            "description": "MLE-TN16A 4422997001 3 52.69 158.07",
+            "quantity": null,
+            "unit_price": 52.69,
+            "amount": 158.07,
+            "hs_code": "4422997001",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB 4422996948 127.58 510.32",
+            "quantity": null,
+            "unit_price": 127.58,
+            "amount": 510.32,
+            "hs_code": "4422996948",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-C42B",
+            "material_no": null,
+            "description": "2MLL-C42B 4422996948 148.29 148.29",
+            "quantity": null,
+            "unit_price": 148.29,
+            "amount": 148.29,
+            "hs_code": "4422996948",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLI-DN30SU",
+            "material_no": null,
+            "description": "MLI-DN30SU 4422996810 113.40 226.80",
+            "quantity": null,
+            "unit_price": 113.4,
+            "amount": 226.8,
+            "hs_code": "4422996810",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-DBSH",
+            "material_no": null,
+            "description": "2MLR-DBSH 4422996961 199.50 199.50",
+            "quantity": null,
+            "unit_price": 199.5,
+            "amount": 199.5,
+            "hs_code": "4422996961",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB-CC 4422996982 3 133.96 401.88",
+            "quantity": null,
+            "unit_price": 133.96,
+            "amount": 401.88,
+            "hs_code": "4422996982",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-DBDFS",
+            "material_no": null,
+            "description": "2MLR-DBDFS-CC 4422996982 269.01 1,076.04",
+            "quantity": null,
+            "unit_price": 269.01,
+            "amount": 1076.04,
+            "hs_code": "4422996982",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLF-DC04A",
+            "material_no": null,
+            "description": "MLF-DC04A 4422996982 90.30 90.30",
+            "quantity": null,
+            "unit_price": 90.3,
+            "amount": 90.3,
+            "hs_code": "4422996982",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB 4422996982 127.58 127.58",
+            "quantity": null,
+            "unit_price": 127.58,
+            "amount": 127.58,
+            "hs_code": "4422996982",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLF-DC04A",
+            "material_no": null,
+            "description": "MLF-DC04A 4422996982 2 90.30 180.60",
+            "quantity": null,
+            "unit_price": 90.3,
+            "amount": 180.6,
+            "hs_code": "4422996982",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-CPUH/",
+            "material_no": null,
+            "description": "2MLR-CPUH/T 4422997006 601.43 601.43",
+            "quantity": null,
+            "unit_price": 601.43,
+            "amount": 601.43,
+            "hs_code": "4422997006",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLC-F201",
+            "material_no": null,
+            "description": "2MLC-F201 4422997006 21.07 21.07",
+            "quantity": null,
+            "unit_price": 21.07,
+            "amount": 21.07,
+            "hs_code": "4422997006",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "PLC,PMC-31",
+            "material_no": null,
+            "description": "PLC,PMC-310S(KEY-RS232C 4422997006 2 10.87 21.74",
+            "quantity": null,
+            "unit_price": 10.87,
+            "amount": 21.74,
+            "hs_code": "4422997006",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLB-M08A",
+            "material_no": null,
+            "description": "2MLB-M08A 4422997006 1 EAUSD 96.35 USD 96.35",
+            "quantity": null,
+            "unit_price": 96.35,
+            "amount": 96.35,
+            "hs_code": "4422997006",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-AC22",
+            "material_no": null,
+            "description": "2MLR-AC22 4422997006 2 66.99 133.98",
+            "quantity": null,
+            "unit_price": 66.99,
+            "amount": 133.98,
+            "hs_code": "4422997006",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLP-ACF2",
+            "material_no": null,
+            "description": "2MLP-ACF2 4422997006 2 43.66 87.32",
+            "quantity": null,
+            "unit_price": 43.66,
+            "amount": 87.32,
+            "hs_code": "4422997006",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLP-ACF2",
+            "material_no": null,
+            "description": "2MLP-ACF2 4422997006 43.66 174.64",
+            "quantity": null,
+            "unit_price": 43.66,
+            "amount": 174.64,
+            "hs_code": "4422997006",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB-CC 4422996995 133.96 535.84",
+            "quantity": null,
+            "unit_price": 133.96,
+            "amount": 535.84,
+            "hs_code": "4422996995",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-DBDFS",
+            "material_no": null,
+            "description": "2MLR-DBDFS-CC 4422996995 269.01 1,076.04",
+            "quantity": null,
+            "unit_price": 269.01,
+            "amount": 1076.04,
+            "hs_code": "4422996995",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB 4422996995 127.58 127.58",
+            "quantity": null,
+            "unit_price": 127.58,
+            "amount": 127.58,
+            "hs_code": "4422996995",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLF-DC04A",
+            "material_no": null,
+            "description": "MLF-DC04A 4422996995 3 90.30 270.90",
+            "quantity": null,
+            "unit_price": 90.3,
+            "amount": 270.9,
+            "hs_code": "4422996995",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-C42B",
+            "material_no": null,
+            "description": "2MLL-C42B 4423015651 2 148.29 296.58",
+            "quantity": null,
+            "unit_price": 148.29,
+            "amount": 296.58,
+            "hs_code": "4423015651",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB 4423015651 3 127.58 382.74",
+            "quantity": null,
+            "unit_price": 127.58,
+            "amount": 382.74,
+            "hs_code": "4423015651",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "566.08",
+            "material_no": null,
+            "description": "566.08",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 566.08,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-M06P",
+            "material_no": null,
+            "description": "2MLR-M06P 4422928193 141.52",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 141.52,
+            "hs_code": "4422928193",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-CPUH/",
+            "material_no": null,
+            "description": "2MLR-CPUH/T 4422928193 601.43 2,405.72",
+            "quantity": null,
+            "unit_price": 601.43,
+            "amount": 2405.72,
+            "hs_code": "4422928193",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-CPUH/",
+            "material_no": null,
+            "description": "2MLR-CPUH/S 4422928193 740.25 1,480.50",
+            "quantity": null,
+            "unit_price": 740.25,
+            "amount": 1480.5,
+            "hs_code": "4422928193",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-M06P",
+            "material_no": null,
+            "description": "2MLR-M06P 4422928193 2 141.52 283.04",
+            "quantity": null,
+            "unit_price": 141.52,
+            "amount": 283.04,
+            "hs_code": "4422928193",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-CPUH/",
+            "material_no": null,
+            "description": "2MLR-CPUH/T 4422928193 2 601.43 1,202.86",
+            "quantity": null,
+            "unit_price": 601.43,
+            "amount": 1202.86,
+            "hs_code": "4422928193",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-E12P",
+            "material_no": null,
+            "description": "2MLR-E12P 4422928193 18 152.05 2,736.90",
+            "quantity": null,
+            "unit_price": 152.05,
+            "amount": 2736.9,
+            "hs_code": "4422928193",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-DBST",
+            "material_no": null,
+            "description": "2MLR-DBST 4422928193 18 178.50 3,213.00",
+            "quantity": null,
+            "unit_price": 178.5,
+            "amount": 3213.0,
+            "hs_code": "4422928193",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-DBDHS",
+            "material_no": null,
+            "description": "2MLR-DBDHS-CC 4423048184 2 269.01 538.02",
+            "quantity": null,
+            "unit_price": 269.01,
+            "amount": 538.02,
+            "hs_code": "4423048184",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4423048184",
+            "material_no": null,
+            "description": "4423048184 2 269.01",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 269.01,
+            "hs_code": "4423048184",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-DBSFS",
+            "material_no": null,
+            "description": "2MLR-DBSFS-CC 4422996811 281.14 281.14",
+            "quantity": null,
+            "unit_price": 281.14,
+            "amount": 281.14,
+            "hs_code": "4422996811",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLU-DN32HP",
+            "material_no": null,
+            "description": "MLU-DN32HP 4423075517 183.75 183.75",
+            "quantity": null,
+            "unit_price": 183.75,
+            "amount": 183.75,
+            "hs_code": "4423075517",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLQ-TR2B",
+            "material_no": null,
+            "description": "2MLQ-TR2B 4422865874 2 EA USD 54.96 USD 109.92",
+            "quantity": 2.0,
+            "unit_price": 54.96,
+            "amount": 109.92,
+            "hs_code": "4422865874",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-E12H",
+            "material_no": null,
+            "description": "2MLR-E12H 4422865874 174.83 174.83",
+            "quantity": null,
+            "unit_price": 174.83,
+            "amount": 174.83,
+            "hs_code": "4422865874",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-M02P-",
+            "material_no": null,
+            "description": "2MLR-M02P-CC 4422748358 128.75 128.75",
+            "quantity": null,
+            "unit_price": 128.75,
+            "amount": 128.75,
+            "hs_code": "4422748358",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-E12P-",
+            "material_no": null,
+            "description": "2MLR-E12P-CC 4422748358 159.65 159.65",
+            "quantity": null,
+            "unit_price": 159.65,
+            "amount": 159.65,
+            "hs_code": "4422748358",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLI-D22A-",
+            "material_no": null,
+            "description": "2MLI-D22A-CC 4422748358 49.00 49.00",
+            "quantity": null,
+            "unit_price": 49.0,
+            "amount": 49.0,
+            "hs_code": "4422748358",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "MLE-TN32A",
+            "material_no": null,
+            "description": "MLE-TN32A 4423080872 2 60.90 121.80",
+            "quantity": null,
+            "unit_price": 60.9,
+            "amount": 121.8,
+            "hs_code": "4423080872",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-PMEB",
+            "material_no": null,
+            "description": "2MLL-PMEB 4423080888 457.88 457.88",
+            "quantity": null,
+            "unit_price": 457.88,
+            "amount": 457.88,
+            "hs_code": "4423080888",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLL-EFMTB",
+            "material_no": null,
+            "description": "2MLL-EFMTB 4423075383 127.58 510.32",
+            "quantity": null,
+            "unit_price": 127.58,
+            "amount": 510.32,
+            "hs_code": "4423075383",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2MLR-CPUH/",
+            "material_no": null,
+            "description": "2MLR-CPUH/T 4423075029 601.43 601.43",
+            "quantity": null,
+            "unit_price": 601.43,
+            "amount": 601.43,
+            "hs_code": "4423075029",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

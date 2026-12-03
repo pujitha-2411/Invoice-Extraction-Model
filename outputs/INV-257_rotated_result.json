@@ -1,0 +1,94 @@
+{
+  "file_name": "INV-257_rotated.pdf",
+  "processing_time_ms": 22840.84,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "26117607",
+        "invoice_date": "22-10-26",
+        "invoice_value": null,
+        "currency": "EUR",
+        "consignor_name": "Administration Limited",
+        "consignee_name": "Administration Limited",
+        "po_number": null,
+        "hs_code": "4423760983",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "1:01-09-26",
+            "material_no": null,
+            "description": "1:01-09-26 4423760983 1579490-2950274 94,0 17260.120075 ELVZU-BRACKET60-M12X85X75X38 2136927 5,890 553,66",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 553.66,
+            "hs_code": "4423760983",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1:01-09-26",
+            "material_no": null,
+            "description": "1:01-09-26 4423760983 1579490-2956365 94,0 17260.120075 ELVZU-BRACKET60-M12X85X75X38 2136927 5,890 553,66",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 553.66,
+            "hs_code": "4423760983",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1:01-09-26",
+            "material_no": null,
+            "description": "1:01-09-26 4423755307 1579495-2945612 500,0 3363* CableFastenerPA66black 6759076/540 0,060 30,00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 30.0,
+            "hs_code": "4423755307",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3:",
+            "material_no": null,
+            "description": "3: 11,70",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 11.7,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "200,0 OR18",
+            "material_no": null,
+            "description": "200,0 OR183.83X2.62V Viton o-ring183.83x2.62 2132991/90 1,440 288,00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 288.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4:",
+            "material_no": null,
+            "description": "4: 200,0 OR304X3 O-Ring304X3NBR70Shore 2132176 1,310 262,00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 262.0,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

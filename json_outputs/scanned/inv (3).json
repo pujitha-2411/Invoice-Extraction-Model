@@ -1,0 +1,55 @@
+{
+  "file_name": "inv (3).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": "Honeywell",
+  "invoice_date": "24.11.2026",
+  "invoice_value": 1.351,
+  "purchase_order_number": "266236496/30",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": "Honeywell Automation INDIA LIMITED",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.29,
+  "net_weight": 1.29,
+  "incoterms": "FCA",
+  "country_of_origin": "BG",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "8461285182",
+    "85234990",
+    "85234910"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "CV-DME530",
+      "item_description": "PlantCruiseMediaKitR530STD",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 50.87,
+      "item_disc": null,
+      "item_value": 50.87
+    },
+    {
+      "item_no": "2",
+      "item_code": "MS-OSLW21",
+      "item_description": "Windows10loTEnterpriseLTSC2021",
+      "hs_code": null,
+      "quantity": 0.0,
+      "UOM": "PCS",
+      "unit_price": 325.05,
+      "item_disc": null,
+      "item_value": 1.3
+    }
+  ],
+  "doc_type": "scanned"
+}

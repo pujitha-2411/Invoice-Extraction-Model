@@ -1,0 +1,28 @@
+{
+  "file_name": "22C0857400_4520166021_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": null,
+  "invoice_date": "17/09/2026",
+  "invoice_value": 165.169,
+  "purchase_order_number": "Bremen",
+  "currency": "EUR",
+  "consignor_name": "FISHER SCIENTIFIC (Bremen) THERMO SCIENTIFIC (Bremen)",
+  "consignor_address": null,
+  "consignee_name": "THERMO ( INDIA ) LOGISTICS PVT . LTD",
+  "consignee_address": null,
+  "number_of_packages": 2.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FCA",
+  "country_of_origin": "DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

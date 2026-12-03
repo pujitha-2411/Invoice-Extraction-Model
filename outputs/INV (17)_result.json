@@ -1,0 +1,29 @@
+{
+  "file_name": "INV (17).pdf",
+  "processing_time_ms": 3272.75,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "11206977",
+        "invoice_date": "31-Aug-2026",
+        "invoice_value": 30970.0,
+        "currency": "CNY",
+        "consignor_name": "31-Aug-2026 70756983 30,970.00",
+        "consignee_name": "Otis Elevator",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null
+      }
+    }
+  ]
+}

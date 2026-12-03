@@ -1,0 +1,43 @@
+{
+  "file_name": "INV (12).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "24.11.2026",
+  "invoice_value": 2.6,
+  "purchase_order_number": "1/C-Net",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1.56,
+  "net_weight": 1.56,
+  "incoterms": "FCA",
+  "country_of_origin": "BG",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "8461285201",
+    "85234910"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "MS-OSLW21",
+      "item_description": "Windows 10loTEnterpriseLTSC2021",
+      "hs_code": null,
+      "quantity": 0.01,
+      "UOM": "PCS",
+      "unit_price": 325.05,
+      "item_disc": null,
+      "item_value": 2.6
+    }
+  ],
+  "doc_type": "scanned"
+}

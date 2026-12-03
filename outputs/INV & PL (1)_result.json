@@ -1,0 +1,74 @@
+{
+  "file_name": "INV & PL (1).pdf",
+  "processing_time_ms": 150.09,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "28-09-2026",
+        "invoice_value": 21904.2,
+        "currency": "EUR",
+        "consignor_name": "OTIS GmbH",
+        "consignee_name": "Otis Elevator Company (I) Ltd",
+        "po_number": "52WN26240A",
+        "hs_code": "90328900",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": 1,
+        "country_of_origin": null,
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "0010 GBA21",
+            "material_no": "GBA21305WC90",
+            "description": "0010 GBA21305WC90 30,000 pcs 471,69 14.150,70",
+            "quantity": 0.0,
+            "unit_price": 471.69,
+            "amount": 14150.7,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0020 GBA21",
+            "material_no": "GBA21305WC50",
+            "description": "0020 GBA21305WC50 60,000 pcs 365,07 21.904,20",
+            "quantity": 0.0,
+            "unit_price": 365.07,
+            "amount": 21904.2,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0030 GBA26",
+            "material_no": "GBA26800LB10",
+            "description": "0030 GBA26800LB10 10,000 pcs 105,42 1.054,20",
+            "quantity": 0.0,
+            "unit_price": 105.42,
+            "amount": 1054.2,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0040 GBA26",
+            "material_no": "GBA26800KJ10",
+            "description": "0040 GBA26800KJ10 25,000 pcs 69,76 1.744,00",
+            "quantity": 0.0,
+            "unit_price": 69.76,
+            "amount": 1744.0,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "file_name": "inv (7).pdf",
+  "processing_time_ms": 125759.93,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "8929327416",
+        "invoice_date": "18.09.2026",
+        "invoice_value": 81378.36,
+        "currency": "USD",
+        "consignor_name": "Life Technologies Holdings Pte Ltd",
+        "consignee_name": "INDIA PVT. LTD",
+        "po_number": "4501557829",
+        "hs_code": "90278100",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "SG",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "10",
+            "material_no": null,
+            "description": "10 GCMS ISQ 7610 with accessories 1 SET USD 81,378.36 81,378.36 USD",
+            "quantity": 1.0,
+            "unit_price": 81378.36,
+            "amount": 81378.36,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1",
+            "material_no": "ISQ7610-NOVP1",
+            "description": "1 ISQ7610-NOVP1 ISQ7610NOVPIExtractaBrite 1EA 37,124.43 USD 37,124.43 USD",
+            "quantity": 1.0,
+            "unit_price": 37124.43,
+            "amount": 37124.43,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "MI-148000-0007",
+            "description": "2 MI-148000-0007 TRACE1610MAINFRAMEMS230V 1EA 6,889.76 USD 6,889.76 USD",
+            "quantity": 1.0,
+            "unit_price": 6889.76,
+            "amount": 6889.76,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "19070021",
+            "material_no": null,
+            "description": "19070021 TRACE1300PTVW/BKFINJECT.MODULE 1EA 4.685.55 USD 4,685.55 USD",
+            "quantity": 1.0,
+            "unit_price": 685.55,
+            "amount": 4685.55,
+            "hs_code": "19070021",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5",
+            "material_no": "19070001",
+            "description": "5 19070001 TRACE1300/1600FIDMODULE 2 EA 2,494.25 USD 4,988.50 USD",
+            "quantity": 2.0,
+            "unit_price": 2494.25,
+            "amount": 4988.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "6",
+            "material_no": "MI-251000-0003",
+            "description": "6 MI-251000-0003 AS 1610-155forTRACE 1600 SeriesGC 1EA 8,339.89 USD 8,339.89 USD",
+            "quantity": 1.0,
+            "unit_price": 8339.89,
+            "amount": 8339.89,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9",
+            "material_no": null,
+            "description": "9 TRACE1300DUALDETECTMICROFLUIDICS K 1EA 662.29 USD 662.29 USD",
+            "quantity": 1.0,
+            "unit_price": 662.29,
+            "amount": 662.29,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "1R120434-0040",
+            "description": "10 1R120434-0040 H TEMP ADJUSTABLE T-LINE NUT 2EA 89.83 USD 179.65 USD",
+            "quantity": 2.0,
+            "unit_price": 89.83,
+            "amount": 179.65,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "283.90",
+            "material_no": null,
+            "description": "283.90 USD 283.90 USD",
+            "quantity": null,
+            "unit_price": 283.9,
+            "amount": 283.9,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5 PK",
+            "material_no": null,
+            "description": "5 PK 21.43 USD 107.14 USD",
+            "quantity": null,
+            "unit_price": 21.43,
+            "amount": 107.14,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "16",
+            "material_no": "COLUMNNUTFORSSL",
+            "description": "16 COLUMNNUTFORSSL&SSLBACKFLUSH5/ 1EA 33.37",
+            "quantity": 1.0,
+            "unit_price": null,
+            "amount": 33.37,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "23",
+            "material_no": "290VA192",
+            "description": "23 290VA192 Ferrul Graph/Vesp Injec 0.32mm ID PK10 10PK 39.98 USD 399.75 USD",
+            "quantity": null,
+            "unit_price": 39.98,
+            "amount": 399.75,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "24",
+            "material_no": "29053488",
+            "description": "24 29053488 GRAPHITEFERRULE0.38MMID0.1-0.25MM10P 5 PK 41.35",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 41.35,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4 PK",
+            "material_no": null,
+            "description": "4 PK 60.93 USD 243.72 USD",
+            "quantity": null,
+            "unit_price": 60.93,
+            "amount": 243.72,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "26",
+            "material_no": "453T2845-UI",
+            "description": "26 453T2845-UI LINERGOLDBAFFLEDPTV2X2.75X120MM5P 1 PK 154.58 USD 154.58 USD",
+            "quantity": null,
+            "unit_price": 154.58,
+            "amount": 154.58,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "27",
+            "material_no": "29001320",
+            "description": "27 29001320 Liner Seal (O Ring) For SSL Inj PK 5 1EA 21.34",
+            "quantity": 1.0,
+            "unit_price": null,
+            "amount": 21.34,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "29",
+            "material_no": "453A1925-U",
+            "description": "29 453A1925-U! LINERGOLDSGLTAPWOOL4X6.5X78.5MM5P 1 PK 120.17 USD 120.17 USD",
+            "quantity": null,
+            "unit_price": 120.17,
+            "amount": 120.17,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "33",
+            "material_no": "1R32000-60340",
+            "description": "33 1R32000-60340 ALUMINUM OXIDE SAMPLE 1EA 79.87",
+            "quantity": 1.0,
+            "unit_price": null,
+            "amount": 79.87,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4 PAK",
+            "material_no": null,
+            "description": "4 PAK 16.55 USD 66.18 USD",
+            "quantity": null,
+            "unit_price": 16.55,
+            "amount": 66.18,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "36",
+            "material_no": "60180-809",
+            "description": "36 60180-809 1/8BRASSRR-USEABLEENDFITTINGSPK2 1 PK 35.60",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 35.6,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "39",
+            "material_no": "26074-3390",
+            "description": "39 26074-3390 TG-ALC1COLUMN30MX0.32MMX1.80UM 1EA 423.70",
+            "quantity": 1.0,
+            "unit_price": null,
+            "amount": 423.7,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "81,378.36",
+            "material_no": null,
+            "description": "81,378.36 USD",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 81378.36,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0.00 USD",
+            "material_no": null,
+            "description": "0.00 USD",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 0.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "81,378.36 ",
+            "material_no": null,
+            "description": "81,378.36 USD",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 81378.36,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "file_name": "inv (2).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr (empty)"
+  },
+  "invoice_number": null,
+  "invoice_date": "04/09/26",
+  "invoice_value": 3125.45,
+  "purchase_order_number": null,
+  "currency": null,
+  "consignor_name": "S.A",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "MAC-95-A",
+      "item_description": "170",
+      "hs_code": null,
+      "quantity": 170.0,
+      "UOM": "PCS",
+      "unit_price": 1.56,
+      "item_disc": null,
+      "item_value": 265.2
+    },
+    {
+      "item_no": "2",
+      "item_code": "MAC-95A",
+      "item_description": "247",
+      "hs_code": null,
+      "quantity": 247.0,
+      "UOM": "PCS",
+      "unit_price": 0.95,
+      "item_disc": null,
+      "item_value": 234.65
+    },
+    {
+      "item_no": "3",
+      "item_code": "MAC-95-A",
+      "item_description": "508",
+      "hs_code": null,
+      "quantity": 508.0,
+      "UOM": "PCS",
+      "unit_price": 1.96,
+      "item_disc": null,
+      "item_value": 995.68
+    },
+    {
+      "item_no": "4",
+      "item_code": "0IGXN015IG",
+      "item_description": "0IGXN015IG 129",
+      "hs_code": null,
+      "quantity": 129.0,
+      "UOM": "PCS",
+      "unit_price": 1.3,
+      "item_disc": null,
+      "item_value": 167.7
+    },
+    {
+      "item_no": "5",
+      "item_code": "MAC-95-A",
+      "item_description": "300",
+      "hs_code": null,
+      "quantity": 300.0,
+      "UOM": "PCS",
+      "unit_price": 1.56,
+      "item_disc": null,
+      "item_value": 468.0
+    },
+    {
+      "item_no": "6",
+      "item_code": "MAC-95-A",
+      "item_description": "100",
+      "hs_code": null,
+      "quantity": 100.0,
+      "UOM": "PCS",
+      "unit_price": 1.02,
+      "item_disc": null,
+      "item_value": 102.0
+    },
+    {
+      "item_no": "7",
+      "item_code": "MAC-95-A",
+      "item_description": "150",
+      "hs_code": null,
+      "quantity": 150.0,
+      "UOM": "PCS",
+      "unit_price": 1.56,
+      "item_disc": null,
+      "item_value": 234.0
+    },
+    {
+      "item_no": "8",
+      "item_code": "MAC-95-A",
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 90.0,
+      "UOM": "PCS",
+      "unit_price": 1.3,
+      "item_disc": null,
+      "item_value": 117.0
+    },
+    {
+      "item_no": "9",
+      "item_code": "MAC-95-A",
+      "item_description": "200",
+      "hs_code": null,
+      "quantity": 200.0,
+      "UOM": "PCS",
+      "unit_price": 1.56,
+      "item_disc": null,
+      "item_value": 312.0
+    },
+    {
+      "item_no": "10",
+      "item_code": "MAC-95A",
+      "item_description": "238",
+      "hs_code": null,
+      "quantity": 238.0,
+      "UOM": "PCS",
+      "unit_price": 0.95,
+      "item_disc": null,
+      "item_value": 226.1
+    },
+    {
+      "item_no": "11",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 3.122,
+      "item_disc": null,
+      "item_value": 3.122
+    }
+  ],
+  "doc_type": "scanned"
+}

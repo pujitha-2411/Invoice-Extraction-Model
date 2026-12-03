@@ -1,0 +1,127 @@
+{
+  "file_name": "22C0855786_4520165694_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "8910033207",
+  "invoice_date": "27/08/2026",
+  "invoice_value": 98.499,
+  "purchase_order_number": "28199",
+  "currency": "EUR",
+  "consignor_name": "THERMO FISHER SCIENTIFIC (Bremen) Gmb H THERMO",
+  "consignor_address": null,
+  "consignee_name": "THERMO FISHER SCIENTIFIC INDIA PVT . LTD . TOLL ( INDIA ) LOGISTICS PVT . LTD Marcel Hellmuth THERMO",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FCA",
+  "country_of_origin": "DE",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "90278100",
+    "84186900",
+    "85366990",
+    "90279000",
+    "85235110",
+    "85444290",
+    "27082026",
+    "49019900"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "BRE731455A",
+      "item_description": "BRE731455A iCAP CR2 with",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 75.019,
+      "item_disc": null,
+      "item_value": 75.019
+    },
+    {
+      "item_no": "2",
+      "item_code": "BRE0062795",
+      "item_description": "BRE0062795 Labtech Chiller 230",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 4.169,
+      "item_disc": null,
+      "item_value": 4.169
+    },
+    {
+      "item_no": "3",
+      "item_code": "BRE0065577",
+      "item_description": "BRE0065577 LabTech CONN KIT",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 261.19,
+      "item_disc": null,
+      "item_value": 261.19
+    },
+    {
+      "item_no": "4",
+      "item_code": "BRE0033157",
+      "item_description": "BRE0033157 iCAP Inst kit Oil FVP",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 8.55,
+      "item_disc": null,
+      "item_value": 8.55
+    },
+    {
+      "item_no": "5",
+      "item_code": "BRE0064648",
+      "item_description": "BRE0064648 Qtegra for iCAP MSX Series Pack",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 3.576,
+      "item_disc": null,
+      "item_value": 3.576
+    },
+    {
+      "item_no": "6",
+      "item_code": "BRE0034170",
+      "item_description": "BRE0034170 iCAP CountKit",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 60.92,
+      "item_disc": null,
+      "item_value": 60.92
+    },
+    {
+      "item_no": "7",
+      "item_code": "BRE0064559",
+      "item_description": "BRE0064559 iCAP Acid Resistance Kit",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 5.136,
+      "item_disc": null,
+      "item_value": 5.136
+    },
+    {
+      "item_no": "8",
+      "item_code": "BRE0065066",
+      "item_description": "BRE0065066 Qualification Kit iCAP Series",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 1.725,
+      "item_disc": null,
+      "item_value": 1.725
+    }
+  ],
+  "doc_type": "digital"
+}

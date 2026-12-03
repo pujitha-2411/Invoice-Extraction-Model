@@ -1,0 +1,63 @@
+{
+  "file_name": "HUBBELL INCORPORATED (DELAWARE).pdf",
+  "processing_time_ms": 101.31,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "12/12/2024",
+        "invoice_value": 12550.0,
+        "currency": "USD",
+        "consignor_name": "QUALCOMM INDIA PRIVATE LIMITED",
+        "consignee_name": "QUALCOMM INDIA PVT LTD",
+        "po_number": "Box 745800",
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": 0.0,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "TAIWAN",
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "91",
+            "material_no": "WFA-02294",
+            "description": "91 WFA-02294 WFA 11a/b/g/n/ac AP R2 ATS 4 0 4 EA 3,137.50 EA 12,550.00",
+            "quantity": 4.0,
+            "unit_price": 3137.5,
+            "amount": 12550.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "160 WFA-02",
+            "material_no": "WFA-02474",
+            "description": "160 WFA-02474 WFA Wi-Fi 6 R2 AP Reference ATS 2 0 2 EA 4,387.50 EA 8,775.00",
+            "quantity": 2.0,
+            "unit_price": 4387.5,
+            "amount": 8775.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "301 WFA-02",
+            "material_no": "WFA-02297",
+            "description": "301 WFA-02297 WFA Wi-Fi 6E AP Reference ATS 1 0 1 EA 4,387.50 EA 4,387.50",
+            "quantity": 1.0,
+            "unit_price": 4387.5,
+            "amount": 4387.5,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "file_name": "INV 880164632509.pdf",
+  "processing_time_ms": 12714.31,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "2-Nov-26",
+        "invoice_date": "11/02/2026",
+        "invoice_value": 4743.44,
+        "currency": "USD",
+        "consignor_name": "Philips India Limited",
+        "consignee_name": "Philips India Limited",
+        "po_number": "4501458427",
+        "hs_code": "9018129190",
+        "container_number": null,
+        "gross_weight": 13.0,
+        "net_weight": 7.0,
+        "packages_count": 2,
+        "country_of_origin": null,
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "Compact, R",
+            "material_no": null,
+            "description": "Compact, RoHS 9896-067-10291 4501458427 CHN 4 3.50 6.50 1 OF2",
+            "quantity": null,
+            "unit_price": 3.5,
+            "amount": 6.5,
+            "hs_code": "4501458427",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Transducer",
+            "material_no": null,
+            "description": "Transducer, C5-1, 9896-067-14071 4501458427 CHN 4 3.50 6.50 2OF2",
+            "quantity": null,
+            "unit_price": 3.5,
+            "amount": 6.5,
+            "hs_code": "4501458427",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

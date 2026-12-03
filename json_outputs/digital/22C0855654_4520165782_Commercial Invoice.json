@@ -1,0 +1,67 @@
+{
+  "file_name": "22C0855654_4520165782_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "8910033332",
+  "invoice_date": "09/09/2026",
+  "invoice_value": 7.5,
+  "purchase_order_number": "28199",
+  "currency": "EUR",
+  "consignor_name": "THERMO FISHER SCIENTIFIC (Bremen) Gmb H THERMO",
+  "consignor_address": null,
+  "consignee_name": "THERMO TOLL ( INDIA ) LOGISTICS THERMO",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "EXW",
+  "country_of_origin": "DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "90278100",
+    "85235190",
+    "84141025"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "BRE725535",
+      "item_description": "BRE725535 Orbitrap Exploris 240 instrument",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 287.97,
+      "item_disc": null,
+      "item_value": 287.97
+    },
+    {
+      "item_no": "2",
+      "item_code": "BRE725539",
+      "item_description": "BRE725539 BioPharmaOption for Orbitrap Exploris",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 22.429,
+      "item_disc": null,
+      "item_value": 22.429
+    },
+    {
+      "item_no": "3",
+      "item_code": "BRE0003732",
+      "item_description": "BRE0003732 Accessory kit",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 7.5,
+      "item_disc": null,
+      "item_value": 7.5
+    }
+  ],
+  "doc_type": "digital"
+}

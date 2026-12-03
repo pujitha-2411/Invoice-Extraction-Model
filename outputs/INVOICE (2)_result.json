@@ -1,0 +1,95 @@
+{
+  "file_name": "INVOICE (2).pdf",
+  "processing_time_ms": 24259.57,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "6003544240",
+        "invoice_date": "10/09/26",
+        "invoice_value": 4844.85,
+        "currency": null,
+        "consignor_name": "LIMITED,MAYASHREELOGISTICSCENTRE Pvt. Ltd",
+        "consignee_name": "LIMITED,MAYASHREELOGISTICSCENTRE Pvt. Ltd",
+        "po_number": null,
+        "hs_code": "3822190090",
+        "container_number": null,
+        "gross_weight": 15.0,
+        "net_weight": 0.215,
+        "packages_count": 1,
+        "country_of_origin": "SeeBelow",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "17.55",
+            "material_no": null,
+            "description": "17.55",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.55,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "15.00",
+            "material_no": null,
+            "description": "15.00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 15.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "60.00",
+            "material_no": null,
+            "description": "60.00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 60.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "45.00",
+            "material_no": null,
+            "description": "45.00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 45.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4,844.85",
+            "material_no": null,
+            "description": "4,844.85",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 4844.85,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Wade Road",
+            "material_no": null,
+            "description": "Wade Road 10.09.2026 8717530929",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 10.09,
+            "hs_code": "8717530929",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

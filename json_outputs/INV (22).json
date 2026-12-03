@@ -1,0 +1,40 @@
+{
+  "file_name": "INV (22).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/25/2026",
+  "invoice_value": 21590.0,
+  "purchase_order_number": "4423609968",
+  "currency": "USD",
+  "consignor_name": "Honeywell Internationa Inc Honeywell Automation",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": 1.0,
+  "incoterms": "EXW",
+  "country_of_origin": "US LICENCE US",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [],
+  "cbm": 42.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "231",
+      "hs_code": null,
+      "quantity": 2.67,
+      "UOM": "PCS",
+      "unit_price": 6.28,
+      "item_disc": null,
+      "item_value": 16.78
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "file_name": "04422158AVINV_COM 1.pdf",
+  "processing_time_ms": 862.46,
+  "extracted_invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "04422158",
+        "invoice_date": "20/07/26",
+        "invoice_value": 65097.8,
+        "currency": "GBP",
+        "consignor_name": "Thermo Fisher Scientific",
+        "consignee_name": "Thermo Fisher Scientific India PVT Ltd",
+        "po_number": "6003500829",
+        "hs_code": "2909440090",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 14060.0,
+        "packages_count": null,
+        "country_of_origin": "BELGIUM"
+      }
+    }
+  ],
+  "pages_content": [
+    {
+      "page": 1,
+      "lines": [
+        "U",
+        "N",
+        "I",
+        "C",
+        "Invoice number",
+        "Invoice date (tax point)",
+        "Buyer's reference",
+        "Other reference",
+        "Seller's reference",
+        "Country of origin of goods",
+        "Country of destination",
+        "Vessel/ flight no. and date",
+        "Port/ airport of discharge",
+        "Port/ airport of loading",
+        "Place of delivery",
+        "Description",
+        "Quantity",
+        "Unit price",
+        "Amount",
+        "Invoice total",
+        "Place and date of issue",
+        "Seller (name, address, VAT reg. no.)",
+        "Item/ packages",
+        "RECHNUNG",
+        "FACTURE",
+        "FACTURA",
+        "C  SITPRO",
+        "1992",
+        "V5L",
+        "Sitpro Approved Licencee No.14",
+        "It is hereby certified that this invoice shows the actual price of the goods described, that",
+        "no other invoice has been or will be issued, and that all particulars are true and correct",
+        "Consignee",
+        "Buyer (if not consignee)",
+        "Phone:",
+        "Fax:",
+        "65097.80",
+        "We are now part of ThermoFisher Scientific and will continue",
+        "to provide Alfa Aesar chemicals and reagents for a wide span",
+        "of applications.",
+        "6003500829",
+        "General Warehouse 1204, Whse No 1",
+        "Survey No 195&196, Kandlakoya Village",
+        "Medchal Mandal, Andhra Pradesh",
+        "501401 Ranga Reddy District",
+        "INDIA",
+        "Thermo Fisher Scientific India PVT Ltd",
+        "Avocado Research Chemicals Ltd",
+        "Shore Road, Port Of Heysham Ind. Park",
+        "Heysham,Lancashire,LA3 2XY, UK",
+        "Reg.2682211 VAT no GB604412680",
+        "Thermo Fisher Scientific",
+        "GBGB12345",
+        "INDIA",
+        "BELGIUM",
+        "GBP Sterling",
+        "Terms of delivery and payment",
+        "EXW",
+        "COMMERCIAL INVOICE",
+        "2-Isopropoxyethanol,99.5%/Isopropyl glycolether(IPGE).",
+        "Tariff code: 2909440090",
+        "PO: 6003500829",
+        "Country of Origin: BELGIUM",
+        "Customer picks up from supplier-185kg drums",
+        "04422158",
+        "65,097.80",
+        "S33753.PG",
+        "1 of 1",
+        "Ranga Reddy District",
+        "Heysham 20/07/26",
+        "4.63",
+        "14060 X kilograms",
+        "Avocado Research Chemicals Ltd",
+        "S3rd Floor, 1 Ashley Road, Altrincham,",
+        "Cheshire, WA14 2DT",
+        "Reg.2682211 VAT no GB604412680",
+        "04422158",
+        "04422158",
+        "Original"
+      ],
+      "tables": [
+        [
+          [
+            "Seller(name address VATreg no) GBGB12345\n, , . .\nThermo Fisher Scientific\nAvocado Research Chemicals Ltd\nShore Road Port Of Heysham Ind Park\n, .\nFH aee xgy :.s 2h 6a 8m 2, 2L 1a 1n c Va Ash Tir ne o,L GA B3 62 0X 4Y 41, 2U h6K A ev geo .c hFa 6id 8oo R 1e 1s e V1a 4r Ac 2h C h e Gom Bi dc 6,a Al 4s 4L 1rt 2d\nR o8 n0 S R3 r d l 2o 2r W, 1 A s h Tl De ny R a l t i n 6c 8h 0am,\nC h s r e , A T\nP e: 2 o 0",
+            null,
+            null,
+            "Invoicenumber Original\n04422158",
+            null,
+            "1of1",
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            "Invoicedate(taxpoint)",
+            null,
+            "Seller'sreference\n04422158",
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            "Buyer'sreference\n6003500829",
+            null,
+            "Otherreference",
+            null
+          ],
+          [
+            "Consignee\nThermoFisherScientificIndiaPVTLtd\nGeneralWarehouse1204 WhseNo1\n,\nSurveyNo195&196 KandlakoyaVillage\n,\nMedchalMandal AndhraPradesh\n,\n501401RangaReddyDistrict\nINDIA",
+            null,
+            null,
+            "Buyer (if not consignee)",
+            null,
+            null,
+            null
+          ],
+          [
+            "WearenowpartofThermoFisherScientificandwillcontinue\ntoprovideAlfaAesarchemicalsandreagentsforawidespan\nofapplications\n.",
+            null,
+            null,
+            "",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            "Countryoforiginofgoods\nBELGIUM",
+            null,
+            "Countryofdestination\nINDIA",
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            "Termsofdeliveryandpayment\nEXW",
+            null,
+            null,
+            null
+          ],
+          [
+            "Vessel/flightno anddate\n.",
+            null,
+            "Port/airportofloading",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Port/airportofdischarge",
+            null,
+            "Placeofdelivery\nRangaReddyDistrict",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Item/packages\nS33753PG\n.",
+            "Description\n2 -Isopropoxyethanol ,99 .5%/Isopropyl glycolether(IPGE1)4\n.\nTariffcode:2909440090\nPO:6003500829\nCountryofOrigin:BELGIUM\nCustomer picks up from supplier-185kg drums",
+            null,
+            null,
+            "Quantity\n060Xkilograms",
+            "Unitprice\n463\n.",
+            "Amount\n6509780\n."
+          ],
+          [
+            "Invoicetotal\n6509780\nGBP Sterling , .\nPlaceanddateofissue\nHeysham20/07/26\nIt is hereby certified that this invoice shows the actual price of the goods described that\n,\nno other invoice has been or will be issued and that all particulars are true and correct\n,",
+            null,
+            null,
+            null,
+            null,
+            "Invoicetotal\n6509780\nGBP Sterling , .",
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            "",
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            "Placeanddateofissue\nHeysham20/07/26",
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            "",
+            null,
+            null
+          ]
+        ]
+      ]
+    }
+  ]
+}

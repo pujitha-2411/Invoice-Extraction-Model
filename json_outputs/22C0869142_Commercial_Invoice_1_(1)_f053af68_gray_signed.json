@@ -1,0 +1,41 @@
+{
+  "file_name": "22C0869142_Commercial_Invoice_1_(1)_f053af68_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr"
+  },
+  "invoice_number": "907042145",
+  "invoice_date": "2026-11-04",
+  "invoice_value": 8960.0,
+  "purchase_order_number": null,
+  "currency": "EUR",
+  "consignor_name": "Systems DMC Gmb H GERMANY Syslems DMC PHILIPS Systems DMC Gmon Kad",
+  "consignor_address": null,
+  "consignee_name": "LIMITED per import",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 10.0,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "WENK-003-5",
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 800.0,
+      "item_disc": null,
+      "item_value": 800.0
+    }
+  ]
+}

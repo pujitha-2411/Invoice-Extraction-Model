@@ -1,0 +1,30 @@
+{
+  "file_name": "INV_11zon.pdf",
+  "processing_time_ms": 79360.72,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": "rapidocr",
+      "status": "VALIDATION_ERROR",
+      "validation_errors": "3 validation errors for CommercialInvoiceSchema\ninvoice_number\n  Field required [type=missing, input_value={'invoice_date': '2026-09...nvoice_value': '522.24'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nconsignor_name\n  Field required [type=missing, input_value={'invoice_date': '2026-09...nvoice_value': '522.24'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nconsignee_name\n  Field required [type=missing, input_value={'invoice_date': '2026-09...nvoice_value': '522.24'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+      "raw_merged_fields": {
+        "invoice_date": "2026-09-16",
+        "currency": "EUR",
+        "country_of_origin": "ChinaHSCode",
+        "hs_code": "8302200090",
+        "freight_charges": "37681724",
+        "invoice_value": "522.24",
+        "tracking_id": "33148905472"
+      }
+    }
+  ]
+}

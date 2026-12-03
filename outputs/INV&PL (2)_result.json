@@ -1,0 +1,339 @@
+{
+  "file_name": "INV&PL (2).pdf",
+  "processing_time_ms": 914.13,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501610598",
+        "invoice_date": "19/09/2026",
+        "invoice_value": 553.26,
+        "currency": "EUR",
+        "consignor_name": "Commercial Invoice Dionex China Limited",
+        "consignee_name": "Thermo Fisher Scientific India Pvt. Ltd",
+        "po_number": "4501610598",
+        "hs_code": "38229000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 0.26,
+        "packages_count": null,
+        "country_of_origin": "JP",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "10",
+            "material_no": "6081.2250",
+            "description": "10 6081.2250 Corona Qualification Kit 1 EA 553.26 EUR 553.26 EUR",
+            "quantity": 1.0,
+            "unit_price": 553.26,
+            "amount": 553.26,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6751.1365",
+            "description": "10 6751.1365 VIPER TQ SST 0.13X650 MM 1 EA 0.75 EUR 0.75 EUR",
+            "quantity": 1.0,
+            "unit_price": 0.75,
+            "amount": 0.75,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6751.1335",
+            "description": "10 6751.1335 VIPER TQ SST 0.13X350 MM 2 EA 96.75 EUR 193.50 EUR",
+            "quantity": 2.0,
+            "unit_price": 96.75,
+            "amount": 193.5,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": "6751.1345",
+            "description": "20 6751.1345 VIPER TQ SST 0.13X450 MM 2 EA 100.50 EUR 201.00 EUR",
+            "quantity": 2.0,
+            "unit_price": 100.5,
+            "amount": 201.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6263.0035",
+            "description": "10 6263.0035 Tee Piece ID 0.020in f. 1/16in capillary 1 EA 68.48 EUR 68.48 EUR",
+            "quantity": 1.0,
+            "unit_price": 68.48,
+            "amount": 68.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6077.0250",
+            "description": "10 6077.0250 FLOW CELL STD, 11UL, VF/C-D4 1 EA 691.72 EUR 691.72 EUR",
+            "quantity": 1.0,
+            "unit_price": 691.72,
+            "amount": 691.72,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6040.0304",
+            "description": "10 6040.0304 SEAL RP FOR PUMP SD, 2 PCS. 2 EA 59.72 EUR 119.43 EUR",
+            "quantity": 2.0,
+            "unit_price": 59.72,
+            "amount": 119.43,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6040.0306",
+            "description": "10 6040.0306 Piston seal NP, 2 pcs. 2 EA 31.31 EUR 62.61 EUR",
+            "quantity": 2.0,
+            "unit_price": 31.31,
+            "amount": 62.61,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6041.2301",
+            "description": "10 6041.2301 Valve cartridge VQ Flex/Core U3000 RS/SD 2 EA 210.40 EUR 420.79 EUR",
+            "quantity": 2.0,
+            "unit_price": 210.4,
+            "amount": 420.79,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "VF-P20-A",
+            "description": "10 VF-P20-A QUATERNARY PUMP F 1 EA 11,653.13 EUR 11,653.13 EUR",
+            "quantity": 1.0,
+            "unit_price": 11653.13,
+            "amount": 11653.13,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": "VF-S01-A-03",
+            "description": "20 VF-S01-A-03 SYSTEM BASE VANQUISH HORIZON/FLEX 1 EA 1,296.29 EUR 1,296.29 EUR",
+            "quantity": 1.0,
+            "unit_price": 1296.29,
+            "amount": 1296.29,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": "VH-C10-A-03",
+            "description": "30 VH-C10-A-03 COLUMN COMPARTMENT H 1 EA 4,100.29 EUR 4,100.29 EUR",
+            "quantity": 1.0,
+            "unit_price": 4100.29,
+            "amount": 4100.29,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": "VC-C10-A-03",
+            "description": "40 VC-C10-A-03 COLUMN COMPARTMENT C 1 EA 2,204.16 EUR 2,204.16 EUR",
+            "quantity": 1.0,
+            "unit_price": 2204.16,
+            "amount": 2204.16,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "VC-D40-A-01",
+            "description": "10 VC-D40-A-01 VARIABLE WAVELENGTH DETECTOR C 1 EA 4,421.31 EUR 4,421.31 EUR",
+            "quantity": 1.0,
+            "unit_price": 4421.31,
+            "amount": 4421.31,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": "VF-A10-A-03",
+            "description": "30 VF-A10-A-03 SPLIT SAMPLER FT 1 EA 13,561.26 EUR 13,561.26 EUR",
+            "quantity": 1.0,
+            "unit_price": 13561.26,
+            "amount": 13561.26,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "40",
+            "material_no": "6044.5110A",
+            "description": "40 6044.5110A STATIC MIXER, 150UL, 150MPA 1 EA 242.00 EUR 242.00 EUR",
+            "quantity": 1.0,
+            "unit_price": 242.0,
+            "amount": 242.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "50",
+            "material_no": "6000.1090",
+            "description": "50 6000.1090 POWER CORD INDIA-VERSION /SA SW, 1.8M 6 EA 0.03 EUR 0.18 EUR",
+            "quantity": 6.0,
+            "unit_price": 0.03,
+            "amount": 0.18,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "80",
+            "material_no": "6732.1904",
+            "description": "80 6732.1904 Column Holder Kit, VH/VC-C10 1 EA 25.67 EUR 25.67 EUR",
+            "quantity": 1.0,
+            "unit_price": 25.67,
+            "amount": 25.67,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "90",
+            "material_no": "6261.5060",
+            "description": "90 6261.5060 VIPER TQ UNION, TITANIUM 1 EA 39.00 EUR 39.00 EUR",
+            "quantity": 1.0,
+            "unit_price": 39.0,
+            "amount": 39.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "100",
+            "material_no": "6752.1065",
+            "description": "100 6752.1065 VIPER TQ MP35N 0.10X650 MM 1 EA 174.75 EUR 174.75 EUR",
+            "quantity": 1.0,
+            "unit_price": 174.75,
+            "amount": 174.75,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "110",
+            "material_no": "6752.1035",
+            "description": "110 6752.1035 VIPER TQ MP35N 0.10X350 MM 1 EA 152.25 EUR 152.25 EUR",
+            "quantity": 1.0,
+            "unit_price": 152.25,
+            "amount": 152.25,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "120",
+            "material_no": "6751.1335",
+            "description": "120 6751.1335 VIPER TQ SST 0.13X350 MM 1 EA 96.75 EUR 96.75 EUR",
+            "quantity": 1.0,
+            "unit_price": 96.75,
+            "amount": 96.75,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6722.0550",
+            "description": "10 6722.0550 Pre-Column heater 11uL ID0.25mm TCC-3x00 1 EA 261.78 EUR 261.78 EUR",
+            "quantity": 1.0,
+            "unit_price": 261.78,
+            "amount": 261.78,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6036.2010A",
+            "description": "10 6036.2010A Workflow Kit, Vanquish Inverse Gradient 1 EA 593.25 EUR 593.25 EUR",
+            "quantity": 1.0,
+            "unit_price": 593.25,
+            "amount": 593.25,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6036.2200",
+            "description": "10 6036.2200 STRONG SOLVENT LOOP 1 EA 137.70 EUR 137.70 EUR",
+            "quantity": 1.0,
+            "unit_price": 137.7,
+            "amount": 137.7,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "20",
+            "material_no": "3323.0010",
+            "description": "20 3323.0010 OQ/PQ standards (caffeine, pyrene) 1 EA 236.71 EUR 236.71 EUR",
+            "quantity": 1.0,
+            "unit_price": 236.71,
+            "amount": 236.71,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "30",
+            "material_no": "4801.0000",
+            "description": "30 4801.0000 Installation/Qualific. HARDWARE folder 1 EA 21.33 EUR 21.33 EUR",
+            "quantity": 1.0,
+            "unit_price": 21.33,
+            "amount": 21.33,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "VH-D20-A",
+            "description": "10 VH-D20-A CHARGED AEROSOL DETECTOR H 1 EA 30,468.36 EUR 30,468.36 EUR",
+            "quantity": 1.0,
+            "unit_price": 30468.36,
+            "amount": 30468.36,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "10",
+            "material_no": "6084.8230A",
+            "description": "10 6084.8230A Corona 1010A N2 generator/compress. 230V 1 EA 11,488.62 EUR 11,488.62 EUR",
+            "quantity": 1.0,
+            "unit_price": 11488.62,
+            "amount": 11488.62,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

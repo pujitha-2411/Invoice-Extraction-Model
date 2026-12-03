@@ -1,0 +1,31 @@
+{
+  "file_name": "inv_e053af95_signed.pdf",
+  "processing_time_ms": 6328.36,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "24.11.2026",
+        "invoice_value": null,
+        "currency": "USD",
+        "consignor_name": "Honeywell Products & Solutions S.a",
+        "consignee_name": "Honeywell Automation (l)Ltd",
+        "po_number": null,
+        "hs_code": "85234910",
+        "container_number": null,
+        "gross_weight": 0.05,
+        "net_weight": 0.05,
+        "packages_count": null,
+        "country_of_origin": "BG",
+        "incoterms": "FCA",
+        "line_items": []
+      }
+    }
+  ]
+}

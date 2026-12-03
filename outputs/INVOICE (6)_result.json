@@ -1,0 +1,52 @@
+{
+  "file_name": "INVOICE (6).pdf",
+  "processing_time_ms": 6738.91,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "11/24/2026",
+        "invoice_value": 6498.75,
+        "currency": "USD",
+        "consignor_name": "CreativeFoam Corporation",
+        "consignee_name": "CreativeFoam Corporation",
+        "po_number": "4501437633",
+        "hs_code": "4501437633",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": null,
+        "line_items": [
+          {
+            "item_no": "4501437633",
+            "material_no": null,
+            "description": "4501437633 Net Tare Gross 0 6,498.75",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 6498.75,
+            "hs_code": "4501437633",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0.00 Ibs",
+            "material_no": null,
+            "description": "0.00 Ibs 0.00 Ibs 51 Ibs",
+            "quantity": null,
+            "unit_price": 0.0,
+            "amount": 0.0,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "file_name": "22C0858486_4540234393_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf"
+  },
+  "invoice_number": "4000535038",
+  "invoice_date": "17.09.2026",
+  "invoice_value": 55.647,
+  "purchase_order_number": "Global",
+  "currency": "EUR",
+  "consignor_name": "Expeditors Parir Description",
+  "consignor_address": null,
+  "consignee_name": "La-Pha-Pack Gmb H, SCIENTIFIC Packed together with Packed Order",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 325.0,
+  "net_weight": 10.0,
+  "incoterms": null,
+  "country_of_origin": "LT DE LT",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "70172000",
+    "90279000",
+    "38249996",
+    "39235010",
+    "84212980"
+  ],
+  "cbm": null,
+  "freight_charges": 55.647,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "6PMSCK601W",
+      "item_description": "6PMSCK601W 5484 373 100",
+      "hs_code": null,
+      "quantity": 0.37,
+      "UOM": "PCS",
+      "unit_price": 81.81,
+      "item_disc": null,
+      "item_value": 30.515
+    },
+    {
+      "item_no": "2",
+      "item_code": "6PMSCK601W",
+      "item_description": "6PMSCK601W 5715 231 100",
+      "hs_code": null,
+      "quantity": 0.23,
+      "UOM": "PCS",
+      "unit_price": 81.81,
+      "item_disc": null,
+      "item_value": 18.898
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 0.0,
+      "UOM": "PCS",
+      "unit_price": 410.1,
+      "item_disc": null,
+      "item_value": 1.23
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 332.1,
+      "item_disc": null,
+      "item_value": 332.1
+    },
+    {
+      "item_no": "5",
+      "item_code": "S2-15-GFV-AOAC-KIT",
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 54.8,
+      "item_disc": null,
+      "item_value": 548.0
+    },
+    {
+      "item_no": "6",
+      "item_code": "6PMSCK601W",
+      "item_description": "6PMSCK601W 100",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 81.81,
+      "item_disc": null,
+      "item_value": 81.81
+    },
+    {
+      "item_no": "7",
+      "item_code": null,
+      "item_description": "0815 50000 50000",
+      "hs_code": null,
+      "quantity": 0.05,
+      "UOM": "PCS",
+      "unit_price": 51.3,
+      "item_disc": null,
+      "item_value": 2.565
+    },
+    {
+      "item_no": "8",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 91.3,
+      "item_disc": null,
+      "item_value": 91.3
+    },
+    {
+      "item_no": "9",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 122.1,
+      "item_disc": null,
+      "item_value": 244.2
+    },
+    {
+      "item_no": "10",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 406.32,
+      "item_disc": null,
+      "item_value": 812.64
+    },
+    {
+      "item_no": "11",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 146.8,
+      "item_disc": null,
+      "item_value": 146.8
+    },
+    {
+      "item_no": "12",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 91.3,
+      "item_disc": null,
+      "item_value": 182.6
+    },
+    {
+      "item_no": "13",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 0.0,
+      "UOM": "PCS",
+      "unit_price": 55.647,
+      "item_disc": null,
+      "item_value": 0.0
+    }
+  ],
+  "doc_type": "digital"
+}

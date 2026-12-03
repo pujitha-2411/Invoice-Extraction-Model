@@ -1,0 +1,32 @@
+{
+  "file_name": "ilovepdf_merged_(53)_f053af1b_signed.pdf",
+  "processing_time_ms": 21590.04,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "19.11.2026",
+        "invoice_value": 492.18,
+        "currency": "EUR",
+        "consignor_name": "HoneywellMeasurex(lreland)Limited",
+        "consignee_name": "Eister WaterMetering Limited",
+        "po_number": "130 Camford Way",
+        "hs_code": "500032NANAKRAMGUDA-FINANCIALDISTRICT",
+        "container_number": null,
+        "gross_weight": 51.0,
+        "net_weight": 1.0,
+        "packages_count": null,
+        "country_of_origin": "Slovakia",
+        "incoterms": null,
+        "line_items": []
+      }
+    }
+  ]
+}

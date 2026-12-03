@@ -1,0 +1,42 @@
+{
+  "file_name": "INV & PL (3).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "list",
+  "invoice_date": "20260819",
+  "invoice_value": 385704.8,
+  "purchase_order_number": "70740970",
+  "currency": "CNY",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": "COMPANY OTIS",
+  "consignee_address": null,
+  "number_of_packages": 20,
+  "gross_weight": 2310.0,
+  "net_weight": 2000.0,
+  "incoterms": "EXW",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "70740970"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "GEA21310EC5",
+      "item_description": "ULTRA DRIVE GEA21310EC5 70740970",
+      "hs_code": "70740970",
+      "quantity": 20.0,
+      "UOM": "PCS",
+      "unit_price": 19285.24,
+      "item_disc": null,
+      "item_value": 385704.8
+    }
+  ]
+}

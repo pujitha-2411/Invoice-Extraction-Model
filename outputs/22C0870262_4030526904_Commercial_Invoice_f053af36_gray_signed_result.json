@@ -1,0 +1,43 @@
+{
+  "file_name": "22C0870262_4030526904_Commercial_Invoice_f053af36_gray_signed.pdf",
+  "processing_time_ms": 16766.12,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "94931151",
+        "invoice_date": "11/20/26",
+        "invoice_value": 11078.64,
+        "currency": "USD",
+        "consignor_name": "Philips India Limited",
+        "consignee_name": "Philips India Limited",
+        "po_number": "Net30Days",
+        "hs_code": "3751512200",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "BASEIDNUMBER",
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "Bothell-UN",
+            "material_no": null,
+            "description": "Bothell-UNITEDSTATES Acc0unt#:3751512200 Invoice amount: $11,078.64",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 11078.64,
+            "hs_code": "3751512200",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

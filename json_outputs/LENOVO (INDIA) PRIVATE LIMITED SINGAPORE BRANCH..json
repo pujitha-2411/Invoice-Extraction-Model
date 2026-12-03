@@ -1,0 +1,42 @@
+{
+  "file_name": "LENOVO (INDIA) PRIVATE LIMITED SINGAPORE BRANCH..PDF",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": ":HZ00197216",
+  "invoice_date": ":29-Apr-2025",
+  "invoice_value": 38024.0,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": "controlled the U.S. Government and authorized the destination for use",
+  "consignor_address": null,
+  "consignee_name": "Invoice To QUALCOMM INDIA PRIVATE LIMITED for export",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "CN",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "84713010"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "21N2S0Y901",
+      "item_description": "21N2S0Y901 T14s Snapdragon 84713010 SD_X1E 32G 512G",
+      "hs_code": "84713010",
+      "quantity": 28.0,
+      "UOM": "PCS",
+      "unit_price": 1358.0,
+      "item_disc": null,
+      "item_value": 38024.0
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "file_name": "INV&PL (6) 1.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "OI-2026-4778",
+  "invoice_date": "2-Jul-2026",
+  "invoice_value": 413.04,
+  "purchase_order_number": null,
+  "currency": "CNY",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": "Aperia",
+  "consignee_address": null,
+  "number_of_packages": 4,
+  "gross_weight": 21685.0,
+  "net_weight": 36.0,
+  "incoterms": null,
+  "country_of_origin": "Consignee",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 34931.01,
+      "item_disc": null,
+      "item_value": 139724.02
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Insurance Frieght",
+      "hs_code": null,
+      "quantity": 0.02,
+      "UOM": "PCS",
+      "unit_price": 22396.0,
+      "item_disc": null,
+      "item_value": 413.04
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "file_name": "INV_9319696536_f053af68_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": null,
+  "invoice_value": null,
+  "purchase_order_number": null,
+  "currency": null,
+  "consignor_name": "Ultrasound LTD",
+  "consignor_address": null,
+  "consignee_name": "Everett PHILIPS INDIA LTD",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP:",
+  "country_of_origin": "US",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "Assembly EAR99",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 1198.77,
+      "item_disc": null,
+      "item_value": 1198.77
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "453562134681Power SupplyVPPM",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 347.37,
+      "item_disc": null,
+      "item_value": 347.37
+    }
+  ]
+}

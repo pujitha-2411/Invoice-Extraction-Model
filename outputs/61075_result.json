@@ -1,0 +1,60 @@
+{
+  "file_name": "61075.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61075.pdf",
+        "page_sources": {
+          "page_1": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 2757.78,
+        "purchase_order_number": "AM",
+        "currency": "USD",
+        "consignor_name": "MICRON",
+        "consignor_address": null,
+        "consignee_name": "Commercial PROPERTIES PVT Ship",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 5.0,
+        "net_weight": null,
+        "incoterms": "FCA",
+        "country_of_origin": null,
+        "eccn": "3B992",
+        "container_number": null,
+        "hs_code": [
+          "137889"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 N58R probe cardJA2201130",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 1378.89,
+            "item_disc": null,
+            "item_value": 1378.89
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "002 N58R probe cardJA2201175",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 1378.89,
+            "item_disc": null,
+            "item_value": 1378.89
+          }
+        ]
+      }
+    }
+  ]
+}

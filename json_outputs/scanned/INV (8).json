@@ -1,0 +1,43 @@
+{
+  "file_name": "INV (8).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "24.11.2026",
+  "invoice_value": 92.35,
+  "purchase_order_number": "266245537/10",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 0.53,
+  "net_weight": 0.53,
+  "incoterms": "FCA",
+  "country_of_origin": "BG",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "8461285204",
+    "85234910"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "EP-HME530",
+      "item_description": "ORDERINFORMATION",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 92.35,
+      "item_disc": null,
+      "item_value": 92.35
+    }
+  ],
+  "doc_type": "scanned"
+}

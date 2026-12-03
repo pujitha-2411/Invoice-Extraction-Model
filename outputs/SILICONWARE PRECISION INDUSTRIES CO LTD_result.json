@@ -1,0 +1,33 @@
+{
+  "file_name": "SILICONWARE PRECISION INDUSTRIES CO LTD.pdf",
+  "processing_time_ms": 16822.09,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "ZKD50777",
+        "invoice_date": null,
+        "invoice_value": null,
+        "currency": "USD",
+        "consignor_name": "Siliconware Precision Industries Co.Ltd",
+        "consignee_name": "Qualcomm Global Trading Pte.Ltd",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "FCA",
+        "line_items": []
+      }
+    }
+  ]
+}

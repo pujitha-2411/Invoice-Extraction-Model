@@ -1,0 +1,40 @@
+[
+  {
+    "invoice no": "473595",
+    "invoice date": "2025-09-04",
+    "invoice value": 2112.36,
+    "consignee": "INDIA LTD",
+    "consignee address": null,
+    "consignor": "Company",
+    "consignor address": "Philips Medical Systems DMC Gmb H, Rontgenstra Be-24, 22335 HAMBURG",
+    "country of origin": "Country",
+    "unit price": null,
+    "item description": "4512-105-06073 2,112:36 2,112.36",
+    "quantity": null,
+    "item value": 2112.36,
+    "item code": null,
+    "UOM": null,
+    "hs/tariff no": "90229020",
+    "currency": "USD",
+    "incoterms": "CIP"
+  },
+  {
+    "invoice no": "907036845",
+    "invoice date": "2025-09-04",
+    "invoice value": 2112.36,
+    "consignee": "INDIA LTD",
+    "consignee address": null,
+    "consignor": "Company",
+    "consignor address": "Philips Medical Systems DMC Gmb H, Rontgenstra Be-24, 22335 HAMBURG",
+    "country of origin": "India",
+    "unit price": null,
+    "item description": null,
+    "quantity": null,
+    "item value": null,
+    "item code": null,
+    "UOM": null,
+    "hs/tariff no": "90229020",
+    "currency": "USD",
+    "incoterms": "CIP"
+  }
+]

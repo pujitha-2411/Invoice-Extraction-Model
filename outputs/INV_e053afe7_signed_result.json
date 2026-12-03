@@ -1,0 +1,83 @@
+{
+  "file_name": "INV_e053afe7_signed.pdf",
+  "processing_time_ms": 13143.47,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "11/25/2026",
+        "invoice_value": 3946.47,
+        "currency": "USD",
+        "consignor_name": "Honeywell Internationa Inc",
+        "consignee_name": "Hqneywell Automation Ltd",
+        "po_number": "4423609968",
+        "hs_code": "8536509055",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "LICENCE",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "002 2HM19-",
+            "material_no": "2HM19-5",
+            "description": "002 2HM19-5 8536.50.9055 EAR99 US 40 EA 135.11875 5,40.75",
+            "quantity": 40.0,
+            "unit_price": null,
+            "amount": 5.4,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "004",
+            "material_no": null,
+            "description": "004 7EA 123527143 864.69",
+            "quantity": 7.0,
+            "unit_price": null,
+            "amount": 864.69,
+            "hs_code": "123527143",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "005 11TW1-",
+            "material_no": "11TW1-2",
+            "description": "005 11TW1-2 8536.50.9065 EAR99 US 250 EA 15.78588 3,946.47",
+            "quantity": 250.0,
+            "unit_price": null,
+            "amount": 3946.47,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "006",
+            "material_no": "AML32FBC4AD",
+            "description": "006 AML32FBC4AD 8536.50.9035 EAR99 US 100EA 13.8588 1.385.88",
+            "quantity": 100.0,
+            "unit_price": null,
+            "amount": 385.88,
+            "hs_code": null,
+            "country_of_origin": "US"
+          },
+          {
+            "item_no": "007",
+            "material_no": "1EN76-R",
+            "description": "007 1EN76-R 8536.50.9055 EAR99 US 1 EA 260.40 260.40",
+            "quantity": 1.0,
+            "unit_price": 260.4,
+            "amount": 260.4,
+            "hs_code": null,
+            "country_of_origin": "US"
+          }
+        ]
+      }
+    }
+  ]
+}

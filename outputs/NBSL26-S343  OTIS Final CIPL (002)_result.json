@@ -1,0 +1,30 @@
+{
+  "file_name": "NBSL26-S343  OTIS Final CIPL (002).pdf",
+  "processing_time_ms": 1598.63,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "NBSL26-S343",
+        "invoice_date": "20-Sep-26",
+        "invoice_value": 5796.3,
+        "currency": "CNY",
+        "consignor_name": "Otis Elevator Company (I). 20-Sep-26",
+        "consignee_name": "Otis Elevator Company",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": 294,
+        "country_of_origin": null
+      }
+    }
+  ]
+}

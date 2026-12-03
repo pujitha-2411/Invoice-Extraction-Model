@@ -1,0 +1,42 @@
+{
+  "file_name": "2060983024_INV_20261126_6485.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": "9062705687",
+  "invoice_date": "26/11/2026",
+  "invoice_value": 38642.48,
+  "purchase_order_number": "4523139924",
+  "currency": null,
+  "consignor_name": "PHILIPS INDIA LIMITED",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": null,
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "90181300"
+  ],
+  "cbm": null,
+  "freight_charges": 94.24,
+  "tracking_id": "2060983024",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "459801290892",
+      "hs_code": null,
+      "quantity": 7.71,
+      "UOM": "PCS",
+      "unit_price": 5.0,
+      "item_disc": null,
+      "item_value": 38.548
+    }
+  ],
+  "doc_type": "scanned"
+}

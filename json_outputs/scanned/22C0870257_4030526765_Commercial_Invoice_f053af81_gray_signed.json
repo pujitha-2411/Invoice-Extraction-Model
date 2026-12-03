@@ -1,0 +1,45 @@
+{
+  "file_name": "22C0870257_4030526765_Commercial_Invoice_f053af81_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "94930272",
+  "invoice_date": "11/09/26",
+  "invoice_value": 3145.32,
+  "purchase_order_number": "23737906",
+  "currency": "USD",
+  "consignor_name": "PHILIPS LIMITED Ultrasound LLC PHILIPS INDIA",
+  "consignor_address": null,
+  "consignee_name": "INDIA LIMITED",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": "BASEIDNUMBER TW US",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "314532",
+    "182915",
+    "599299"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "gross net",
+      "hs_code": null,
+      "quantity": 0.7,
+      "UOM": "PCS",
+      "unit_price": 0.91,
+      "item_disc": null,
+      "item_value": 0.64
+    }
+  ],
+  "doc_type": "scanned"
+}

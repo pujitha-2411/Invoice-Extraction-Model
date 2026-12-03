@@ -1,0 +1,96 @@
+{
+  "file_name": "INV & PL (2).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": "OI-2026-5075",
+  "invoice_date": "22-Sep-2026",
+  "invoice_value": 10619.41,
+  "purchase_order_number": "No.:",
+  "currency": "CNY",
+  "consignor_name": "Pacific DEVELOPMENT CO",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 5,
+  "gross_weight": 148970.0,
+  "net_weight": 375.0,
+  "incoterms": "CIF",
+  "country_of_origin": "Consignee Package",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "52N2E171",
+      "item_description": "52N2E171",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 737427.23,
+      "item_disc": null,
+      "item_value": 737427.23
+    },
+    {
+      "item_no": "2",
+      "item_code": "52N2E172",
+      "item_description": "52N2E172",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 736345.31,
+      "item_disc": null,
+      "item_value": 736345.31
+    },
+    {
+      "item_no": "3",
+      "item_code": "52N2E173",
+      "item_description": "52N2E173",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 742194.47,
+      "item_disc": null,
+      "item_value": 742194.47
+    },
+    {
+      "item_no": "4",
+      "item_code": "52N2E174",
+      "item_description": "52N2E174",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 756800.39,
+      "item_disc": null,
+      "item_value": 756800.39
+    },
+    {
+      "item_no": "5",
+      "item_code": "52N2E175",
+      "item_description": "52N2E175",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 766981.12,
+      "item_disc": null,
+      "item_value": 766981.12
+    },
+    {
+      "item_no": "6",
+      "item_code": null,
+      "item_description": "Insurance Frieght",
+      "hs_code": null,
+      "quantity": 0.32,
+      "UOM": "PCS",
+      "unit_price": 33195.0,
+      "item_disc": null,
+      "item_value": 10619.41
+    }
+  ],
+  "doc_type": "mixed"
+}

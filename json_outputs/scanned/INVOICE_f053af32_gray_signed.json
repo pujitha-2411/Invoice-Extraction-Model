@@ -1,0 +1,53 @@
+{
+  "file_name": "INVOICE_f053af32_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/24/2026",
+  "invoice_value": 6498.75,
+  "purchase_order_number": "4501437633",
+  "currency": "USD",
+  "consignor_name": "CREATVE Bremen, IN 46506 FOAN",
+  "consignor_address": "USA Phone 574 546-4238 CORPORATION Fax 574 546-5093 Commercial Invoice Exporter/Supplier",
+  "consignee_name": "Creative Foam Corporation",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "EXW",
+  "country_of_origin": "Country",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "649875"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "Box Customer Part Patient 459801293031 Support NGB",
+      "hs_code": null,
+      "quantity": 259.95,
+      "UOM": "PCS",
+      "unit_price": 25.0,
+      "item_disc": null,
+      "item_value": 6498.75
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Ibs Ibs Ibs",
+      "hs_code": null,
+      "quantity": null,
+      "UOM": "PCS",
+      "unit_price": 0.0,
+      "item_disc": null,
+      "item_value": 0.0
+    }
+  ],
+  "doc_type": "scanned"
+}

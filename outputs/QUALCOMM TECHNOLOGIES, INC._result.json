@@ -1,0 +1,53 @@
+{
+  "file_name": "QUALCOMM TECHNOLOGIES, INC..pdf",
+  "processing_time_ms": 125.06,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "10899068729",
+        "invoice_date": "13-May-2025",
+        "invoice_value": 700.16,
+        "currency": "USD",
+        "consignor_name": "Qualcomm Technologies, Inc",
+        "consignee_name": "QUALCOMM India Private Limited",
+        "po_number": null,
+        "hs_code": "042888",
+        "container_number": "RITM4728261",
+        "gross_weight": 0.8,
+        "net_weight": 0.026805,
+        "packages_count": 1,
+        "country_of_origin": "JP",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "1.0",
+            "material_no": null,
+            "description": "1.0 RITM4728261 0.026805 0.42888 16 23.460000 375.36",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 375.36,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2.0",
+            "material_no": null,
+            "description": "2.0 RITM4728261 0.023195 0.37112 16 20.300000 324.80",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 324.8,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

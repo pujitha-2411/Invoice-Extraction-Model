@@ -1,0 +1,33 @@
+{
+  "file_name": "MINI-CIRCUITS.PDF",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr",
+    "page_3": "rapidocr",
+    "page_4": "rapidocr"
+  },
+  "invoice_number": "700302",
+  "invoice_date": null,
+  "invoice_value": null,
+  "purchase_order_number": null,
+  "currency": null,
+  "consignor_name": "QUALCOMM PRIVATE . LIMITED",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "EXW",
+  "country_of_origin": "IN",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "223220"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "1119458756",
+  "line_items": [],
+  "doc_type": "scanned"
+}

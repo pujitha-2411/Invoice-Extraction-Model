@@ -1,0 +1,42 @@
+{
+  "file_name": "4979351613_INV__e053af7c_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": "9062697258",
+  "invoice_date": "25/11/2026",
+  "invoice_value": 925.58,
+  "purchase_order_number": "4523136725",
+  "currency": null,
+  "consignor_name": "PHILIPSELECTRONICSSINGAPOREPTEL",
+  "consignor_address": "622LORONG1.TOAPAYOH WEBSITE:WWW.PHILIPS.COM.SG SINGAPORE319763 SG Fax:(65)6255-4853",
+  "consignee_name": "PHILIPS INDIA LIMITED",
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "CIP",
+  "country_of_origin": "US",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "85371099"
+  ],
+  "cbm": null,
+  "freight_charges": 33.31,
+  "tracking_id": "4979351613",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "453561927574",
+      "hs_code": null,
+      "quantity": 130.18,
+      "UOM": "PCS",
+      "unit_price": 7.11,
+      "item_disc": null,
+      "item_value": 925.58
+    }
+  ],
+  "doc_type": "scanned"
+}

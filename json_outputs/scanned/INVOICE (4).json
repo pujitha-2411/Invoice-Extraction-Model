@@ -1,0 +1,44 @@
+{
+  "file_name": "INVOICE (4).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": "9062713831",
+  "invoice_date": "26/11/2026",
+  "invoice_value": 6672.85,
+  "purchase_order_number": "4523142826",
+  "currency": "USD",
+  "consignor_name": "PHILIPS INDIA LIMITED",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "NL",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "661076",
+    "90229090",
+    "667285"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "2060980213",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "459800858162",
+      "hs_code": null,
+      "quantity": 440.72,
+      "UOM": "PCS",
+      "unit_price": 15.0,
+      "item_disc": null,
+      "item_value": 6610.76
+    }
+  ],
+  "doc_type": "scanned"
+}

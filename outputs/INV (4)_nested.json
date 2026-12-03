@@ -1,0 +1,37 @@
+[
+  {
+    "invoice no": null,
+    "invoice date": "2025-08-29",
+    "invoice value": 2747.15,
+    "consignee": "PHILIPS INDIA LIMITED",
+    "consignee address": "Old Mumbai PUNE Highway, PIMPRI MAHARASHTRA, 1030, HA Oirschot, A 5, 1",
+    "consignor": "PHILIPS LTD",
+    "consignor address": "Country of destination, INDIA",
+    "country of origin": "CN",
+    "hs/tariff no": "90229020",
+    "currency": "USD",
+    "incoterms": "CIP",
+    "line items": [
+      {
+        "item code": "4598-016-05921",
+        "item description": "4598-016-05921 5 247.75 1,238.75",
+        "quantity": 5.0,
+        "UOM": "NOS",
+        "unit price": 247.75,
+        "item value": 1238.75,
+        "hs/tariff no": "90229020",
+        "country of origin": "CN"
+      },
+      {
+        "item code": "4598-016-05681",
+        "item description": "4598-016-05681 5 301.68 1,508.40",
+        "quantity": 5.0,
+        "UOM": "NOS",
+        "unit price": 301.68,
+        "item value": 1508.4,
+        "hs/tariff no": "90229020",
+        "country of origin": "CN"
+      }
+    ]
+  }
+]

@@ -1,0 +1,242 @@
+{
+  "file_name": "INV_compressed (15).pdf",
+  "processing_time_ms": 20474.03,
+  "total_invoices_found": 10,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515891",
+        "invoice_date": "09/17/2026",
+        "invoice_value": 127.51,
+        "currency": "USD",
+        "consignor_name": "9200515891 09/17/2026 0000000000 THERMO FISHER SCIENTIFIC (SHANGHAI)",
+        "consignee_name": "address 4501608702 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": "0000000000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515890",
+        "invoice_date": "09/17/2026",
+        "invoice_value": 18079.15,
+        "currency": "USD",
+        "consignor_name": "9200515890 09/17/2026 18,079.15 THERMO FISHER SCIENTIFIC",
+        "consignee_name": "address 4501608702 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "CN"
+      }
+    },
+    {
+      "pages": [
+        3
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515888",
+        "invoice_date": "09/17/2026",
+        "invoice_value": 18079.15,
+        "currency": "USD",
+        "consignor_name": "9200515888 09/17/2026 18,079.15 THERMO FISHER",
+        "consignee_name": "address 4501608710 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "CN"
+      }
+    },
+    {
+      "pages": [
+        4
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515889",
+        "invoice_date": "09/17/2026",
+        "invoice_value": 127.51,
+        "currency": "USD",
+        "consignor_name": "9200515889 09/17/2026 0000000000 THERMO FISHER SCIENTIFIC (SHANGHAI)",
+        "consignee_name": "address 4501608710 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": "0000000000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        5
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515887",
+        "invoice_date": "09/16/2026",
+        "invoice_value": 127.51,
+        "currency": "USD",
+        "consignor_name": "9200515887 09/16/2026 FISHER SCIENTIFIC (SHANGHAI)",
+        "consignee_name": "address 4501601474 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": "0000000000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        6
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515886",
+        "invoice_date": "09/16/2026",
+        "invoice_value": 18079.15,
+        "currency": "USD",
+        "consignor_name": "9200515886 09/16/2026 18,079.15 THERMO FISHER",
+        "consignee_name": "address 4501601474 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "CN"
+      }
+    },
+    {
+      "pages": [
+        7
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515885",
+        "invoice_date": "09/16/2026",
+        "invoice_value": 127.51,
+        "currency": "USD",
+        "consignor_name": "9200515885 09/16/2026 FISHER SCIENTIFIC (SHANGHAI)",
+        "consignee_name": "address 4501569793 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": "0000000000",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE"
+      }
+    },
+    {
+      "pages": [
+        8
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515884",
+        "invoice_date": "09/16/2026",
+        "invoice_value": 18079.15,
+        "currency": "USD",
+        "consignor_name": "9200515884 09/16/2026 18,079.15 THERMO FISHER SCIENTIFIC",
+        "consignee_name": "address 4501569793 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "CN"
+      }
+    },
+    {
+      "pages": [
+        9
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515882",
+        "invoice_date": "09/16/2026",
+        "invoice_value": 18079.15,
+        "currency": "USD",
+        "consignor_name": "9200515882 09/16/2026 18,079.15",
+        "consignee_name": "address 4501601826 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "CN"
+      }
+    },
+    {
+      "pages": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "9200515883",
+        "invoice_date": "09/16/2026",
+        "invoice_value": 127.51,
+        "currency": "USD",
+        "consignor_name": "9200515883 09/16/2026 FISHER SCIENTIFIC (SHANGHAI)",
+        "consignee_name": "address 4501601826 Thermo TOLL (INDIA) Fisher LOGISTICS Scientific PVT.",
+        "po_number": "4501608702",
+        "hs_code": "0000000000",
+        "container_number": null,
+        "gross_weight": 130.3,
+        "net_weight": 101.0,
+        "packages_count": 2,
+        "country_of_origin": "DE"
+      }
+    }
+  ]
+}

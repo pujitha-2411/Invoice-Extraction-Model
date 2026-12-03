@@ -1,0 +1,59 @@
+{
+  "file_name": "61950.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61950.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf"
+        },
+        "invoice_number": "end-user(s)",
+        "invoice_date": null,
+        "invoice_value": 200.0,
+        "purchase_order_number": null,
+        "currency": "USD",
+        "consignor_name": "TECHNOLOGY INC MICRON use the ultimate consignee",
+        "consignor_address": null,
+        "consignee_name": "Ship",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 12.0,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 UPBx board",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 100.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "002 UPBx timingcal board",
+            "hs_code": null,
+            "quantity": 1.0,
+            "UOM": "PCS",
+            "unit_price": 100.0,
+            "item_disc": null,
+            "item_value": 100.0
+          }
+        ]
+      }
+    }
+  ]
+}

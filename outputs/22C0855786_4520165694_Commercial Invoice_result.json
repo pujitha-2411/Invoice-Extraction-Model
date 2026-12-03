@@ -1,0 +1,113 @@
+{
+  "file_name": "22C0855786_4520165694_Commercial Invoice.pdf",
+  "processing_time_ms": 119.83,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "4501599436",
+        "invoice_date": "27/08/2026",
+        "invoice_value": 75019.48,
+        "currency": "EUR",
+        "consignor_name": "Thermo Fisher Scientific (Bremen) GmbH",
+        "consignee_name": "TOLL (INDIA) LOGISTICS PVT. LTD",
+        "po_number": "Bremen 28199",
+        "hs_code": "90278100",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "DE",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": "BRE731455A",
+            "description": "1 BRE731455A iCAP MSX-500 CR2 AG0- with XS 1 EA 75.019,48 EUR 75.019,48 EUR",
+            "quantity": 1.0,
+            "unit_price": 75019.48,
+            "amount": 75019.48,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2",
+            "material_no": "BRE0062795",
+            "description": "2 BRE0062795 Labtech Chiller H150-3000N 230 V 50/60Hz 1 EA 4.169,56 EUR 4.169,56 EUR",
+            "quantity": 1.0,
+            "unit_price": 4169.56,
+            "amount": 4169.56,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "3",
+            "material_no": "BRE0065577",
+            "description": "3 BRE0065577 LabTech H150-3000 CONN KIT 1 EA 261,19 EUR 261,19 EUR",
+            "quantity": 1.0,
+            "unit_price": 261.19,
+            "amount": 261.19,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "4",
+            "material_no": "BRE0033157",
+            "description": "4 BRE0033157 iCAP MX Inst kit PC/Mon, SIS, Oil FVP 1 EA 8.550,23 EUR 8.550,23 EUR",
+            "quantity": 1.0,
+            "unit_price": 8550.23,
+            "amount": 8550.23,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "5",
+            "material_no": "BRE0064648",
+            "description": "5 BRE0064648 Qtegra for iCAP MSX Series SW/Lic. Pack 1 EA 3.576,44 EUR 3.576,44 EUR",
+            "quantity": 1.0,
+            "unit_price": 3576.44,
+            "amount": 3576.44,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "6",
+            "material_no": "BRE0034170",
+            "description": "6 BRE0034170 iCAP MX CountKit IN/ZA 1 EA 60,92 EUR 60,92 EUR",
+            "quantity": 1.0,
+            "unit_price": 60.92,
+            "amount": 60.92,
+            "hs_code": null,
+            "country_of_origin": "IN"
+          },
+          {
+            "item_no": "7",
+            "material_no": "BRE0064559",
+            "description": "7 BRE0064559 iCAP MX Acid Resistance Kit 1 EA 5.136,40 EUR 5.136,40 EUR",
+            "quantity": 1.0,
+            "unit_price": 5136.4,
+            "amount": 5136.4,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "8",
+            "material_no": "BRE0065066",
+            "description": "8 BRE0065066 Qualification Kit - iCAP MX Series 1 EA 1.725,00 EUR 1.725,00 EUR",
+            "quantity": 1.0,
+            "unit_price": 1725.0,
+            "amount": 1725.0,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

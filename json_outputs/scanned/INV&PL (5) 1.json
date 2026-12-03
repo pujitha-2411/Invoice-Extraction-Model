@@ -1,0 +1,76 @@
+{
+  "file_name": "INV&PL (5) 1.pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": "OI-260700053",
+  "invoice_date": "2026-07-03",
+  "invoice_value": 699391.93,
+  "purchase_order_number": null,
+  "currency": "CNY",
+  "consignor_name": "International Asia Pacific",
+  "consignor_address": null,
+  "consignee_name": "ELECTRIC",
+  "consignee_address": null,
+  "number_of_packages": 3,
+  "gross_weight": 41608.0,
+  "net_weight": 123.0,
+  "incoterms": null,
+  "country_of_origin": "Consignee",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "221925"
+  ],
+  "cbm": null,
+  "freight_charges": 65412.72,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "52N1X443",
+      "item_description": "52N1X443",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 209226.77,
+      "item_disc": null,
+      "item_value": 209226.77
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 211266.6,
+      "item_disc": null,
+      "item_value": 422533.2
+    },
+    {
+      "item_no": "3",
+      "item_code": "52N1X443",
+      "item_description": "52N1X443",
+      "hs_code": null,
+      "quantity": 1.11,
+      "UOM": "PCS",
+      "unit_price": 13636.0,
+      "item_disc": null,
+      "item_value": 15082.0
+    },
+    {
+      "item_no": "4",
+      "item_code": null,
+      "item_description": null,
+      "hs_code": null,
+      "quantity": 1.11,
+      "UOM": "PCS",
+      "unit_price": 27972.0,
+      "item_disc": null,
+      "item_value": 31070.0
+    }
+  ],
+  "doc_type": "scanned"
+}

@@ -1,0 +1,862 @@
+{
+  "file_name": "INV-52419.pdf",
+  "processing_time_ms": 1424.63,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "0021759527",
+        "invoice_date": "17.08.26",
+        "invoice_value": 439.84,
+        "currency": "EUR",
+        "consignor_name": "Honeywell Measurex (Ireland) Limited",
+        "consignee_name": "Eclipse Combustion Pvt. Ltd",
+        "po_number": "4423623248",
+        "hs_code": "90268020",
+        "container_number": null,
+        "gross_weight": 163000.0,
+        "net_weight": 90268020.0,
+        "packages_count": null,
+        "country_of_origin": "Expeditors",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224976 dd. 17.08.26 Your order date: 17.07.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 17.07,
+            "hs_code": "31224976",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41108098 dd. 17.07.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.07,
+            "hs_code": "41108098",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0100",
+            "material_no": null,
+            "description": "0100 4,00 74960730 439,84",
+            "quantity": null,
+            "unit_price": 4.0,
+            "amount": 439.84,
+            "hs_code": "74960730",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224976 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224976",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224977 dd. 17.08.26 Your order date: 02.06.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 2.06,
+            "hs_code": "31224977",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41104689 dd. 02.06.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 2.06,
+            "hs_code": "41104689",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0110",
+            "material_no": null,
+            "description": "0110 1,00 03155005 48,06",
+            "quantity": null,
+            "unit_price": 1.0,
+            "amount": 48.06,
+            "hs_code": "03155005",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0120",
+            "material_no": null,
+            "description": "0120 1,00 03155028 50,58",
+            "quantity": null,
+            "unit_price": 1.0,
+            "amount": 50.58,
+            "hs_code": "03155028",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224977 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224977",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224978 dd. 17.08.26 Your order date: 14.07.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 14.07,
+            "hs_code": "31224978",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41107869 dd. 14.07.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 14.07,
+            "hs_code": "41107869",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0150",
+            "material_no": null,
+            "description": "0150 5,00 75457583 146,65",
+            "quantity": null,
+            "unit_price": 5.0,
+            "amount": 146.65,
+            "hs_code": "75457583",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224978 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224978",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0180",
+            "material_no": null,
+            "description": "0180 2,00 88014331 298,26",
+            "quantity": null,
+            "unit_price": 2.0,
+            "amount": 298.26,
+            "hs_code": "88014331",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0181",
+            "material_no": null,
+            "description": "0181 1,00 74924605 142,31",
+            "quantity": null,
+            "unit_price": 1.0,
+            "amount": 142.31,
+            "hs_code": "74924605",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224978 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224978",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224979 dd. 17.08.26 Your order date: 03.07.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 3.07,
+            "hs_code": "31224979",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41107211 dd. 04.07.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 4.07,
+            "hs_code": "41107211",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0170",
+            "material_no": null,
+            "description": "0170 1,00 88000005 115,33",
+            "quantity": null,
+            "unit_price": 1.0,
+            "amount": 115.33,
+            "hs_code": "88000005",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224979 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224979",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224980 dd. 17.08.26 Your order date: 10.07.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 10.07,
+            "hs_code": "31224980",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41107652 dd. 10.07.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 10.07,
+            "hs_code": "41107652",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0200",
+            "material_no": null,
+            "description": "0200 4,00 88000034 627,24",
+            "quantity": null,
+            "unit_price": 4.0,
+            "amount": 627.24,
+            "hs_code": "88000034",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224980 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224980",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224981 dd. 17.08.26 Your order date: 06.08.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 6.08,
+            "hs_code": "31224981",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41109498 dd. 06.08.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 6.08,
+            "hs_code": "41109498",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0220",
+            "material_no": null,
+            "description": "0220 6,00 03155036 328,14",
+            "quantity": null,
+            "unit_price": 6.0,
+            "amount": 328.14,
+            "hs_code": "03155036",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224981 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224981",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224982 dd. 17.08.26 Your order date: 12.08.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 12.08,
+            "hs_code": "31224982",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41109778 dd. 12.08.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 12.08,
+            "hs_code": "41109778",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0330",
+            "material_no": null,
+            "description": "0330 5,00 03262043 350,35",
+            "quantity": null,
+            "unit_price": 5.0,
+            "amount": 350.35,
+            "hs_code": "03262043",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224982 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224982",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224983 dd. 17.08.26 Your order date: 25.07.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 25.07,
+            "hs_code": "31224983",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759655 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759655",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41108670 dd. 25.07.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 25.07,
+            "hs_code": "41108670",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0030",
+            "material_no": null,
+            "description": "0030 2,00 21106221 262,44",
+            "quantity": null,
+            "unit_price": 2.0,
+            "amount": 262.44,
+            "hs_code": "21106221",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224983 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224983",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224984 dd. 17.08.26 Your order date: 07.06.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 7.06,
+            "hs_code": "31224984",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759655 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759655",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41105029 dd. 07.06.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 7.06,
+            "hs_code": "41105029",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0040",
+            "material_no": null,
+            "description": "0040 3,00 84008014 3.254,04",
+            "quantity": null,
+            "unit_price": 3.0,
+            "amount": 3254.04,
+            "hs_code": "84008014",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0041",
+            "material_no": null,
+            "description": "0041 3,00 35445303 14,34",
+            "quantity": null,
+            "unit_price": 3.0,
+            "amount": 14.34,
+            "hs_code": "35445303",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224984 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224984",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224985 dd. 17.08.26 Your order date: 25.05.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 25.05,
+            "hs_code": "31224985",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759655 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759655",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41104054 dd. 25.05.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 25.05,
+            "hs_code": "41104054",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0110",
+            "material_no": null,
+            "description": "0110 7,00 21803354 3.230,92",
+            "quantity": null,
+            "unit_price": 7.0,
+            "amount": 3230.92,
+            "hs_code": "21803354",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224985 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224985",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224971 dd. 17.08.26 Your order date: 08.07.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 8.07,
+            "hs_code": "31224971",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41107968 dd. 15.07.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 15.07,
+            "hs_code": "41107968",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0010",
+            "material_no": null,
+            "description": "0010 24,00 03155043 1.960,80",
+            "quantity": null,
+            "unit_price": 24.0,
+            "amount": 1960.8,
+            "hs_code": "03155043",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224971 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224971",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224972 dd. 17.08.26 Your order date: 13.04.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 13.04,
+            "hs_code": "31224972",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41101637 dd. 22.04.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 22.04,
+            "hs_code": "41101637",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0012",
+            "material_no": null,
+            "description": "0012 30,00 84368000 4.093,50",
+            "quantity": null,
+            "unit_price": 30.0,
+            "amount": 4093.5,
+            "hs_code": "84368000",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224972 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224972",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224973 dd. 17.08.26 Your order date: 20.07.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 20.07,
+            "hs_code": "31224973",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41108194 dd. 20.07.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 20.07,
+            "hs_code": "41108194",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0040",
+            "material_no": null,
+            "description": "0040 1,00 84447033 30,91",
+            "quantity": null,
+            "unit_price": 1.0,
+            "amount": 30.91,
+            "hs_code": "84447033",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224973 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224973",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224974 dd. 17.08.26 Your order date: 30.06.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 30.06,
+            "hs_code": "31224974",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41106887 dd. 30.06.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 30.06,
+            "hs_code": "41106887",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0060",
+            "material_no": null,
+            "description": "0060 1,00 75455109 22,80",
+            "quantity": null,
+            "unit_price": 1.0,
+            "amount": 22.8,
+            "hs_code": "75455109",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224974 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224974",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224975 dd. 17.08.26 Your order date: 25.06.26",
+            "quantity": null,
+            "unit_price": 17.08,
+            "amount": 25.06,
+            "hs_code": "31224975",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Delivery n",
+            "material_no": null,
+            "description": "Delivery note: 21759527 dd. 13.08.26 Your customer no: 71517",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 13.08,
+            "hs_code": "21759527",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Confirm. n",
+            "material_no": null,
+            "description": "Confirm. no.: 41106554 dd. 25.06.26 Official in charge: Ravi Kumar",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 25.06,
+            "hs_code": "41106554",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "0090",
+            "material_no": null,
+            "description": "0090 2,00 88000089 230,66",
+            "quantity": null,
+            "unit_price": 2.0,
+            "amount": 230.66,
+            "hs_code": "88000089",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Invoice no",
+            "material_no": null,
+            "description": "Invoice no: 31224975 dd. 17.08.26",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 17.08,
+            "hs_code": "31224975",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

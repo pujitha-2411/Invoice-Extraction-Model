@@ -1,0 +1,31 @@
+{
+  "file_name": "INV 9 1.pdf",
+  "processing_time_ms": 14118.58,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "0000154480",
+        "invoice_date": "01/06/2025",
+        "invoice_value": null,
+        "currency": "USD",
+        "consignor_name": "Sustain Properties Pvt. Ltd",
+        "consignee_name": "Sustain Properties Pvt. Ltd",
+        "po_number": "074377",
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "FOB"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "file_name": "001534313174.INV.STR.HPS.CST.20261125.162939.20261125.094129.37418.PDF",
+  "processing_time_ms": 12635.01,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "HK-IN-20261112401-T824",
+        "invoice_date": null,
+        "invoice_value": 4500.0,
+        "currency": "USD",
+        "consignor_name": "LONGCHEERTELECOMMUNICATION(H.K.)LIMITED",
+        "consignee_name": "Qualcomm India Private Limited",
+        "po_number": null,
+        "hs_code": "85437019",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "Vietnam",
+        "incoterms": "FCA",
+        "line_items": [
+          {
+            "item_no": "1",
+            "material_no": null,
+            "description": "1 Orb Pro 6830AA031168 12GB_ROM 256GB 11 $300.00 $3,300.00 HS CODE: 85437019",
+            "quantity": null,
+            "unit_price": 300.0,
+            "amount": 3300.0,
+            "hs_code": "85437019",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "Orb Pro",
+            "material_no": null,
+            "description": "Orb Pro 6830AA031160 12GB_ROM 256GB $300.00 $1,200.00 HS CODE: 85437019",
+            "quantity": null,
+            "unit_price": 300.0,
+            "amount": 1200.0,
+            "hs_code": "85437019",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

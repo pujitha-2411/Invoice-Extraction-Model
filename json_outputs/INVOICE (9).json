@@ -1,0 +1,27 @@
+{
+  "file_name": "INVOICE (9).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/20/2026",
+  "invoice_value": 1081.5,
+  "purchase_order_number": "4501359257",
+  "currency": null,
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": 0.0,
+  "tracking_id": null,
+  "line_items": []
+}

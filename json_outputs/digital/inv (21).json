@@ -1,0 +1,161 @@
+{
+  "file_name": "inv (21).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf"
+  },
+  "invoice_number": "-",
+  "invoice_date": "09/16/26",
+  "invoice_value": 8027.51,
+  "purchase_order_number": null,
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": "ELEVATOR COMPANY OTIS COMPANY OTIS ELEVATOR OTIS ELEVATOR COMPANY",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": "SUBTOTAL:",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [
+    "26139400",
+    "26189038",
+    "26198236",
+    "368116",
+    "121716",
+    "737371",
+    "802751",
+    "540228"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "26068474D",
+      "item_description": "26068474D 194B2",
+      "hs_code": null,
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 30.19,
+      "item_disc": null,
+      "item_value": 90.57
+    },
+    {
+      "item_no": "2",
+      "item_code": "XDA23505B981-0",
+      "item_description": "26139400",
+      "hs_code": "26139400",
+      "quantity": 7.0,
+      "UOM": "PCS",
+      "unit_price": 525.88,
+      "item_disc": null,
+      "item_value": 3681.16
+    },
+    {
+      "item_no": "3",
+      "item_code": "26149135F",
+      "item_description": "26149135F 194B2",
+      "hs_code": null,
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 30.19,
+      "item_disc": null,
+      "item_value": 90.57
+    },
+    {
+      "item_no": "4",
+      "item_code": "26149135G",
+      "item_description": "26149135G 194B2",
+      "hs_code": null,
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 30.19,
+      "item_disc": null,
+      "item_value": 90.57
+    },
+    {
+      "item_no": "5",
+      "item_code": "26152864A",
+      "item_description": "26152864A",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 109.36,
+      "item_disc": null,
+      "item_value": 109.36
+    },
+    {
+      "item_no": "6",
+      "item_code": "26152864F",
+      "item_description": "26152864F",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 503.96,
+      "item_disc": null,
+      "item_value": 503.96
+    },
+    {
+      "item_no": "7",
+      "item_code": "26183518A",
+      "item_description": "26183518A",
+      "hs_code": null,
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 305.78,
+      "item_disc": null,
+      "item_value": 611.56
+    },
+    {
+      "item_no": "8",
+      "item_code": "HAA23501C996-1-1-1",
+      "item_description": "26189038",
+      "hs_code": "26189038",
+      "quantity": 3.0,
+      "UOM": "PCS",
+      "unit_price": 405.72,
+      "item_disc": null,
+      "item_value": 1217.16
+    },
+    {
+      "item_no": "9",
+      "item_code": "AAA456YS2",
+      "item_description": "26198236 AAA456YS2",
+      "hs_code": "26198236",
+      "quantity": 10.0,
+      "UOM": "PCS",
+      "unit_price": 8.01,
+      "item_disc": null,
+      "item_value": 80.1
+    },
+    {
+      "item_no": "10",
+      "item_code": "AAA639DL8",
+      "item_description": "26198236 AAA639DL8",
+      "hs_code": "26198236",
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 262.71,
+      "item_disc": null,
+      "item_value": 525.42
+    },
+    {
+      "item_no": "11",
+      "item_code": "HAA29501P8-SS4",
+      "item_description": "26198236",
+      "hs_code": "26198236",
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 186.64,
+      "item_disc": null,
+      "item_value": 373.28
+    }
+  ],
+  "doc_type": "digital"
+}

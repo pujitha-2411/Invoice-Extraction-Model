@@ -1,0 +1,53 @@
+{
+  "file_name": "CI_2003966823.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "26-Nov-26",
+  "invoice_value": null,
+  "purchase_order_number": "87074091",
+  "currency": "RMB",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FOB",
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "87074433",
+    "87074613"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "NAA25100D5",
+      "item_description": "NAA25100D5 HAA23600B1 CPI HPI_020HalIPOSITIONASSEMBLY Assy Gen2 87074433 87074091",
+      "hs_code": "87074433",
+      "quantity": 0.9,
+      "UOM": "PCS",
+      "unit_price": 161.85,
+      "item_disc": null,
+      "item_value": 146.09
+    },
+    {
+      "item_no": "2",
+      "item_code": "NAA323N191-SSMG",
+      "item_description": "SSMG button 87074613",
+      "hs_code": "87074613",
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 25.11,
+      "item_disc": null,
+      "item_value": 100.44
+    }
+  ]
+}

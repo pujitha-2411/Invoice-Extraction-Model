@@ -1,0 +1,65 @@
+{
+  "file_name": "INV_880122581747-1_f053afd5_gray_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "20/11/2026",
+  "invoice_value": 552.94,
+  "purchase_order_number": "25035811099-SG",
+  "currency": "EUR",
+  "consignor_name": "Kewaunee INDIA PVT LTD",
+  "consignor_address": null,
+  "consignee_name": "Kewaunee Labway INDIA PVT LTD",
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": 0.39,
+  "incoterms": "EXW",
+  "country_of_origin": "Denmark",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "84818011",
+    "84819000"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "25035811099-SG",
+      "item_description": "Cleanline Panel Pcs",
+      "hs_code": null,
+      "quantity": 1.0,
+      "UOM": "PCS",
+      "unit_price": 1.0,
+      "item_disc": null,
+      "item_value": 1.0
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Country Denmark PcS",
+      "hs_code": null,
+      "quantity": 56.06,
+      "UOM": "PCS",
+      "unit_price": 1.0,
+      "item_disc": null,
+      "item_value": 56.06
+    },
+    {
+      "item_no": "3",
+      "item_code": null,
+      "item_description": "Wall 9023",
+      "hs_code": null,
+      "quantity": 56.06,
+      "UOM": "PCS",
+      "unit_price": 1.0,
+      "item_disc": null,
+      "item_value": 56.06
+    }
+  ],
+  "doc_type": "scanned"
+}

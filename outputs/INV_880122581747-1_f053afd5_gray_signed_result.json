@@ -1,0 +1,62 @@
+{
+  "file_name": "INV_880122581747-1_f053afd5_gray_signed.pdf",
+  "processing_time_ms": 8255.55,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "20/11/2026",
+        "invoice_value": null,
+        "currency": "EUR",
+        "consignor_name": "Kewaunee Labway India Pvt Ltd",
+        "consignee_name": "Kewaunee Labway India Pvt Ltd",
+        "po_number": "25035811099-SG",
+        "hs_code": "84818011",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": 0.92,
+        "packages_count": null,
+        "country_of_origin": "Denmark",
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "02869529-9",
+            "material_no": null,
+            "description": "02869529-9023 Wall outlet, 45gr. 1/4*NPT, 6.0, 1.00 1.00 PcS 56.06 56.06",
+            "quantity": 1.0,
+            "unit_price": 56.06,
+            "amount": 56.06,
+            "hs_code": "02869529",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "84818011",
+            "material_no": null,
+            "description": "84818011 0.92",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 0.92,
+            "hs_code": "84818011",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "84819000",
+            "material_no": null,
+            "description": "84819000 0.39",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 0.39,
+            "hs_code": "84819000",
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

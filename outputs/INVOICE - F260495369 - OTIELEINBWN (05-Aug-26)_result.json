@@ -1,0 +1,32 @@
+{
+  "file_name": "INVOICE - F260495369 - OTIELEINBWN (05-Aug-26).pdf",
+  "processing_time_ms": 267.37,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "05-Aug-26",
+        "invoice_value": 5000.0,
+        "currency": "INR",
+        "consignor_name": "OTIS ELEVATOR CO INDIA LTD",
+        "consignee_name": "CEVA FREIGHT INDIA PRIVATE LIMITED",
+        "po_number": null,
+        "hs_code": null,
+        "container_number": "HSBC0700004",
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "CPT",
+        "line_items": []
+      }
+    }
+  ]
+}

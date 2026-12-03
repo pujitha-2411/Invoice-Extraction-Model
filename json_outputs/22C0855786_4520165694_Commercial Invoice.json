@@ -1,0 +1,28 @@
+{
+  "file_name": "22C0855786_4520165694_Commercial Invoice.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf"
+  },
+  "invoice_number": null,
+  "invoice_date": "27/08/2026",
+  "invoice_value": 98.499,
+  "purchase_order_number": "Bremen",
+  "currency": "EUR",
+  "consignor_name": "THERMO FISHER SCIENTIFIC (Bremen) Gmb H THERMO SCIENTIFIC (Bremen)",
+  "consignor_address": null,
+  "consignee_name": "THERMO FISHER SCIENTIFIC INDIA PVT . LTD . TOLL ( INDIA ) LOGISTICS PVT . LTD Marcel Hellmuth",
+  "consignee_address": null,
+  "number_of_packages": 2.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FCA",
+  "country_of_origin": "DE",
+  "eccn": "EAR99",
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

@@ -1,0 +1,28 @@
+{
+  "file_name": "INV (24).pdf",
+  "page_sources": {
+    "page_1": "rapidocr",
+    "page_2": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "22.11.2026",
+  "invoice_value": 3.096,
+  "purchase_order_number": "Eister-instrometindiaPvtLtd",
+  "currency": "EUR",
+  "consignor_name": "Elster-lnstromet INDIA PVT LTD",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": 1194.0,
+  "net_weight": 894.0,
+  "incoterms": null,
+  "country_of_origin": "Germany",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": []
+}

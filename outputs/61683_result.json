@@ -1,0 +1,72 @@
+{
+  "file_name": "61683.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61683.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf"
+        },
+        "invoice_number": "4388.960000",
+        "invoice_date": null,
+        "invoice_value": 4388.96,
+        "purchase_order_number": null,
+        "currency": "USD",
+        "consignor_name": "LLP MICRON U.S. destination",
+        "consignor_address": null,
+        "consignee_name": "Commercial PROPERTIES PRIVATE Ship items are controlled by the Government and herein",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 9.0,
+        "net_weight": null,
+        "incoterms": "DAP",
+        "country_of_origin": null,
+        "eccn": "EAR99",
+        "container_number": null,
+        "hs_code": [
+          "320000"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 Coyote2 Oculink Adapter",
+            "hs_code": null,
+            "quantity": 16.0,
+            "UOM": "PCS",
+            "unit_price": 200.0,
+            "item_disc": null,
+            "item_value": 3200.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "002 Oculink",
+            "hs_code": null,
+            "quantity": 8.0,
+            "UOM": "PCS",
+            "unit_price": 66.93,
+            "item_disc": null,
+            "item_value": 535.44
+          },
+          {
+            "item_no": "3",
+            "item_code": null,
+            "item_description": "003 Oculink",
+            "hs_code": null,
+            "quantity": 8.0,
+            "UOM": "PCS",
+            "unit_price": 81.69,
+            "item_disc": null,
+            "item_value": 653.52
+          }
+        ]
+      }
+    }
+  ]
+}

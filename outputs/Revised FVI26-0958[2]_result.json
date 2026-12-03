@@ -1,0 +1,25 @@
+{
+  "file_name": "Revised FVI26-0958[2].pdf",
+  "processing_time_ms": 2118.47,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "pymupdf",
+      "status": "VALIDATION_ERROR",
+      "validation_errors": "2 validation errors for CommercialInvoiceSchema\ninvoice_value\n  Field required [type=missing, input_value={'invoice_date': '5/07/20...ANY (INDIA) 953PLC0091'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ncurrency\n  Field required [type=missing, input_value={'invoice_date': '5/07/20...ANY (INDIA) 953PLC0091'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+      "raw_merged_fields": {
+        "invoice_date": "5/07/2026",
+        "consignee_name": "OTIS ELEVATOR COMPANY (INDIA) LTD",
+        "gross_weight": "510",
+        "net_weight": "473.30",
+        "incoterms": "EXW",
+        "invoice_number": "FVI26-0958",
+        "consignor_name": "43000250 OTIS ELEVATOR COMPANY (INDIA) 953PLC0091"
+      }
+    }
+  ]
+}

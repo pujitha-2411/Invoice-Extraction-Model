@@ -1,0 +1,50 @@
+{
+  "file_name": "INVOICE (6).pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "11/24/2026",
+  "invoice_value": 6498.75,
+  "purchase_order_number": "4501437633",
+  "currency": "USD",
+  "consignor_name": "Creative Foam Corporation",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": null,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "Box Support NGB",
+      "hs_code": null,
+      "quantity": 259.95,
+      "UOM": "PCS",
+      "unit_price": 25.0,
+      "item_disc": null,
+      "item_value": 6498.75
+    },
+    {
+      "item_no": "2",
+      "item_code": null,
+      "item_description": "Ibs Ibs Ibs",
+      "hs_code": null,
+      "quantity": null,
+      "UOM": "PCS",
+      "unit_price": 0.0,
+      "item_disc": null,
+      "item_value": 0.0
+    }
+  ]
+}

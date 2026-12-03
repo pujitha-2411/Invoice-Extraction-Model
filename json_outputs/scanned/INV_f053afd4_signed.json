@@ -1,0 +1,42 @@
+{
+  "file_name": "INV_f053afd4_signed.pdf",
+  "page_sources": {
+    "page_1": "rapidocr"
+  },
+  "invoice_number": null,
+  "invoice_date": "26.11.2026",
+  "invoice_value": 12.035,
+  "purchase_order_number": "4423976940",
+  "currency": "USD",
+  "consignor_name": null,
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": 23.25,
+  "net_weight": null,
+  "incoterms": null,
+  "country_of_origin": null,
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "8461289611"
+  ],
+  "cbm": null,
+  "freight_charges": null,
+  "tracking_id": "2325044245",
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "E01-00-0020",
+      "item_description": "ORDERINFORMATION",
+      "hs_code": null,
+      "quantity": 0.5,
+      "UOM": "PCS",
+      "unit_price": 24.07,
+      "item_disc": null,
+      "item_value": 12.035
+    }
+  ],
+  "doc_type": "scanned"
+}

@@ -1,0 +1,50 @@
+{
+  "file_name": "INV AND PL.pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf",
+    "page_4": "pymupdf",
+    "page_5": "pymupdf",
+    "page_6": "pymupdf",
+    "page_7": "pymupdf",
+    "page_8": "pymupdf",
+    "page_9": "pymupdf",
+    "page_10": "pymupdf"
+  },
+  "invoice_number": "4501608759",
+  "invoice_date": "20-Sep-2026",
+  "invoice_value": 473.44,
+  "purchase_order_number": "4501608759",
+  "currency": "EUR",
+  "consignor_name": "DIONEX CHINA LIMITED , DIONEX CHINA LIMITED",
+  "consignor_address": null,
+  "consignee_name": "Ind PVT . LTD . CHINA LIMITED THERMO FISHER SCIENTIFIC INDIA PVT . LTD . Dussa THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD . THERMO FISHER SCIENTIFIC INDIA PVT . LTD",
+  "consignee_address": null,
+  "number_of_packages": 2,
+  "gross_weight": 249.0,
+  "net_weight": 269.0,
+  "incoterms": null,
+  "country_of_origin": "DE HU DE FT DE HU DE LI DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "4501608759"
+  ],
+  "cbm": 2.754,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": null,
+      "item_description": "4501608759 VANQUISH DUO HPLC System with DAD Detector and accessories 90272000",
+      "hs_code": "4501608759",
+      "quantity": 2.0,
+      "UOM": "PCS",
+      "unit_price": 35277.55,
+      "item_disc": null,
+      "item_value": 70555.09
+    }
+  ]
+}

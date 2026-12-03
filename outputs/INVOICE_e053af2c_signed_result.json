@@ -1,0 +1,97 @@
+{
+  "file_name": "INVOICE_e053af2c_signed.pdf",
+  "processing_time_ms": 27466.08,
+  "total_invoices_found": 2,
+  "invoices": [
+    {
+      "pages": [
+        4
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "099215",
+        "invoice_date": "11/24/2026",
+        "invoice_value": 1554.96,
+        "currency": "USD",
+        "consignor_name": null,
+        "consignee_name": null,
+        "po_number": "4501433046",
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "EXW",
+        "line_items": [
+          {
+            "item_no": "001 S",
+            "material_no": null,
+            "description": "001 S 19.00",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 19.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "19.00",
+            "material_no": null,
+            "description": "19.00 33435 PAD,ANKLE,SLATEGREY 81.84 1,554.96",
+            "quantity": null,
+            "unit_price": 81.84,
+            "amount": 1554.96,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    },
+    {
+      "pages": [
+        5
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "099216",
+        "invoice_date": "11/24/2026",
+        "invoice_value": 2989.48,
+        "currency": "USD",
+        "consignor_name": null,
+        "consignee_name": null,
+        "po_number": "4501444241",
+        "hs_code": null,
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "FOB",
+        "line_items": [
+          {
+            "item_no": "001",
+            "material_no": "26.00",
+            "description": "001 26.00 26.00",
+            "quantity": null,
+            "unit_price": 26.0,
+            "amount": 26.0,
+            "hs_code": null,
+            "country_of_origin": null
+          },
+          {
+            "item_no": "2,989.48",
+            "material_no": null,
+            "description": "2,989.48",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 2989.48,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

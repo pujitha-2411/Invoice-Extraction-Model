@@ -1,0 +1,116 @@
+{
+  "file_name": "61356.pdf",
+  "invoices": [
+    {
+      "status": "VALID",
+      "data": {
+        "file_name": "61356.pdf",
+        "page_sources": {
+          "page_1": "pymupdf",
+          "page_2": "pymupdf"
+        },
+        "invoice_number": null,
+        "invoice_date": null,
+        "invoice_value": 1600.0,
+        "purchase_order_number": "006",
+        "currency": "USD",
+        "consignor_name": "Semiconductor Italia Srl MICRON",
+        "consignor_address": null,
+        "consignee_name": "Ship EXPRESS MANDAL",
+        "consignee_address": null,
+        "number_of_packages": null,
+        "gross_weight": 4.41,
+        "net_weight": null,
+        "incoterms": "FCA",
+        "country_of_origin": null,
+        "eccn": null,
+        "container_number": null,
+        "hs_code": [
+          "100000"
+        ],
+        "cbm": null,
+        "freight_charges": null,
+        "tracking_id": null,
+        "line_items": [
+          {
+            "item_no": "1",
+            "item_code": null,
+            "item_description": "001 Power Tool Board",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 500.0,
+            "item_disc": null,
+            "item_value": 1000.0
+          },
+          {
+            "item_no": "2",
+            "item_code": null,
+            "item_description": "002 Samtec Cable",
+            "hs_code": null,
+            "quantity": 6.0,
+            "UOM": "PCS",
+            "unit_price": 30.0,
+            "item_disc": null,
+            "item_value": 180.0
+          },
+          {
+            "item_no": "3",
+            "item_code": null,
+            "item_description": "003 Power Supply",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 40.0
+          },
+          {
+            "item_no": "4",
+            "item_code": null,
+            "item_description": "004 UFS Current Board",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 150.0,
+            "item_disc": null,
+            "item_value": 300.0
+          },
+          {
+            "item_no": "5",
+            "item_code": null,
+            "item_description": "005 UFS Interposer",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 20.0,
+            "item_disc": null,
+            "item_value": 40.0
+          },
+          {
+            "item_no": "6",
+            "item_code": null,
+            "item_description": "006 Samtec Connector for UFS Interposer",
+            "hs_code": null,
+            "quantity": 3.0,
+            "UOM": "PCS",
+            "unit_price": 10.0,
+            "item_disc": null,
+            "item_value": 30.0
+          },
+          {
+            "item_no": "7",
+            "item_code": null,
+            "item_description": "007 USB cable",
+            "hs_code": null,
+            "quantity": 2.0,
+            "UOM": "PCS",
+            "unit_price": 5.0,
+            "item_disc": null,
+            "item_value": 10.0
+          }
+        ]
+      }
+    }
+  ]
+}

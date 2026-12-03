@@ -1,0 +1,122 @@
+{
+  "file_name": "INV & PL (1).pdf",
+  "page_sources": {
+    "page_1": "pymupdf",
+    "page_2": "pymupdf",
+    "page_3": "pymupdf"
+  },
+  "invoice_number": "DIC/10152429",
+  "invoice_date": "28.09.26",
+  "invoice_value": 36.054,
+  "purchase_order_number": "010479430",
+  "currency": "EUR",
+  "consignor_name": "OTIS Gmb H",
+  "consignor_address": null,
+  "consignee_name": null,
+  "consignee_address": null,
+  "number_of_packages": 1.0,
+  "gross_weight": null,
+  "net_weight": null,
+  "incoterms": "FCA",
+  "country_of_origin": "FEDERAL DE",
+  "eccn": null,
+  "container_number": null,
+  "hs_code": [
+    "90328900",
+    "85389091"
+  ],
+  "cbm": 31312.0,
+  "freight_charges": null,
+  "tracking_id": null,
+  "line_items": [
+    {
+      "item_no": "1",
+      "item_code": "GBA21305WC90",
+      "item_description": "0010 GBA21305WC90 pcs",
+      "hs_code": null,
+      "quantity": 0.03,
+      "UOM": "PCS",
+      "unit_price": 471.69,
+      "item_disc": null,
+      "item_value": 14.15
+    },
+    {
+      "item_no": "2",
+      "item_code": "GBA21305WC50",
+      "item_description": "0020 GBA21305WC50 pcs",
+      "hs_code": null,
+      "quantity": 0.06,
+      "UOM": "PCS",
+      "unit_price": 365.07,
+      "item_disc": null,
+      "item_value": 21.904
+    },
+    {
+      "item_no": "3",
+      "item_code": "52WN26291A",
+      "item_description": "52WN26291A 0030 GBA26800LB10 pcs",
+      "hs_code": null,
+      "quantity": 0.01,
+      "UOM": "PCS",
+      "unit_price": 105.42,
+      "item_disc": null,
+      "item_value": 1.054
+    },
+    {
+      "item_no": "4",
+      "item_code": "GBA26800KJ10",
+      "item_description": "0040 GBA26800KJ10 BOARD pcs",
+      "hs_code": null,
+      "quantity": 0.02,
+      "UOM": "PCS",
+      "unit_price": 69.76,
+      "item_disc": null,
+      "item_value": 1.744
+    },
+    {
+      "item_no": "5",
+      "item_code": "52WN26240A",
+      "item_description": "52WN26240A GBA21305WC90 wooden pallets 010479430040",
+      "hs_code": null,
+      "quantity": 1.41,
+      "UOM": "PCS",
+      "unit_price": 114.0,
+      "item_disc": null,
+      "item_value": 161.0
+    },
+    {
+      "item_no": "6",
+      "item_code": "52WN26240A",
+      "item_description": "52WN26240A GBA21305WC50 wooden pallets 010479430060",
+      "hs_code": null,
+      "quantity": 1.36,
+      "UOM": "PCS",
+      "unit_price": 122.4,
+      "item_disc": null,
+      "item_value": 167.0
+    },
+    {
+      "item_no": "7",
+      "item_code": "52WN26291A",
+      "item_description": "52WN26291A GBA26800LB10 wooden pallets 010481246020",
+      "hs_code": null,
+      "quantity": 4.0,
+      "UOM": "PCS",
+      "unit_price": 4.0,
+      "item_disc": null,
+      "item_value": 16.0
+    },
+    {
+      "item_no": "8",
+      "item_code": "52WN26299A",
+      "item_description": "52WN26299A GBA26800KJ10 wooden pallets 010481705010",
+      "hs_code": null,
+      "quantity": 2.81,
+      "UOM": "PCS",
+      "unit_price": 6.75,
+      "item_disc": null,
+      "item_value": 19.0
+    }
+  ],
+  "doc_type": "digital"
+}

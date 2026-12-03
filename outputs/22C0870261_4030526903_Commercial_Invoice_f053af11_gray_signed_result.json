@@ -1,0 +1,83 @@
+{
+  "file_name": "22C0870261_4030526903_Commercial_Invoice_f053af11_gray_signed.pdf",
+  "processing_time_ms": 14322.96,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": "94931116",
+        "invoice_date": "11/20/26",
+        "invoice_value": 5101.4,
+        "currency": "USD",
+        "consignor_name": "Philips India Limited",
+        "consignee_name": "ATLInternational,LLC",
+        "po_number": "Net30Days",
+        "hs_code": "3751512200",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": "BASEIDNUMBER",
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "Account#:3",
+            "material_no": null,
+            "description": "Account#:3751512200 Invoice amount: $5,101.40",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 5101.4,
+            "hs_code": "3751512200",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "9018.19.95",
+            "material_no": null,
+            "description": "9018.19.9560 / CN EAR99 591.70",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 591.7,
+            "hs_code": null,
+            "country_of_origin": "CN"
+          },
+          {
+            "item_no": "90/8.19.95",
+            "material_no": null,
+            "description": "90/8.19.9560 / CN EAR99 3.642.38",
+            "quantity": null,
+            "unit_price": 8.19,
+            "amount": 642.38,
+            "hs_code": null,
+            "country_of_origin": "CN"
+          },
+          {
+            "item_no": "9018.19.95",
+            "material_no": null,
+            "description": "9018.19.9560 CN EAR99 2.88",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 2.88,
+            "hs_code": null,
+            "country_of_origin": "CN"
+          },
+          {
+            "item_no": "90/8.19.95",
+            "material_no": null,
+            "description": "90/8.19.9560 989605418552 Transducer.L12-550 CN",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 8.19,
+            "hs_code": null,
+            "country_of_origin": "CN"
+          }
+        ]
+      }
+    }
+  ]
+}

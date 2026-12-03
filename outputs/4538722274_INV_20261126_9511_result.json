@@ -1,0 +1,52 @@
+{
+  "file_name": "4538722274_INV_20261126_9511.pdf",
+  "processing_time_ms": 10322.2,
+  "total_invoices_found": 1,
+  "invoices": [
+    {
+      "pages": [
+        1
+      ],
+      "source": "rapidocr",
+      "status": "VALID",
+      "data": {
+        "invoice_number": null,
+        "invoice_date": "26/11/2026",
+        "invoice_value": 1666.94,
+        "currency": "USD",
+        "consignor_name": "PHILIPSINDIA LIMITED",
+        "consignee_name": "PHILIPSINDIA LIMITED",
+        "po_number": null,
+        "hs_code": "85015119",
+        "container_number": null,
+        "gross_weight": null,
+        "net_weight": null,
+        "packages_count": null,
+        "country_of_origin": null,
+        "incoterms": "CIP",
+        "line_items": [
+          {
+            "item_no": "100914268",
+            "material_no": null,
+            "description": "100914268 59×54x24 9.02",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 9.02,
+            "hs_code": "100914268",
+            "country_of_origin": null
+          },
+          {
+            "item_no": "1,666.94",
+            "material_no": null,
+            "description": "1,666.94",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 1666.94,
+            "hs_code": null,
+            "country_of_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

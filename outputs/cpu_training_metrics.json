@@ -1,0 +1,12 @@
+{
+  "device": "CPU (8 threads)",
+  "trained_properly": false,
+  "status_message": "PARTIAL CONVERGENCE: Loss decreased; run 20 epochs on DGX GPU for full convergence.",
+  "final_train_loss": 0.513,
+  "val_precision": 0.1429,
+  "val_recall": 0.0833,
+  "val_f1": 0.1053,
+  "val_accuracy": 0.9517,
+  "best_checkpoint": "C:\\Users\\Administrator\\OneDrive - Cargomen logistics India pvt ltd\\Desktop\\invoice_ml\\layoutlmv3_customs_cpu_ckpt\\checkpoint-108",
+  "per_field_report": "                   precision    recall  f1-score   support\n\n   CONSIGNEE_NAME     0.0000    0.0000    0.0000         6\n   CONSIGNOR_NAME     0.1429    1.0000    0.2500         3\nCOUNTRY_OF_ORIGIN     0.0000    0.0000    0.0000         3\n         CURRENCY     0.0000    0.0000    0.0000         4\n     INVOICE_DATE     0.0000    0.0000    0.0000         7\n   INVOICE_NUMBER     0.0000    0.0000    0.0000         7\n    INVOICE_VALUE     0.0000    0.0000    0.0000         4\n   PACKAGES_COUNT     0.0000    0.0000    0.0000         1\n        PO_NUMBER     0.0000    0.0000    0.0000         1\n\n        micro avg     0.1429    0.0833    0.1053        36\n        macro avg     0.0159    0.1111    0.0278        36\n     weighted avg     0.0119    0.0833    0.0208        36\n"
+}
